@@ -161,7 +161,7 @@
       "preregistro": "P01_corpus_maestro_y_heldout.md",
       "sha256": "9c8346f026f710e955d1aa9c57710ca46bf528409fac6958fb651de8ee83fb09",
       "fuente": "analisis/36_corpus_maestro/resultados_P01.json",
-      "novedad": "réplica ampliada de C03 sobre cuerdas T rescatadas de OKR (Holm m=6)"
+      "novedad": "réplica ampliada de C03 sobre cuerdas T rescatadas de OKR (Holm m=6; P08b §6.2 detectó ≥19 auto-igualaciones t=p, conteo limpio bidireccional 60/190)"
     },
     {
       "id": "P01.4",
@@ -769,14 +769,14 @@
       "dominio": "Equal Sums: clase DE (KH0696)",
       "tipo": "Protocolo congelado SHA-256 (Holm m=8, B13)",
       "pregunta": "¿Es excepcional la clase DE de KH0696 tras corregir por efecto de búsqueda (LEE) en el corpus?",
-      "estadistico": "local: p_DE(M2)=0.0004; corpus: 2 obs vs M2=1.831 (LEE p=0.565); corte C=L+R al azar en 18.5 %",
+      "estadistico": "local (descriptivo post hoc): p_DE(M2)=0.0004; corpus (690): 2 obs vs M2=1.831 (LEE p=0.565); corte C=L+R al azar en 18.5 %",
       "p_raw": "p=0.5654",
       "p_corr": "p_Holm=1.0",
       "veredicto": "NEGATIVO (LEE) / G4–G5 LOCAL GENUINO",
       "preregistro": "P08_auditoria_equal_sums.md",
       "sha256": "49bc10690afbae7c8c4a2a3637516946fb1acdcdf98e7251a2580e11f9ee6692",
       "fuente": "analisis/41_auditoria_equal_sums/resultados_P08.json",
-      "novedad": "auditoría Khosla & Da Fieno Delucchi (nov. 2026): bloque g4–g5 genuino localmente, no excepcional en el corpus"
+      "novedad": "auditoría Khosla & Da Fieno Delucchi (nov. 2026): bloque g4–g5 respaldado físicamente (lazo p32), no excepcional en el corpus"
     },
     {
       "id": "P08.4",
@@ -828,8 +828,8 @@
       "bloque": "Bloque E (Plantillas y Auditoría Equal Sums)",
       "dominio": "Equal Sums: taxonomía arquitectónica",
       "tipo": "Protocolo congelado SHA-256 (Holm m=8, B13)",
-      "pregunta": "¿Es la taxonomía de 6 clases de grafos (Waterfall, Pyramid…) distinta de la que produce el azar (M2)?",
-      "estadistico": "MAD=0.0255 vs M2 0.029; M2 reproduce las prevalencias publicadas a 0.6–3.1 pp",
+      "pregunta": "¿Es la taxonomía de 5 clases de grafos (Waterfall, Pyramid…) distinta de la que produce el azar (M2)?",
+      "estadistico": "MAD=0.0255 vs M2 0.029; M2 a 0.6–3.1 pp de nuestra reimplementación y 0.7–4.3 pp de KFG publicado (grafo incluye CPS)",
       "p_raw": "p=0.7173",
       "p_corr": "p_Holm=1.0",
       "veredicto": "NO VALIDADO (CPS) / NEGATIVO",
@@ -1084,14 +1084,14 @@
       "dominio": "Cuerdas T: desajustes |Δd|=1 en Hamming-1",
       "tipo": "Protocolo congelado SHA-256 (Holm m=4)",
       "pregunta": "¿Presentan las cuerdas T con desajuste Hamming-1 en base 10 un exceso de diferencias |Δd|=1 (fuera de los 5 quipus expuestos)?",
-      "estadistico": "Congelado: 12/19 (63.2%) vs E(M_grp)=27.7%. Anexo post-hoc: resiste sin 3 artefactos de centenas (9/16, p=0.0051) y sin todo S_EXP (8/13, p=0.0085), pero 0 acarreos olvidados (pico en ±1 nudo); detecta errata KFG KH0577 p17 (7S=798)",
+      "estadistico": "Congelado: 12/19 (63.2%) vs E(M_grp)=27.7%. Anexo post-hoc: resiste sin 3 artefactos de centenas (9/16, p=0.0051) y sin todo S_EXP (8/13, p=0.0085), pero 0 acarreos olvidados (pico en ±1 nudo); errata en copia KFG 2023/2024 de KH0577 p17 (7S=798, ya corregida en KFG abr. 2024)",
       "p_raw": "p=0.0035",
       "p_corr": "p_Holm=0.0140",
       "veredicto": "CONFIRMADO",
       "preregistro": "P10_contabilidad_matricial_y_T.md",
       "sha256": "0ef260daa1d7d624b312b16a3bec459e05102de1676cca5e995940ba3dc4a73f",
       "fuente": "analisis/45_contabilidad_matricial_y_T/resultados_P10.json; anexo_posthoc_P10.json",
-      "novedad": "HALLAZGO CONFIRMADO (acotado en anexo): exceso de desajustes ±1 nudo en T fuera de muestra; errata KFG KH0577"
+      "novedad": "HALLAZGO CONFIRMADO (acotado en anexo): exceso de desajustes ±1 nudo en T fuera de muestra; copia KFG 2023/2024 de KH0577 ya corregida en KFG 2024"
     },
     {
       "id": "D10.5",

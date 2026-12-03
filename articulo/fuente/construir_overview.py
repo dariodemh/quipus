@@ -161,7 +161,7 @@ def build_slides(lang, ctx):
             <span class="tag t-ok">{"CONFIRMADO · p_Holm(m=6) = 0.0010" if es else "CONFIRMED · p_Holm(m=6) = 0.0010"}</span>
             <h3 style="margin-top:8px">{"P01.3b · Cuerdas superiores T" if es else "P01.3b · Rescued Top Cords T"}</h3>
             <div class="big">53 / 174</div>
-            {"30.5 % de las cuerdas superiores rescatadas de OKR suman exactamente el grupo anterior (vs 7.0 % esperado; 12.2 aciertos)." if es else "30.5% of OKR-rescued top cords equal the exact sum of the preceding group (vs. 7.0% expected; 12.2 hits)."}
+            {"30.5 % de las cuerdas superiores rescatadas de OKR suman el grupo anterior (vs 7.0 % esperado; en P08b se vio que ≥19 eran duplicados t=p; conteo limpio bidireccional: 60/190)." if es else "30.5% of OKR-rescued top cords match the preceding group (vs. 7.0% expected; P08b later found ≥19 were t=p duplicates; deduplicated bidirectional count: 60/190)."}
             <div class="bar-wrap"><div class="bar" style="width:85%"></div></div>
           </div>
           <div class="card">
@@ -407,7 +407,7 @@ def build_slides(lang, ctx):
           <div class="card">
             <span class="tag t-bad">{"P08 · 0/8 HOLM · P08b · FUGA T" if es else "P08 · 0/8 HOLM · P08b · T-LEAK"}</span>
             <h3 style="margin-top:8px">{"«Equal Sums» y cuerdas aisladas" if es else "Equal Sums & Isolated Cords"}</h3>
-            {"2,169 obs. vs 2,239 en M2 (p = 0.958); Poisson subestima ~355×. Gradiente −0.586: Simpson (+0.014 estrat.). En KH0696, g4–g5 es raro (p = 0.0004), no en el corpus (LEE p = 0.565). En P08b, 60/67 aciertos y 7/7 quipus eran <b>cuerdas T</b> aplanadas en KFG (P puro: 6/171, p = 0.053; borde: 0.94×); T suma en ambos sentidos (UR118/119 a derecha)." if es else "2,169 obs. vs. 2,239 under M2 (p = 0.958); Poisson underestimates ~355×. Gradient −0.586: Simpson (+0.014 strat.). KH0696 g4–g5 is locally rare (p = 0.0004), not corpus-wide (LEE p = 0.565). In P08b, 60/67 hits & 7/7 khipus were <b>top cords T</b> flattened in KFG (pure P: 6/171, p = 0.053; edge: 0.94×); T totals both ways (UR118/119 right)."}
+            {"2,169 obs. vs 2,239 en M2 (p = 0.958); Poisson subestima ~355×. Gradiente PPS −0.586: +0.014 estrat. (p = 0.835). En KH0696, g4–g5 tiene soporte físico (lazo de p32), no LEE (p = 0.565), y C=L+R sale al azar en 18.5 %. En P08b, 60/67 aciertos y 7/7 quipus eran <b>cuerdas T</b> en secuencia p# (P puro: 6/171, p = 0.053); T suma en ambos sentidos (UR118/119 a derecha)." if es else "2,169 obs. vs. 2,239 under M2 (p = 0.958); Poisson underestimates ~355×. PPS gradient −0.586: +0.014 strat. (p = 0.835). In KH0696, g4–g5 has physical support (p32 loop), not corpus LEE (p = 0.565), and C=L+R occurs in 18.5% of shuffles. In P08b, 60/67 hits & 7/7 khipus were <b>top cords T</b> in the p# sequence (pure P: 6/171, p = 0.053); T totals both ways (UR118/119 right)."}
           </div>
         </div>"""
     ))

@@ -1716,7 +1716,9 @@
       en el diseño de nuestras pruebas. En ese subconjunto fuera de muestra volvieron a aparecer la regla de que la
       cuerda mayor abre el grupo (29 de 104 grupos, 27.9 % frente a 17.0 % esperado) y la alternancia de dos colores (5
       de 16 quipus frente a 0.16 esperados). Al mismo tiempo, las cuerdas superiores rescatadas del Open Khipu
-      Repository suman exactamente el grupo contiguo anterior en 53 de 174 casos, y en el quipu fuera de muestra KH0674
+      Repository suman exactamente el grupo contiguo anterior en 53 de 174 casos (aunque la auditoría posterior de P08b
+      mostró que al menos 19 eran auto-igualaciones contra duplicados en la tabla KFG; el conteo limpio y bidireccional
+      sin duplicados, 60 de 190, está en el Hallazgo 18), y en el quipu fuera de muestra KH0674
       (Dumbarton Oaks) ocho de sus 41 grupos tienen una cuerda que suma exactamente las demás.</p>
   </section>
 
@@ -1890,35 +1892,41 @@
     <p>En los 689 quipus contamos 2,169 igualdades. El azar, manteniendo las cifras de cada quipu, produce 2,239 en
       promedio (<i>p</i> = 0.958). La aproximación de Poisson usada para estimar lo esperado (λ = <i>N</i>/<i>V̄</i>²)
       subestima unas 355 veces ese fondo. Sin el tipo no validado quedan 1,472 frente a 1,508 al barajar dentro de cada
-      grupo (<i>p</i> = 0.915). La tendencia de las igualdades a juntarse en el centro (correlación −0.64 publicada,
-      −0.586 en nuestro corte) es una paradoja de Simpson por mezclar intervalos de distinta longitud <i>k</i>. Al
-      estratificar por <i>k</i> queda en +0.014 (<i>p</i> = 0.835), con |ρ| ≤ 0.073 en cada <i>k</i> de 2 a 12. El mismo
-      nulo reproduce los seis patrones descritos con una diferencia de 0.6 a 3.1 puntos porcentuales (<i>p</i> = 0.717).
-      En KH0326, las cinco igualdades observadas frente a 2.15–2.31 esperadas con el tipo más sencillo dan <i>p</i>
-      entre 0.052 y 0.071.</p>
+      grupo (<i>p</i> = 0.915). La tendencia de las igualdades a juntarse en el centro (correlación −0.586 en el tipo
+      básico PPS, frente a −0.635 combinando los tres tipos) surge sobre todo de mezclar intervalos de distinta longitud
+      <i>k</i>. Al estratificar por franjas de <i>k</i> queda en +0.014 frente a −0.006 en el nulo (<i>p</i> = 0.835);
+      por cada <i>k</i> exacto de 2 a 12 los valores van de +0.092 a −0.0731, con <i>k</i> = 7 a 12 levemente por debajo
+      del nulo (en −0.03 a −0.09). En las cinco etiquetas arquitectónicas evaluadas sobre el grafo completo (con CPS
+      incluido; el propio notebook descarta la sexta, Multi-root, como artefacto de conectividad), el nulo reproduce
+      nuestra reimplementación a 0.6–3.1 puntos porcentuales y las prevalencias publicadas a 0.7–4.3 (<i>p</i> = 0.717).
+      En KH0326, las cinco igualdades observadas frente a 2.21–2.31 esperadas bajo permutación solo PPS dan <i>p</i> =
+      0.070–0.071, y cada una tiene al menos un tramo separado por 16 a 68 cuerdas intermedias.</p>
 
     <p class="parte"><span class="etq">Qué sí se sostiene y qué pasó con P08b</span>En KH0696, el bloque de resumen
-      final (grupos 4 y 5) sí es raro dentro del propio quipu (<i>p</i> = 0.0004), porque 149 = 68 + 81, con 33 + 8 +
-      27 = 68 y 68 + 13 = 81. Esa rareza local se diluye al mirar todo el corpus (<i>p</i> = 0.565 tras corregir por
-      buscar en muchos quipus), y la partición <i>C</i> = <i>L</i> + <i>R</i> sobre las cuerdas 1 a 31 sale por azar en
-      el 18.5 % de las permutaciones. Los tres casos locales más llamativos (AS006, KH0277 y KH0482) son totales de
-      grupo puestos a un costado en grupos de una sola cuerda, y la permutación dentro de cada grupo ya los reproduce
-      (<i>p</i> entre 0.32 y 0.47).</p>
+      final (grupos 4 y 5: 149 = 68 + 81, con 33 + 8 + 27 = 68 y 68 + 13 = 81) sí parece una estructura de resumen real,
+      respaldada además por el propio objeto: la cuerda 32 (que los autores ya llaman cuerda recolectora T) lleva la nota
+      de campo de que pasa en bucle por las cuerdas 33 a 38. Buscar una clase de patrón calibrada sobre KH0696 en todo el
+      corpus (690 quipus incluyendo KH0696) da 2 casos frente a 1.83 esperados (<i>p</i> = 0.565), y con grupos 4 y 5
+      fijos la partición no marcada <i>C</i> = <i>L</i> + <i>R</i> sobre las cuerdas 1 a 31 sale por azar en el 18.5 % de
+      las permutaciones. Los tres casos locales más llamativos de nuestra detección PPS (AS006, KH0277 y KH0482) son
+      totales de grupo puestos a un costado en grupos de una sola cuerda, y la permutación dentro de cada grupo ya los
+      reproduce (<i>p</i> entre 0.32 y 0.47).</p>
 
     <p>Pusimos a prueba esa idea de cuerdas aisladas («singletons») en todo el corpus con un protocolo dedicado (P08b).
       Al principio el detector congelado disparó una señal fuerte, con 67 aciertos de 365 (<i>p</i><sub>Holm</sub> =
       0.0005) y siete quipus confirmados. Pero al revisar cuerda por cuerda contra el Open Khipu Repository vimos que 60
-      de esos 67 aciertos (el 89.6 %) son en realidad <b>cuerdas superiores</b> aplanadas como colgantes comunes en las
-      hojas del Khipu Field Guide. Ahí caen los siete quipus confirmados, los tres casos locales de P08 y hasta la
-      cuerda 32 de KH0696, cuya nota de campo dice que pasa en bucle por las cuerdas 33 a 38. También se duplicaron al
-      juntar ambas bases en nuestro corpus maestro, algo que dejamos documentado sin tocar los archivos sellados.</p>
+      de esos 67 aciertos (el 89.6 %) son en realidad <b>cuerdas superiores</b> registradas dentro de la secuencia de
+      colgantes en las hojas del Khipu Field Guide. Ahí caen los siete quipus confirmados y los tres casos locales de
+      nuestro barrido P08. También se duplicaron al juntar ambas bases en nuestro corpus maestro, algo que dejamos
+      documentado sin tocar los archivos sellados.</p>
 
-    <p>Cuando sacamos las cuerdas superiores y las marcadoras, no queda señal. Los colgantes aislados puros aciertan 6
-      de 171 frente a 3.40 esperados (<i>p</i> = 0.053, cero quipus confirmados) y las cuerdas de borde dentro de un
-      grupo aciertan 45 de 4,521 frente a 48.15 (razón 0.94). Lo que sí quedó claro es que las cuerdas superiores reales
-      suman en <b>ambos sentidos</b>. En 48 casos suman el grupo anterior y en 13 el grupo siguiente, sobre todo en la
-      pareja de Paracas KH0358/UR118 y KH0359/UR119 (diez aciertos hacia la derecha), que nuestra prueba unidireccional
-      anterior (P01.3b) había pasado por alto.</p>
+    <p>Cuando sacamos las cuerdas superiores y las marcadoras, no queda señal en los colgantes aislados puros, que
+      aciertan 6 de 171 frente a 3.40 esperados (<i>p</i> = 0.053, cero quipus confirmados). En el mapa descriptivo
+      global, las cuerdas de borde dentro de un grupo tampoco muestran exceso (45 de 4,521 grupos frente a 48.15
+      esperados, razón 0.94). Lo que sí quedó claro es que las cuerdas superiores reales suman en <b>ambos sentidos</b>.
+      En 48 casos suman el grupo anterior y en 13 el grupo siguiente, sobre todo en la pareja de Paracas KH0358/UR118 y
+      KH0359/UR119 (diez aciertos hacia la derecha), que nuestra prueba unidireccional anterior (P01.3b) había pasado por
+      alto.</p>
 
     <h3 id="h19"><span class="h-num">Hallazgo 19</span>Subsidiarias altas, errores de un nudo y límites entre quipus
       (P09–P11)</h3>
@@ -1945,7 +1953,8 @@
       desajustes de un dígito en cuerdas superiores difieren en ±1 frente al 27.7 % esperado. El resultado aguanta al
       retirar tres artefactos en centenas (9 de 16, <i>p</i> = 0.005) y todo el conjunto expuesto (8 de 13, <i>p</i> =
       0.0085), pero la auditoría acota qué significa. No hay ningún acarreo olvidado genuino, sino un pico limpio de ±1
-      nudo (y de paso apareció una errata de transcripción en KH0577 p17).</p>
+      nudo (y en nuestra copia KFG 2023/2024 de KH0577 p17 apareció una errata de transcripción ya corregida en KFG en
+      abril de 2024).</p>
 
     <p>El barrido matricial global (<b>P10.1</b>) queda en <i>p</i><sub>Holm</sub> = 0.064. Su único candidato en BH es
       <b>KH0362/UR122</b>, la copia parcial dañada de KH0049/AS38 identificada por Chirinos (2010), que el detector

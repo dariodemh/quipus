@@ -128,7 +128,7 @@ def build_new_entries(manifest):
         f"p={x['p']}", f"p_Holm(m=6)={p1_holm_m6['P01.3b']}",
         "CONFIRMADO" if p1_holm_m6["P01.3b"] < 0.05 else "NEGATIVO",
         "P01_corpus_maestro_y_heldout.md", "analisis/36_corpus_maestro/resultados_P01.json",
-        "réplica ampliada de C03 sobre cuerdas T rescatadas de OKR (Holm m=6)")
+        "réplica ampliada de C03 sobre cuerdas T rescatadas de OKR (Holm m=6; P08b §6.2 detectó ≥19 auto-igualaciones t=p, conteo limpio bidireccional 60/190)")
 
     x = by(p1, "P01.4")
     cands = ", ".join(c["kh_id"] for c in x.get("candidatos", []))
@@ -512,8 +512,8 @@ def build_bloque_e(add):
          "NO VALIDADO (CPS) / NEGATIVO SOLO PPS", "caso emblemático sin exceso")
     add8("P08.3", "Equal Sums: clase DE (KH0696)",
          "¿Es excepcional la clase DE de KH0696 tras corregir por efecto de búsqueda (LEE) en el corpus?",
-         f"local: p_DE(M2)={a3['kh0696_specific']['p_DE_M2']}; corpus: {a3['obs_de_690']} obs vs M2={a3['E_de_690_M2']} (LEE p={a3['p_LEE']:.3f}); corte C=L+R al azar en {a3['tautologia_C_eq_LR']['pct_exists_C68_and_LK_RK_13']} %",
-         "NEGATIVO (LEE) / G4–G5 LOCAL GENUINO", "bloque g4–g5 genuino localmente, no excepcional en el corpus")
+         f"local (descriptivo post hoc): p_DE(M2)={a3['kh0696_specific']['p_DE_M2']}; corpus (690): {a3['obs_de_690']} obs vs M2={a3['E_de_690_M2']} (LEE p={a3['p_LEE']:.3f}); corte C=L+R al azar en {a3['tautologia_C_eq_LR']['pct_exists_C68_and_LK_RK_13']} %",
+         "NEGATIVO (LEE) / G4–G5 LOCAL GENUINO", "bloque g4–g5 respaldado físicamente (lazo p32), no excepcional en el corpus")
     add8("P08.4", "Equal Sums: gradiente centro-afuera",
          "¿Sobrevive el gradiente centro-afuera (rho≈-0.64) al estratificar por número de sumandos k?",
          f"rho sin estratificar={a4['obs_pooled_unstrat']:+.3f}; estratificado por k: {a4['obs_kh_strat']:+.3f} vs M1 {a4['E_M1_kh_strat']:+.3f} (IC95 [{a4['ci95_kh_strat'][0]:+.3f}, {a4['ci95_kh_strat'][1]:+.3f}])",
@@ -527,8 +527,8 @@ def build_bloque_e(add):
          f"{a5['white_es_obs']:.1%} vs M2_pos {a5['white_M2_pos']:.1%}; sin CPS: {sc['white_obs']:.1%} vs {sc['white_E_M2_pos']:.1%} (p={sc['white_p_M2_pos']:.3f} nominal)",
          "NO VALIDADO (CPS) / NEGATIVO HOLM", "nominal sin CPS, no sobrevive Holm")
     add8("P08.6", "Equal Sums: taxonomía arquitectónica",
-         "¿Es la taxonomía de 6 clases de grafos (Waterfall, Pyramid…) distinta de la que produce el azar (M2)?",
-         f"MAD={a6['tvd_obs']} vs M2 {a6['E_tvd_M2']}; M2 reproduce las prevalencias publicadas a 0.6–3.1 pp",
+         "¿Es la taxonomía de 5 clases de grafos (Waterfall, Pyramid…) distinta de la que produce el azar (M2)?",
+         f"MAD={a6['tvd_obs']} vs M2 {a6['E_tvd_M2']}; M2 a 0.6–3.1 pp de nuestra reimplementación y 0.7–4.3 pp de KFG publicado (grafo incluye CPS)",
          "NO VALIDADO (CPS) / NEGATIVO", "taxonomía reproducida por azar")
 
     sf = loc8["pps_local"]["PPS_local_sin_filtro (incluye intra-grupo)"]
@@ -696,11 +696,11 @@ def build_bloque_f(add):
         "¿Presentan las cuerdas T con desajuste Hamming-1 en base 10 un exceso de diferencias |Δd|=1 (fuera de los 5 quipus expuestos)?",
         f"Congelado: {q4['T_obs_delta1']}/{q4['N_hamming1']} ({q4['tasa_obs']:.1%}) vs E(M_grp)={q4['E_tasa_M_grp']:.1%}. "
         f"Anexo post-hoc: resiste sin 3 artefactos de centenas ({s104['sin_3_artefactos_centenas']['T_obs_delta1']}/{s104['sin_3_artefactos_centenas']['N_hamming1']}, p={s104['sin_3_artefactos_centenas']['p']:.4f}) y sin todo S_EXP ({s104['sin_todo_S_EXP']['T_obs_delta1']}/{s104['sin_todo_S_EXP']['N_hamming1']}, p={s104['sin_todo_S_EXP']['p']:.4f}), "
-        f"pero 0 acarreos olvidados (pico en ±1 nudo); detecta errata KFG KH0577 p17 (7S=798)",
+        f"pero 0 acarreos olvidados (pico en ±1 nudo); errata en copia KFG 2023/2024 de KH0577 p17 (7S=798, ya corregida en KFG abr. 2024)",
         f"p={hm10['P10.4']['p']:.4f}", f"p_Holm={hm10['P10.4']['p_holm']:.4f}",
         "CONFIRMADO",
         "P10_contabilidad_matricial_y_T.md", "analisis/45_contabilidad_matricial_y_T/resultados_P10.json; anexo_posthoc_P10.json",
-        "HALLAZGO CONFIRMADO (acotado en anexo): exceso de desajustes ±1 nudo en T fuera de muestra; errata KFG KH0577")
+        "HALLAZGO CONFIRMADO (acotado en anexo): exceso de desajustes ±1 nudo en T fuera de muestra; copia KFG 2023/2024 de KH0577 ya corregida en KFG 2024")
 
     d105 = p10["D10.5_bidireccionalidad_T"]
     add("D10.5", B, "Bidireccionalidad y jerarquía de cuerdas T", "Descriptiva / post hoc",
