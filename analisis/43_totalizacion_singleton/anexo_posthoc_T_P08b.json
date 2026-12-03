@@ -1,0 +1,741 @@
+{
+  "tipo": "ANEXO_POSTHOC_AUDITORIA_T_M_P08b",
+  "advertencia": "Análisis estrictamente post-hoc. No altera el veredicto congelado de P08b v1.1, pero condiciona de forma decisiva su interpretación sustantiva.",
+  "insumos_sha256": {
+    "maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+    "singletons_P08b.csv": "42c921adaf7e606786c88dd9205f518772fffc20432da98a536c6776ef220f55",
+    "khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+    "KH0696.xlsx": "2b051eb4ef2a7c1c918a200c94314ed3b42166ca5d5430fb5166f5ae1dbee81f"
+  },
+  "duplicacion_maestro": {
+    "tipo_t_okr_rescate": {
+      "total_filas": 249,
+      "coincide_grupo_y_valor": 215,
+      "coincide_valor_y_largo": 245,
+      "coincide_grupo_valor_y_largo": 209,
+      "coincide_grupo_valor_o_valor_largo": 246,
+      "coincide_solo_valor": 249,
+      "quipus_con_duplicado_estricto": 35
+    },
+    "tipo_m_okr_rescate": {
+      "total_filas": 500,
+      "coincide_grupo_y_valor": 440,
+      "coincide_valor_y_largo": 493,
+      "coincide_grupo_valor_y_largo": 377,
+      "coincide_grupo_valor_o_valor_largo": 493,
+      "coincide_solo_valor": 500,
+      "quipus_con_duplicado_estricto": 59
+    },
+    "okr_cord_levels_T_M": {
+      "M_level_1": 502,
+      "T_level_-1": 154,
+      "T_level_1": 95
+    }
+  },
+  "clasificacion_confirmatorios_365": {
+    "MARKER_M": {
+      "N": 4,
+      "H": 1,
+      "H_izq": 0,
+      "H_der": 1,
+      "H3": 0,
+      "tasa_H": 0.25
+    },
+    "PENDANT_P_PURO": {
+      "N": 171,
+      "H": 6,
+      "H_izq": 0,
+      "H_der": 6,
+      "H3": 5,
+      "tasa_H": 0.0351
+    },
+    "TOP_CORD_T_EXPLICITO": {
+      "N": 175,
+      "H": 60,
+      "H_izq": 48,
+      "H_der": 13,
+      "H3": 3,
+      "tasa_H": 0.3429
+    },
+    "TOP_CORD_T_GEMELO": {
+      "N": 15,
+      "H": 0,
+      "H_izq": 0,
+      "H_der": 0,
+      "H3": 0,
+      "tasa_H": 0.0
+    }
+  },
+  "clasificacion_motivadores_14": {
+    "TOP_CORD_T_EXPLICITO": {
+      "N": 14,
+      "H": 7,
+      "H_izq": 7,
+      "H_der": 1,
+      "H3": 0,
+      "tasa_H": 0.5
+    }
+  },
+  "P08b1_estratificado": {
+    "original_todos_conf": {
+      "N": 365,
+      "T_obs": 67,
+      "H_izq": 48,
+      "H_der": 20,
+      "E_M2": 4.9406,
+      "p_M2": 0.0001,
+      "E_M_grp": 18.0816,
+      "p_M_grp": 0.0001,
+      "p_prim": 0.0001,
+      "razon_max_E": 3.7054,
+      "dif_max_E": 48.9184,
+      "cumple_R1": true
+    },
+    "solo_TOP_CORD_T_estricto": {
+      "N": 190,
+      "T_obs": 60,
+      "H_izq": 48,
+      "H_der": 13,
+      "E_M2": 2.7294,
+      "p_M2": 0.0001,
+      "E_M_grp": 14.6173,
+      "p_M_grp": 0.0001,
+      "p_prim": 0.0001,
+      "razon_max_E": 4.1047,
+      "dif_max_E": 45.3827,
+      "cumple_R1": true
+    },
+    "solo_TOP_CORD_T_amplio": {
+      "N": 190,
+      "T_obs": 60,
+      "H_izq": 48,
+      "H_der": 13,
+      "E_M2": 2.7294,
+      "p_M2": 0.0001,
+      "E_M_grp": 14.6173,
+      "p_M_grp": 0.0001,
+      "p_prim": 0.0001,
+      "razon_max_E": 4.1047,
+      "dif_max_E": 45.3827,
+      "cumple_R1": true
+    },
+    "sin_T_estricto_con_M": {
+      "N": 175,
+      "T_obs": 7,
+      "H_izq": 0,
+      "H_der": 7,
+      "E_M2": 2.2112,
+      "p_M2": 0.0014,
+      "E_M_grp": 3.4643,
+      "p_M_grp": 0.015298,
+      "p_prim": 0.015298,
+      "razon_max_E": 2.0206,
+      "dif_max_E": 3.5357,
+      "cumple_R1": true
+    },
+    "sin_T_estricto_sin_M_PENDANT_P_PURO": {
+      "N": 171,
+      "T_obs": 6,
+      "H_izq": 0,
+      "H_der": 6,
+      "E_M2": 2.1368,
+      "p_M2": 0.005699,
+      "E_M_grp": 3.3965,
+      "p_M_grp": 0.052895,
+      "p_prim": 0.052895,
+      "razon_max_E": 1.7665,
+      "dif_max_E": 2.6035,
+      "cumple_R1": false
+    },
+    "sin_T_amplio_sin_M_PENDANT_P_PURO": {
+      "N": 171,
+      "T_obs": 6,
+      "H_izq": 0,
+      "H_der": 6,
+      "E_M2": 2.1368,
+      "p_M2": 0.005699,
+      "E_M_grp": 3.3965,
+      "p_M_grp": 0.052895,
+      "p_prim": 0.052895,
+      "razon_max_E": 1.7665,
+      "dif_max_E": 2.6035,
+      "cumple_R1": false
+    },
+    "PENDANT_P_PURO_S_IDENT": {
+      "N": 171,
+      "T_obs": 5,
+      "H_izq": 0,
+      "H_der": 5,
+      "E_M2": 2.0497,
+      "p_M2": 0.020198,
+      "E_M_grp": 2.6391,
+      "p_M_grp": 0.049695,
+      "p_prim": 0.049695,
+      "razon_max_E": 1.8946,
+      "dif_max_E": 2.3609,
+      "cumple_R1": false
+    },
+    "PENDANT_P_PURO_S_EXP": {
+      "N": 165,
+      "T_obs": 6,
+      "H_izq": 0,
+      "H_der": 6,
+      "E_M2": 2.0812,
+      "p_M2": 0.0045,
+      "E_M_grp": 3.143,
+      "p_M_grp": 0.026797,
+      "p_prim": 0.026797,
+      "razon_max_E": 1.909,
+      "dif_max_E": 2.857,
+      "cumple_R1": false
+    }
+  },
+  "P08b3_estratificado": {
+    "original_todos_conf_ge20": {
+      "N": 305,
+      "T3_obs": 8,
+      "E_M2": 1.7246,
+      "p_M2": 0.0005,
+      "E_M_grp": 3.8164,
+      "p_M_grp": 0.029197
+    },
+    "solo_TOP_CORD_T_estricto_ge20": {
+      "N": 172,
+      "T3_obs": 3,
+      "E_M2": 0.9104,
+      "p_M2": 0.063394,
+      "E_M_grp": 2.0863,
+      "p_M_grp": 0.349565
+    },
+    "PENDANT_P_PURO_ge20": {
+      "N": 131,
+      "T3_obs": 5,
+      "E_M2": 0.7855,
+      "p_M2": 0.0008,
+      "E_M_grp": 1.6784,
+      "p_M_grp": 0.012199
+    }
+  },
+  "P08b5_solo_PENDANT_P_PURO": {
+    "K_pure": 23,
+    "p_Simes_pure": 1.0,
+    "n_confirmados_BH_lt_005": 0,
+    "top_5": [
+      {
+        "kh_id": "KH0246",
+        "N_pure": 5,
+        "J_v": 22,
+        "T1_pure": 1,
+        "p_M2": 0.055294,
+        "p_M_grp": 0.212079,
+        "p_k": 0.212079,
+        "q_BH": 1.0
+      },
+      {
+        "kh_id": "KH0583",
+        "N_pure": 5,
+        "J_v": 4,
+        "T1_pure": 1,
+        "p_M2": 0.153985,
+        "p_M_grp": 0.749825,
+        "p_k": 0.749825,
+        "q_BH": 1.0
+      },
+      {
+        "kh_id": "AS008",
+        "N_pure": 2,
+        "J_v": 39,
+        "T1_pure": 0,
+        "p_M2": 1.0,
+        "p_M_grp": 1.0,
+        "p_k": 1.0,
+        "q_BH": 1.0
+      },
+      {
+        "kh_id": "KH0028",
+        "N_pure": 2,
+        "J_v": 11,
+        "T1_pure": 0,
+        "p_M2": 1.0,
+        "p_M_grp": 1.0,
+        "p_k": 1.0,
+        "q_BH": 1.0
+      },
+      {
+        "kh_id": "KH0030",
+        "N_pure": 2,
+        "J_v": 6,
+        "T1_pure": 0,
+        "p_M2": 1.0,
+        "p_M_grp": 1.0,
+        "p_k": 1.0,
+        "q_BH": 1.0
+      }
+    ]
+  },
+  "desglose_7_confirmados_P08b5": {
+    "KH0055": {
+      "total_elig": 11,
+      "hits_tot": 6,
+      "hits_T_estricto": 6,
+      "hits_P_puro": 0,
+      "elig_P_puro": 0,
+      "lado_hits": {
+        "izq": 6,
+        "der": 0
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 6
+      }
+    },
+    "KH0079": {
+      "total_elig": 19,
+      "hits_tot": 6,
+      "hits_T_estricto": 6,
+      "hits_P_puro": 0,
+      "elig_P_puro": 3,
+      "lado_hits": {
+        "izq": 6,
+        "der": 0
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 6
+      }
+    },
+    "KH0109": {
+      "total_elig": 8,
+      "hits_tot": 6,
+      "hits_T_estricto": 6,
+      "hits_P_puro": 0,
+      "elig_P_puro": 0,
+      "lado_hits": {
+        "izq": 6,
+        "der": 0
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 6
+      }
+    },
+    "KH0217": {
+      "total_elig": 12,
+      "hits_tot": 7,
+      "hits_T_estricto": 7,
+      "hits_P_puro": 0,
+      "elig_P_puro": 0,
+      "lado_hits": {
+        "izq": 7,
+        "der": 0
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 7
+      }
+    },
+    "AS007": {
+      "total_elig": 9,
+      "hits_tot": 4,
+      "hits_T_estricto": 4,
+      "hits_P_puro": 0,
+      "elig_P_puro": 0,
+      "lado_hits": {
+        "izq": 4,
+        "der": 0
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 4
+      }
+    },
+    "KH0358": {
+      "total_elig": 18,
+      "hits_tot": 6,
+      "hits_T_estricto": 6,
+      "hits_P_puro": 0,
+      "elig_P_puro": 1,
+      "lado_hits": {
+        "izq": 0,
+        "der": 6
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 6
+      }
+    },
+    "KH0359": {
+      "total_elig": 8,
+      "hits_tot": 4,
+      "hits_T_estricto": 4,
+      "hits_P_puro": 0,
+      "elig_P_puro": 0,
+      "lado_hits": {
+        "izq": 0,
+        "der": 4
+      },
+      "cats_hits": {
+        "TOP_CORD_T_EXPLICITO": 4
+      }
+    }
+  },
+  "aciertos_conf_no_T_estricto": [
+    {
+      "kh_id": "KH0082",
+      "cuerda": "p286",
+      "grupo": 74,
+      "valor": 18,
+      "largo": 25.0,
+      "union": "U",
+      "okr_cls_ord": "M",
+      "cat": "MARKER_M",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0113",
+      "cuerda": "p1",
+      "grupo": 0,
+      "valor": 259,
+      "largo": 26.0,
+      "union": "U",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0142",
+      "cuerda": "p1",
+      "grupo": 0,
+      "valor": 175,
+      "largo": 23.0,
+      "union": "U",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0235",
+      "cuerda": "p12",
+      "grupo": 6,
+      "valor": 14,
+      "largo": 28.0,
+      "union": "U",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0246",
+      "cuerda": "p91",
+      "grupo": 15,
+      "valor": 112,
+      "largo": 40.0,
+      "union": "R",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0460",
+      "cuerda": "p1",
+      "grupo": 0,
+      "valor": 17,
+      "largo": 17.5,
+      "union": "V",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0583",
+      "cuerda": "p7",
+      "grupo": 4,
+      "valor": 40,
+      "largo": 7.0,
+      "union": "R",
+      "okr_cls_ord": "",
+      "cat": "PENDANT_P_PURO",
+      "confirmatorio": true,
+      "H": true,
+      "H_izq": false,
+      "H_der": true,
+      "H_ident": false,
+      "H3": false
+    }
+  ],
+  "motivadores_maestro_14": [
+    {
+      "kh_id": "AS006",
+      "cuerda": "p7",
+      "grupo": 1,
+      "valor": 105,
+      "largo": 22.5,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "AS006",
+      "cuerda": "p14",
+      "grupo": 3,
+      "valor": 120,
+      "largo": 40.0,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "AS006",
+      "cuerda": "p21",
+      "grupo": 5,
+      "valor": 127,
+      "largo": 33.0,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "AS006",
+      "cuerda": "p28",
+      "grupo": 7,
+      "valor": 138,
+      "largo": 31.0,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "AS006",
+      "cuerda": "p35",
+      "grupo": 9,
+      "valor": 140,
+      "largo": 42.0,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "AS006",
+      "cuerda": "p42",
+      "grupo": 11,
+      "valor": 93,
+      "largo": 15.5,
+      "union": "T",
+      "okr_cls_ord": "",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0277",
+      "cuerda": "p7",
+      "grupo": 1,
+      "valor": 60,
+      "largo": 29.0,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0277",
+      "cuerda": "p19",
+      "grupo": 4,
+      "valor": 13,
+      "largo": 44.0,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0277",
+      "cuerda": "p30",
+      "grupo": 6,
+      "valor": 100,
+      "largo": 40.0,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": true,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0277",
+      "cuerda": "p41",
+      "grupo": 8,
+      "valor": 120,
+      "largo": 46.0,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0482",
+      "cuerda": "p1",
+      "grupo": 0,
+      "valor": 283,
+      "largo": 22.5,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0482",
+      "cuerda": "p8",
+      "grupo": 2,
+      "valor": 290,
+      "largo": 23.5,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0482",
+      "cuerda": "p25",
+      "grupo": 5,
+      "valor": 288,
+      "largo": 22.0,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": true,
+      "H_izq": true,
+      "H_der": false,
+      "H_ident": true,
+      "H3": false
+    },
+    {
+      "kh_id": "KH0482",
+      "cuerda": "p34",
+      "grupo": 7,
+      "valor": 316,
+      "largo": 28.5,
+      "union": "U",
+      "okr_cls_ord": "T",
+      "cat": "TOP_CORD_T_EXPLICITO",
+      "confirmatorio": false,
+      "H": false,
+      "H_izq": false,
+      "H_der": false,
+      "H_ident": false,
+      "H3": false
+    }
+  ],
+  "KH0696_p32_nota_fisica": {
+    "Cord_Name": "p32",
+    "Twist": "S",
+    "Attachment": "U",
+    "Knots": "1S(1.8,Z),100;4S(12.8,Z),40;9L(17.6,Z),9",
+    "Length": "59.6",
+    "Termination": "K",
+    "Thickness": "0.0",
+    "Color": "W",
+    "Value": "149",
+    "Alt_Value": "0",
+    "Position": null,
+    "Notes": "Loop thru P33-p38, animal fiber (hair?) thru cord, two ply cord"
+  },
+  "direccionalidad_TOP_CORD_T_conf": {
+    "hits_izq": 48,
+    "hits_der": 13,
+    "hits_der_por_quipu": {
+      "KH0358": 6,
+      "KH0359": 4,
+      "KH0405": 2,
+      "QU009": 1
+    }
+  },
+  "tiempo_s": 6.3
+}

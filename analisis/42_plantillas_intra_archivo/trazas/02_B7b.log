@@ -1,0 +1,49 @@
+=== 02_B7b_potencia.py — P07b v1.1 (2026-12-02T18:50:20) ===
+[HASH] 18 SHA-256 (§0.2 + preregistro + E0) coinciden
+[CONF] ESCALON_2: n_b7 = 50, n_std = 200; descriptivas n = 30; B6b veredicto = CALIBRADO
+[UMBRALES] LOTE@0.0167 = 2.019e-05, LOTE@0.05 = 6.056e-05, PROC@0.0167 = 2.541e-06, PROC@0.05 = 7.624e-06
+[ELEG] A = 513 (E0: 513), B = 367 (E0: 367)
+[RECEPTORES] A/LOTE: 228, A/PROC: 1648, B/LOTE: 115, B/PROC: 2113
+[A_LOTE_L15_ruido] LOTE@0.0167: 2/50 = 0.040 [0.011, 0.135]; LOTE@0.05: 5/50 = 0.100 [0.043, 0.214]; solo-C 0/50 (77.9 s)
+[A_PROC_L20_ruido] PROC@0.0167: 10/50 = 0.200 [0.112, 0.330]; PROC@0.05: 14/50 = 0.280 [0.175, 0.417] (656.6 s)
+[A_LOTE_L10_exacta] LOTE@0.0167: 1/30 = 0.033 [0.006, 0.167]; LOTE@0.05: 1/30 = 0.033 [0.006, 0.167]; solo-C 0/30 (7.4 s)
+[A_LOTE_L10_ruido] LOTE@0.0167: 1/30 = 0.033 [0.006, 0.167]; LOTE@0.05: 1/30 = 0.033 [0.006, 0.167]; solo-C 0/30 (6.7 s)
+[A_LOTE_L15_exacta] LOTE@0.0167: 8/30 = 0.267 [0.142, 0.445]; LOTE@0.05: 12/30 = 0.400 [0.246, 0.577]; solo-C 0/30 (53.1 s)
+[A_LOTE_L20_exacta] LOTE@0.0167: 20/30 = 0.667 [0.488, 0.808]; LOTE@0.05: 20/30 = 0.667 [0.488, 0.808]; solo-C 0/30 (35.6 s)
+[A_LOTE_L20_ruido] LOTE@0.0167: 8/30 = 0.267 [0.142, 0.445]; LOTE@0.05: 11/30 = 0.367 [0.219, 0.545]; solo-C 0/30 (77.1 s)
+[A_LOTE_L30_exacta] LOTE@0.0167: 28/30 = 0.933 [0.787, 0.982]; LOTE@0.05: 28/30 = 0.933 [0.787, 0.982]; solo-C 0/30 (85.7 s)
+[A_LOTE_L30_ruido] LOTE@0.0167: 15/30 = 0.500 [0.332, 0.668]; LOTE@0.05: 18/30 = 0.600 [0.423, 0.754]; solo-C 0/30 (139.2 s)
+[A_PROC_L30_ruido] LOTE@0.0167: 20/30 = 0.667 [0.488, 0.808]; LOTE@0.05: 21/30 = 0.700 [0.521, 0.833]; PROC@0.0167: 11/30 = 0.367 [0.219, 0.545]; PROC@0.05: 17/30 = 0.567 [0.392, 0.726] (483.3 s)
+[B_LOTE_g5_exacta] LOTE@0.0167: 0/30 = 0.000 [0.000, 0.114] (sin NMI 0); LOTE@0.05: 0/30 = 0.000 [0.000, 0.114] (sin NMI 0); solo-C 2/30 (0.1 s)
+[B_LOTE_g5_ruido] LOTE@0.0167: 0/30 = 0.000 [0.000, 0.114] (sin NMI 0); LOTE@0.05: 0/30 = 0.000 [0.000, 0.114] (sin NMI 0); solo-C 0/30 (0.1 s)
+[B_LOTE_g8_exacta] LOTE@0.0167: 0/30 = 0.000 [0.000, 0.114] (sin NMI 0); LOTE@0.05: 2/30 = 0.067 [0.018, 0.213] (sin NMI 2); solo-C 6/30 (0.5 s)
+[B_LOTE_g8_ruido] LOTE@0.0167: 2/30 = 0.067 [0.018, 0.213] (sin NMI 2); LOTE@0.05: 2/30 = 0.067 [0.018, 0.213] (sin NMI 2); solo-C 2/30 (0.4 s)
+[B_LOTE_g12_exacta] LOTE@0.0167: 13/30 = 0.433 [0.274, 0.608] (sin NMI 13); LOTE@0.05: 18/30 = 0.600 [0.423, 0.754] (sin NMI 18); solo-C 7/30; receptores distintos 21 (con reemplazo) (2.6 s)
+[B_LOTE_g12_ruido] LOTE@0.0167: 5/30 = 0.167 [0.073, 0.336] (sin NMI 5); LOTE@0.05: 10/30 = 0.333 [0.192, 0.512] (sin NMI 10); solo-C 11/30; receptores distintos 21 (con reemplazo) (1.8 s)
+[B_LOTE_g20_exacta] LOTE@0.0167: 29/30 = 0.967 [0.833, 0.994] (sin NMI 29); LOTE@0.05: 29/30 = 0.967 [0.833, 0.994] (sin NMI 29); solo-C 0/30; receptores distintos 12 (con reemplazo) (3.2 s)
+[B_LOTE_g20_ruido] LOTE@0.0167: 24/30 = 0.800 [0.627, 0.905] (sin NMI 24); LOTE@0.05: 26/30 = 0.867 [0.703, 0.947] (sin NMI 26); solo-C 3/30; receptores distintos 12 (con reemplazo) (5.0 s)
+[B_LOTE_g12_bicromatica] LOTE@0.0167: 15/30 = 0.500 [0.332, 0.668] (sin NMI 15); LOTE@0.05: 19/30 = 0.633 [0.455, 0.781] (sin NMI 19); solo-C 13/30; receptores distintos 21 (con reemplazo) (5.6 s)
+[B_LOTE_g20_bicromatica] LOTE@0.0167: 25/30 = 0.833 [0.664, 0.927] (sin NMI 25); LOTE@0.05: 27/30 = 0.900 [0.744, 0.965] (sin NMI 27); solo-C 4/30; receptores distintos 12 (con reemplazo) (5.0 s)
+
+=== Controles positivos reales (§6.3.7) ===
+[CTRL] UR118~UR119 A @LOTE: T = 4.44, p ≈ 0.00645, filtro True, recuperado@0.05 False, @0.0167 False
+[CTRL] UR118~UR119 B @LOTE: T = 5.42, p ≈ 7.81e-05, filtro True, recuperado@0.05 False, @0.0167 False, p_NMI = 0.0182
+[CTRL] UR064~UR068 A @PROC: T = 4.93, p ≈ 0.00381, filtro True, recuperado@0.05 False, @0.0167 False
+[CTRL] UR066~UR067 A @PROC: T = 2.93, p ≈ 0.0173, filtro True, recuperado@0.05 False, @0.0167 False
+[CTRL] UR053B~UR053C A @LOTE: T = -1.49, p ≈ 1, filtro False, recuperado@0.05 False, @0.0167 False
+[CTRL] UR006~UR009 A @PROC: T = 1.75, p ≈ 1, filtro False, recuperado@0.05 False, @0.0167 False
+[CTRL] UR006~UR009 B @PROC: T = 0.03, p ≈ 1, filtro False, recuperado@0.05 False, @0.0167 False, p_NMI = nan
+[CTRL] recuperados (3 principales, alfa_F2 = 0.05): 0/3 -> {'UR118~UR119': False, 'UR064~UR068': False, 'UR066~UR067': False}
+
+=== B7b-F1 (§6.3.6, B10): línea base sintética de señuelos + siembras locales al par ===
+[F1|base] señuelos A 2500: z medio -0.442 (sd 2.577); B 2000: -0.122 (0.876); fracción F1b-elegible 0.044 (16 s)
+[F1|siembras] A 1876 pares × 2: z medio -18.40 (mediana 4.61); B 2228 × 2: 3.65 (mediana 3.56); F1b-elegibles 3337/3752 (81 s)
+[F1|universo] quipus 534; pares A 46,001 (inter 44,121; E0 44,121); B 67,151 (inter 64,923; E0 64,923); unidades con >= 2 elegibles 102
+[F1|estratos] 73 estratos (reg × tercil × region × patrón); 21 singletons
+[F1 pi = 0.02] F1a @0.0167: 4/100 = 0.040 [0.016, 0.098] (p mediana 0.2742); F1b @0.0167: 98/100 = 0.980 [0.930, 0.995] (p mediana 0.0010) (22 s)
+[F1 pi = 0.05] F1a @0.0167: 32/100 = 0.320 [0.237, 0.417] (p mediana 0.0490); F1b @0.0167: 100/100 = 1.000 [0.963, 1.000] (p mediana 0.0010) (23 s)
+[F1 pi = 0.1] F1a @0.0167: 83/100 = 0.830 [0.745, 0.891] (p mediana 0.0020); F1b @0.0167: 100/100 = 1.000 [0.963, 1.000] (p mediana 0.0010) (24 s)
+
+[§6.3.8] {'POTENCIA_F2_LOTE': False, 'POTENCIA_F2_ARCHIVO': False, 'POTENCIA_F1': False, 'CONTROLES_OK': False} (LOTE 0.040, PROC 0.200, F1a@pi=0.05 0.320, controles 0/3)
+[§6.4] detectadas solo por C (umbral z = 4.105, equivalente a LOTE@0.0167): 48/560
+[OUT] B7b.json escrito (1807 s)

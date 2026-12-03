@@ -1,0 +1,76 @@
+{
+  "version": "P07b v1.1",
+  "fecha": "2026-12-02T18:20:02",
+  "hilos": 20,
+  "python": "3.13.14",
+  "numba": "0.68.0",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "n_alineamientos": 100000,
+  "segundos": 1.0338,
+  "celdas": 1635414000.0,
+  "celdas_por_s": 1581950251.1188533,
+  "celdas_medias_intra_A": 15761.859333685881,
+  "celdas_medias_intra_B": 588.8949485918641,
+  "celdas_medias_A_corpus": 11998.359677022943,
+  "celdas_medias_B_corpus": 615.2687895819258,
+  "limite_min": 60.0,
+  "escalera": [
+    {
+      "escalon": "ESCALON_0",
+      "n_b7": 100,
+      "n_std": 500,
+      "minutos": 341.61,
+      "por_componente_min": {
+        "F1": 4.83,
+        "F2": 0.76,
+        "B6b": 39.71,
+        "B7b": 296.31
+      }
+    },
+    {
+      "escalon": "ESCALON_1",
+      "n_b7": 50,
+      "n_std": 500,
+      "minutos": 224.91,
+      "por_componente_min": {
+        "F1": 4.83,
+        "F2": 0.76,
+        "B6b": 39.71,
+        "B7b": 179.62
+      }
+    },
+    {
+      "escalon": "ESCALON_2",
+      "n_b7": 50,
+      "n_std": 200,
+      "minutos": 214.64,
+      "por_componente_min": {
+        "F1": 4.83,
+        "F2": 0.57,
+        "B6b": 29.66,
+        "B7b": 179.59
+      }
+    }
+  ],
+  "escalon_congelado": "ESCALON_2",
+  "A4": {
+    "ok": true,
+    "max_abs_delta": 1.2623990322424561e-05,
+    "pares": [
+      "AS101 - Part 2~KH0042",
+      "KH0110~KH0132",
+      "KH0155~KH0161",
+      "KH0241~KH0242",
+      "KH0301~KH0307",
+      "KH0428~KH0430",
+      "KH0464~KH0465",
+      "KH0498~KH0499",
+      "KH0517~KH0519",
+      "KH0545~KH0552"
+    ]
+  },
+  "determinismo": {
+    "ok": true
+  },
+  "supuestos_modelo": "F1: 400 réplicas por par (A x2 variantes); F2/B6b: n_std + B0 + 5 % a B1 + 2 % a secuencial (~4e3 réplicas); banco B6b = 40 x m_F2 + 100 x 350 pares; B7b decisivo: certificación a ln(1000)/umbral réplicas (techo 2e6), 3 nulos x 2 variantes"
+}

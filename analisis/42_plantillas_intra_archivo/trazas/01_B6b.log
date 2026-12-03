@@ -1,0 +1,100 @@
+=== 01_B6b_diagnostico_y_senuelos.py — P07b v1.1 (2026-12-02T18:26:59) ===
+[HASH] 18 SHA-256 (§0.2 + preregistro + E0) coinciden
+[CONF] escalón ESCALON_2 (n_std = 200, n_b7 = 50); m_A = 1891 (233 LOTE), m_B = 2237 (117 LOTE), w_LOTE = 5.0, w_PROC = 0.629434; BC: B0 = 50, B1 = 2000, h = 10, L = 2,000,000; parada rechazable < 2.541e-06, no rechazable > 0.001429
+
+=== B6b-D (§6.1): reejecución literal del B6 de P07 ===
+[B6b-D] Cohorte A de P07: 513 quipus; pares conocidos 34
+[B6b-D] colores UR = 797, colores AS = 764 -> mapeo P07 inyectivo
+[B6b-D] corpus  0: 3600 pares, pasan filtro 18, BC 0, FP 0
+[B6b-D] corpus  1: 3600 pares, pasan filtro 15, BC 0, FP 0
+[B6b-D] corpus  2: 3598 pares, pasan filtro 22, BC 0, FP 0
+[B6b-D] corpus  3: 3599 pares, pasan filtro 15, BC 0, FP 0
+[B6b-D] corpus  4: 3599 pares, pasan filtro 25, BC 1, FP 1
+[B6b-D] corpus  5: 3600 pares, pasan filtro 25, BC 2, FP 2
+[B6b-D] corpus  6: 3599 pares, pasan filtro 19, BC 0, FP 0
+[B6b-D] corpus  7: 3599 pares, pasan filtro 16, BC 0, FP 0
+[B6b-D] corpus  8: 3600 pares, pasan filtro 25, BC 2, FP 0
+[B6b-D] corpus  9: 3599 pares, pasan filtro 27, BC 2, FP 0
+[B6b-D] corpus 10: 3598 pares, pasan filtro 35, BC 2, FP 0
+[B6b-D] corpus 11: 3598 pares, pasan filtro 11, BC 0, FP 0
+[B6b-D] corpus 12: 3600 pares, pasan filtro 3, BC 0, FP 0
+[B6b-D] corpus 13: 3598 pares, pasan filtro 16, BC 0, FP 0
+[B6b-D] corpus 14: 3600 pares, pasan filtro 19, BC 1, FP 1
+[B6b-D] corpus 15: 3600 pares, pasan filtro 18, BC 0, FP 0
+[B6b-D] corpus 16: 3599 pares, pasan filtro 19, BC 0, FP 0
+[B6b-D] corpus 17: 3598 pares, pasan filtro 10, BC 0, FP 0
+[B6b-D] corpus 18: 3600 pares, pasan filtro 20, BC 1, FP 0
+[B6b-D] corpus 19: 3600 pares, pasan filtro 12, BC 0, FP 0
+[B6b-D] FP por corpus = [0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+[B6b-D] Referencia P07   = [0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0] -> REPRODUCIDO
+[B6b-D]   FP corpus 4: UR195 (KH0433) ~ UR1088 (KH0101) | museos 'Ethnologisches Museum, Berlin, Germany' / 'Museum Fur Volkerkunde, Munich, W. Germany' | inv '63040' / 'G3297' | len 133/87 n_aln 21 | p = (5e-06, 5e-06, 1e-05) q = 0.036 | coinc 19 (auto/colisión 7) | n_eff 3.0 racha 0.048 -> causa (a)
+[B6b-D]      UR : MB LG W MB LG W MB LG W KB LG W MB LG W MB LG W KB LG W
+[B6b-D]      AS→: MB LG W MB LG W MB LG W MB LG W MB LG W MB LG W MB LG W   (orig: YB W:YB W YB W:YB W YB W:YB W YB W:YB W YB W:YB W YB W:YB W YB W:YB W)
+[B6b-D]      mapeo: W->W(auto); W:YB->LG; YB->MB
+[B6b-D]   FP corpus 5: UR195 (KH0433) ~ UR1088 (KH0101) | museos 'Ethnologisches Museum, Berlin, Germany' / 'Museum Fur Volkerkunde, Munich, W. Germany' | inv '63040' / 'G3297' | len 133/87 n_aln 21 | p = (5e-06, 5e-06, 5e-06) q = 0.018 | coinc 19 (auto/colisión 6) | n_eff 3.439 racha 0.048 -> causa (a)
+[B6b-D]      UR : MB LG W MB LG W MB LG W KB LG W MB LG W MB LG W KB LG W
+[B6b-D]      AS→: MB LG W MB LG W MB LG W MB LG W MB LG W MB LG MB KB LG W   (orig: YB W:YB W YB W:YB W YB W:YB W YB W:YB W YB W:YB W YB W:YB YB DB W:YB W)
+[B6b-D]      mapeo: DB->KB; W->W(auto); W:YB->LG; YB->MB
+[B6b-D]   FP corpus 5: UR195 (KH0433) ~ UR1034 (KH0042) | museos 'Ethnologisches Museum, Berlin, Germany' / 'National Museum, Smithsonian, Washington, D.C.' | inv '63040' / '365240' | len 133/108 n_aln 57 | p = (5e-06, 2e-05, 5e-06) q = 0.036 | coinc 43 (auto/colisión 19) | n_eff 2.765 racha 0.263 -> causa (a)
+[B6b-D]      UR : AB AB AB AB AB AB AB AB AB W:MB W:MB W:MB W:MB W:MB W:MB W:MB W:MB W:MB W W MB W MB W MB W MB W MB W MB W MB W MB W MB W MB MB W MB W LG MB W LG MB W MB W MB W MB W MB W
+[B6b-D]      AS→: AB AB AB AB AB AB AB AB AB W W W W W W W W W W W W W W W MB W MB W MB W MB W MB W MB W MB W AB MB W MB W AB MB W AB MB W MB W MB W MB W MB W   (orig: LB LB LB LB LB LB LB LB LB W W W W W W W W W W W W W W W YB W YB W YB W YB W YB W YB W YB W LB YB W YB W LB YB W LB YB W YB W YB W YB W YB W)
+[B6b-D]      mapeo: LB->AB; W->W(auto); YB->MB
+[B6b-D]   FP corpus 14: UR195 (KH0433) ~ UR1088 (KH0101) | museos 'Ethnologisches Museum, Berlin, Germany' / 'Museum Fur Volkerkunde, Munich, W. Germany' | inv '63040' / 'G3297' | len 133/87 n_aln 30 | p = (5e-06, 5e-06, 1e-05) q = 0.036 | coinc 25 (auto/colisión 0) | n_eff 3.726 racha 0.067 -> causa (a)
+[B6b-D]      UR : W:MB KB LG W KB LG W MB LG W MB LG W MB LG W KB LG W MB LG W MB LG W KB LG W W MB
+[B6b-D]      AS→: W:MB W LG W MB LG W MB LG W MB LG W MB LG W MB LG W MB LG W MB LG W MB LG W:KB W MB   (orig: DB YB W:YB YB W W:YB YB W W:YB YB W W:YB YB W W:YB YB W W:YB YB W W:YB YB W W:YB YB W W:YB MB YB W)
+[B6b-D]      mapeo: DB->W:MB; MB->W:KB; W->MB; W:YB->LG; YB->W
+[B6b-D] causas: {'a': 4} (57.4 s)
+
+=== B6b (§6.2): banco único de señuelos ===
+[BANCO A] UR 238 x AS nativos 108 = 25,704; exclusiones (primer motivo): {'ELEGIBLE': 23836, 'MUSEO': 1542, 'PROCEDENCIA': 7, 'ARCHIVO': 285, 'INVENTARIO': 17, 'COPIA_CONOCIDA': 1, 'REGION': 16}
+[BANCO A] pares únicos a evaluar: 23,836 (banco completo, sin muestreo)
+[BANCO B] UR 173 x AS nativos 80 = 13,840; exclusiones (primer motivo): {'ELEGIBLE': 12738, 'MUSEO': 904, 'INVENTARIO': 6, 'PROCEDENCIA': 5, 'ARCHIVO': 175, 'REGION': 12}
+[BANCO B] pares únicos a evaluar: 12,738 (banco completo, sin muestreo)
+[MAPEO A] colores UR = 797, AS = 543; biyección por rango 1-a-1; códigos sintéticos X = 0; auto-asignaciones (coincidencia exacta de rango) = 3
+[B6b|A] 1,000/23,836 pares (93 s, ETA 2129 s)
+[B6b|A] 2,000/23,836 pares (96 s, ETA 1051 s)
+[B6b|A] 3,000/23,836 pares (100 s, ETA 694 s)
+[B6b|A] 4,000/23,836 pares (104 s, ETA 517 s)
+[B6b|A] 5,000/23,836 pares (108 s, ETA 406 s)
+[B6b|A] 6,000/23,836 pares (111 s, ETA 331 s)
+[B6b|A] 7,000/23,836 pares (114 s, ETA 274 s)
+[B6b|A] 8,000/23,836 pares (117 s, ETA 231 s)
+[B6b|A] 9,000/23,836 pares (123 s, ETA 203 s)
+[B6b|A] 10,000/23,836 pares (128 s, ETA 176 s)
+[B6b|A] 11,000/23,836 pares (131 s, ETA 153 s)
+[B6b|A] 12,000/23,836 pares (133 s, ETA 131 s)
+[B6b|A] 13,000/23,836 pares (135 s, ETA 113 s)
+[B6b|A] 14,000/23,836 pares (137 s, ETA 96 s)
+[B6b|A] 15,000/23,836 pares (139 s, ETA 82 s)
+[B6b|A] 16,000/23,836 pares (144 s, ETA 70 s)
+[B6b|A] 17,000/23,836 pares (150 s, ETA 60 s)
+[B6b|A] 18,000/23,836 pares (154 s, ETA 50 s)
+[B6b|A] 19,000/23,836 pares (163 s, ETA 42 s)
+[B6b|A] 20,000/23,836 pares (167 s, ETA 32 s)
+[B6b|A] 21,000/23,836 pares (171 s, ETA 23 s)
+[B6b|A] 22,000/23,836 pares (176 s, ETA 15 s)
+[B6b|A] 23,000/23,836 pares (181 s, ETA 7 s)
+[B6b|A] 23,836 pares en 182 s
+[B6b|B] 2,000/12,738 pares (0 s, ETA 2 s)
+[B6b|B] 4,000/12,738 pares (1 s, ETA 1 s)
+[B6b|B] 6,000/12,738 pares (162 s, ETA 182 s)
+[B6b|B] 8,000/12,738 pares (205 s, ETA 122 s)
+[B6b|B] 10,000/12,738 pares (206 s, ETA 56 s)
+[B6b|B] 12,000/12,738 pares (210 s, ETA 13 s)
+[B6b|B] 12,738 pares en 210 s
+[BANCO] evaluados: A 23,836 (182 s; filtro OK 627), B 12,738 (210 s; filtro OK 1,119)
+[BANCO A] etapas: {'FILTRO': 23209, 'B0': 592, 'B1': 30, 'SEQ': 5}; min p = 0.00012; #p<=1e-3 = 1, #p<=1e-4 = 0
+[BANCO B] etapas: {'FILTRO': 11619, 'B0': 946, 'B1': 152, 'SEQ': 21}; min p = 1.5e-06; #p<=1e-3 = 6, #p<=1e-4 = 3
+[GUMBEL] p_Gumbel(N2) < 1e-3: 21 / 627 con filtro (0.03349); < 1e-4: 10 (0.01595) [esperado bajo calibración: 1e-3, 1e-4]
+
+[ARCHIVO] FP por corpus (40) = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; Simes rechaza en 9/40 -> X_40 = 0 (OK, umbral <= 4)
+[LOTE] FP por corpus (100) = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> X_100 = 2 (OK, umbral <= 9)
+[COLA] t = 6.056e-05: N_t = 3, n t = 2.215, N_t/(n t) = 1.35, P_Poisson = 0.381 -> OK
+[COLA] t = 7.624e-06: N_t = 1, n t = 0.2788, N_t/(n t) = 3.59, P_Poisson = 0.243 -> OK
+[COLA] t = 2.541e-06: N_t = 1, n t = 0.09293, N_t/(n t) = 10.8, P_Poisson = 0.0887 -> OK
+[DEPENDENCIA] banco A 23,836 / B 12,738 pares distintos; fracción media compartida entre corpus: ARCHIVO_A 0.0797, ARCHIVO_B 0.1760, LOTE_A 0.0099, LOTE_B 0.0092
+[FP] filas 2 (1 pares únicos); causas {'b': 2}
+[FP]   A UR010 (KH0246) ~ AS207A (KH0225): p = 0.00012, etapa SEQ, n_aln 18, causa (b)
+
+[VEREDICTO B6b] CALIBRADO; remediacion_aplicada = False
+=== FIN (454.7 s) ===

@@ -1,0 +1,47 @@
+=== 03_ejecutar_F1.py — P07b v1.1, Familia 1 (2026-12-02T19:47:09) ===
+[HASH] 20/20 SHA-256 (§0.2 + preregistro + E0 + E1/MANIFEST) coinciden
+[CONF] B6b veredicto = CALIBRADO; 20 hilos Numba
+[ELEG] A = 513, B = 367 (= E0)
+[ETIQ] listas reconstruidas = E0 en las 4128 filas intra; totales (todo par): visto 20, expuesto 30, control 5, copia conocida 33, duplicados 8
+[UNIDADES] 125 unidades (B4); 102 con >= 2 quipus elegibles; LOTE 79; motivadoras ['conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287', 'procedencia:incahuasi']; pachacamac ['procedencia:pachacamac']
+[UNIVERSO A] 46,023 pares; intra 1,896 / inter 44,127; tras duplicados: intra 1,895, inter 44,121 (E0 inter: 44,121); excluidos por etiqueta (incl. dup): 33
+[UNIVERSO B] 67,161 pares; intra 2,237 / inter 64,924; tras duplicados: intra 2,237, inter 64,923 (E0 inter: 64,923); excluidos por etiqueta (incl. dup): 29
+    [Z] 10,000/113,122 pares (103 s)
+    [Z] 20,000/113,122 pares (216 s)
+    [Z] 30,000/113,122 pares (303 s)
+    [Z] 40,000/113,122 pares (385 s)
+    [Z] 50,000/113,122 pares (458 s)
+    [Z] 60,000/113,122 pares (467 s)
+    [Z] 70,000/113,122 pares (473 s)
+    [Z] 80,000/113,122 pares (479 s)
+    [Z] 90,000/113,122 pares (486 s)
+    [Z] 100,000/113,122 pares (492 s)
+    [Z] 110,000/113,122 pares (499 s)
+[Z] 113,122 pares × 400 réplicas en 501 s; z_pair medio A -922244638.239, B -12.174; recortados a [-5, 10]: 3450
+[E_estrat] 16,882 pares con n_anudados >= 8 × 1000 permutaciones (7 s)
+[SALIDA] F1_z_pares.csv.gz: 113,122 filas (z_N1, z_N3, z_pair, valores, E_estrat)
+
+=== P07b.F1a (§4.1) ===
+[F1a] pares en F1a: A intra 1,810 / inter 42,790; B intra 2,170 / inter 62,728; excluidos tasa >= 0.25: 3624
+[F1a|estratos] 73 estratos (reg × tercil × region × patrón); 21 singletons
+[F1a] T_F1a = 0.4293 (A 0.2163 + B 0.2130); p = 0.03600 (B = 10,000; nulo 0.0404 ± 0.2099) (3 s)
+[F1a|boot] IC 95 % (percentil, 2,000 remuestreos de 102 unidades; inter fijo) = [0.0231, 0.9057]; media de unidades A -0.3145 vs inter -0.5308; B 0.0849 vs inter -0.1281
+[F1a|sec i_LOTE] T = 0.4320, p = 0.05639
+[F1a|sec ii_A] T = 0.2163, p = 0.16698
+[F1a|sec ii_B] T = 0.2130, p = 0.00620
+[F1a|sec iii_ponderado_por_par] T = -0.0135, p = 0.46965
+
+=== P07b.F1b (§4.2) ===
+[F1b] intra con n_anudados >= 8: 409 (A 182, B 227); seleccionados observados (tasa < 0.15): 391 (A 177, B 214)
+[F1b] tau_F1b = -0.0288 (tau_A -0.0101, n_A 177; tau_B -0.0442, n_B 214); p = 0.83322 (B = 10,000; nulo 0.0043 ± 0.0336; n seleccionados por réplica 392.6) (8 s)
+[F1b|invariancia] max_p |media nula de rho - E_estrat| = 0.0293 (Monte Carlo, 10,000 réplicas)
+[F1b|inter] tau_inter = -0.0020 (A -0.0054, n 2,483; B -0.0009, n 8,308); tau_intra - tau_inter = -0.0268, p(etiquetas, 1,000) = 0.9570 (8 s)
+
+=== Robustez §4.4 ===
+[ROB 1_sin_motivadores] F1a T = 0.4450, p = 0.03420; F1b tau = -0.0323, p = 0.83532 (n = 277)
+[ROB 2_sin_pachacamac] F1a T = 0.4366, p = 0.03550; F1b tau = 0.0541, p = 0.15968 (n = 164)
+[ROB 4_sin_EXPUESTO_P07] F1a T = 0.4297, p = 0.03580; F1b tau = -0.0286, p = 0.83232 (n = 390)
+[ROB 3_dejar_uno_fuera] 102 unidades (22 s): F1a p ∈ [0.02550, 0.09529], máx |Δp| = +0.05929 (procedencia:arica | playa miller #6); F1b p ∈ [0.1508, 0.8911], máx |Δp| = -0.6793 (procedencia:pachacamac; referencia p con 1,000 réplicas = 0.8302)
+[BANDERAS] F1a: {'0.0500': []}; F1b: primaria no rechaza en ningún umbral Holm
+
+[SALIDA] F1.json; tiempo total 561 s

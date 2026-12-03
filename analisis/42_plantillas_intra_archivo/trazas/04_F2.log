@@ -1,0 +1,104 @@
+=== 04_ejecutar_F2.py — P07b v1.1, Familia 2 (2026-12-02T22:56:09) ===
+[HASH] 20/20 SHA-256 (§0.2 + preregistro + E0 + E1/MANIFEST) coinciden
+[CONF] B6b = CALIBRADO; escalón ESCALON_2 (n_std = 200); 20 hilos Numba
+[DEN] m_F2 = 4,128 (A 1,891, B 2,237); w_LOTE = 5.0, w_PROC = 0.629434; p_forzado_1 = 24; rango 1 (0.0167): LOTE 2.019e-05, PROC 2.541e-06
+    [EVAL] 200/4,128 (1 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 400/4,128 (1 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 600/4,128 (3 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 800/4,128 (12 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 1,000/4,128 (13 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 1,200/4,128 (14 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 1,400/4,128 (15 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 1,600/4,128 (16 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 1,800/4,128 (16 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 2,000/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 2,200/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 2,400/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 2,600/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 2,800/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 3,000/4,128 (17 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 3,200/4,128 (18 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 3,400/4,128 (18 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 3,600/4,128 (18 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 3,800/4,128 (20 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+    [EVAL] 4,000/4,128 (22 s); umbral BH vigente (0.05) LOTE 6.06e-05, PROC 7.62e-06
+[EVAL] 4,128 pares en 22 s
+[REAPERTURA 1] umbral BH final (0.05): LOTE 6.06e-05, PROC 7.62e-06; reabiertos 0
+[NR_N2] UR1033C~UR1033D (A, LOTE, 1/D = 6.31e-05): T = -1.951, p = 1 (FILTRO)
+[NR_N2] AS092~AS093 (A, LOTE, 1/D = 0.000123): T = 0.000, p = 1 (FILTRO)
+[NR_N2] AS202~AS203 (A, LOTE, 1/D = 0.00179): T = -1.438, p = 1 (FILTRO)
+[NR_N2] UR257~UR260 (A, LOTE, 1/D = 0.000744): T = -0.032, p = 1 (FILTRO)
+[VALORES] 36 pares (p_real <= 0.01 o p_forzado_1) x 1000 permutaciones (0 s)
+[NMI] 10 pares B x 10,000 permutaciones de bloques de grupo (0 s)
+
+=== Holm (§5.2) ===
+[HOLM] paso 1: F1a p = 0.035996 vs 0.0167 -> no rechazada
+[HOLM] paso 2: F2 p = 0.473096 vs 0.0250 -> no rechazada
+[HOLM] paso 3: F1b p = 0.833217 vs 0.0500 -> no rechazada
+[SIN_RESOLUCION_F2] pares en techo L: 0; sin resolución a alpha 0.0500: 0 []
+[F2] p_F2 (Simes ponderado, p_forzado_1 := 1) = 0.473096; sin EXPUESTO_P07 = 0.473096; alpha_F2 = None
+[F2] pares filtrados (p = 1): A 1760, B 2015; p_real <= 1e-3: 8; p_real <= 1e-2: 19
+[BH] nivel 0.0500 (HIPOTÉTICO: H_F2 no rechazada): BH_w 0, BY_w 0, BH_unw 0, sin EXPUESTO 0; con NMI (B) 0
+[ESPECIFICIDAD] 28 pares; 2,990 alineamientos de referencia (0 s); FORMULARIO_GENERICO_DEL_CORPUS 15, PLANTILLA_DE_PAR 10, PLANTILLA_DE_ARCHIVO 2, SIN_UNIDAD_GE4 1
+[A4] 14 pares reales x 3 nulos x 200 réplicas x 2 variantes: max|f32-f64| = 2.404e-05 -> OK (umbral 1e-4); int16 no habilitado
+[A4] 14 candidatos de Etapa 2 (A): max|f32 - f64| = 2.404e-05 -> OK
+
+=== Replicación p_forzado_1 (p real vs rango 1 del nivel) ===
+[VISTO_EN_P07] UR053A~UR053C (A, LOTE): T = 7.011, p = 7.615e-06 [RECHAZABLE] vs 6.06e-05 -> ALCANZA
+[VISTO_EN_P07] UR268~UR273B (B, PROC): T = 5.466, p = 0.0001044 [H cota B2] vs 7.62e-06 -> no
+[VISTO_EN_P07] UR118~UR119 (B, LOTE): T = 5.347, p = 0.0001336 [H cota B2] vs 6.06e-05 -> no
+[VISTO_EN_P07] UR268~UR275 (B, PROC): T = 5.221, p = 0.0001638 [H cota B2] vs 7.62e-06 -> no
+[VISTO_EN_P07] UR064~UR067 (A, PROC): T = 4.710, p = 0.001837 [H cota N1;N3] vs 7.62e-06 -> no
+[VISTO_EN_P07] UR053C~UR053D (A, LOTE): T = 4.551, p = 0.003181 [H cota N1;N2] vs 6.06e-05 -> no
+[VISTO_EN_P07] HP025~HP026 (A, PROC): T = 4.215, p = 0.004398 [H cota N1;N3] vs 7.62e-06 -> no
+[VISTO_EN_P07] UR118~UR119 (A, LOTE): T = 4.677, p = 0.2353 [B0] vs 6.06e-05 -> no
+[VISTO_EN_P07] UR268~UR275 (A, PROC): T = 3.103, p = 0.6471 [B0] vs 7.62e-06 -> no
+[VISTO_EN_P07] UR268~UR273B (A, PROC): T = 3.387, p = 1 [FILTRO] vs 7.62e-06 -> no
+[CONTROL_POSITIVO] UR118~UR119 (B, LOTE): T = 5.347, p = 0.0001336 [H cota B2] vs 6.06e-05 -> no
+[CONTROL_POSITIVO] UR066~UR067 (A, PROC): T = 3.281, p = 0.01049 [B1] vs 7.62e-06 -> no
+[CONTROL_POSITIVO] UR118~UR119 (A, LOTE): T = 4.677, p = 0.2353 [B0] vs 6.06e-05 -> no
+[CONTROL_POSITIVO] UR053B~UR053C (A, LOTE): T = -1.293, p = 1 [FILTRO] vs 6.06e-05 -> no
+[CONTROL_POSITIVO] UR006~UR009 (A, PROC): T = 1.528, p = 1 [B0] vs 7.62e-06 -> no
+[CONTROL_POSITIVO] UR006~UR009 (B, PROC): T = 0.080, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR066~UR067 (A, PROC): T = 3.281, p = 0.01049 [B1] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR232~UR233 (A, LOTE): T = 2.509, p = 0.09804 [B0] vs 6.06e-05 -> no
+[COPIA_VALOR_CONOCIDA] UR009~UR021 (B, PROC): T = 0.552, p = 0.2353 [B0] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR232~UR233 (B, LOTE): T = -0.077, p = 0.549 [B0] vs 6.06e-05 -> no
+[COPIA_VALOR_CONOCIDA] UR255~UR267A (B, PROC): T = -0.359, p = 0.5686 [B0] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR053B~UR053C (A, LOTE): T = -1.293, p = 1 [FILTRO] vs 6.06e-05 -> no
+[COPIA_VALOR_CONOCIDA] UR006~UR009 (A, PROC): T = 1.528, p = 1 [B0] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR006~UR021 (A, PROC): T = -0.233, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] JC009~JC013 (A, PROC): T = 0.058, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR255~UR267A (A, PROC): T = 4.507, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR009~UR021 (A, PROC): T = 0.112, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR006~UR021 (B, PROC): T = 0.767, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] UR006~UR009 (B, PROC): T = 0.080, p = 1 [FILTRO] vs 7.62e-06 -> no
+[COPIA_VALOR_CONOCIDA] JC009~JC013 (B, PROC): T = -0.031, p = 1 [FILTRO] vs 7.62e-06 -> no
+
+=== Top 25 por p_real ===
+[TOP] UR053A~UR053C (A, LOTE, VISTO_EN_P07): T = 7.011, p = 7.615e-06 [RECHAZABLE], q_BH_w = 1, q_BY_w = 1
+[TOP] UR268~UR273B (B, PROC, VISTO_EN_P07): T = 5.466, p = 0.0001044 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR118~UR119 (B, LOTE, CONTROL_POSITIVO): T = 5.347, p = 0.0001336 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR268~UR275 (B, PROC, VISTO_EN_P07): T = 5.221, p = 0.0001638 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR264~UR273B (B, PROC, EXPUESTO_P07): T = 4.986, p = 0.0002879 [H], q_BH_w = 0.609, q_BY_w = 1
+[TOP] UR227~UR228 (A, LOTE, nuevo): T = 4.535, p = 0.000573 [H], q_BH_w = 0.473, q_BY_w = 1
+[TOP] UR1088~UR195 (B, PROC, EXPUESTO_P07): T = 4.130, p = 0.0006899 [H], q_BH_w = 0.905, q_BY_w = 1
+[TOP] UR267B~UR269 (B, PROC, nuevo): T = 4.610, p = 0.0009206 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR064~UR067 (A, PROC, VISTO_EN_P07): T = 4.710, p = 0.001837 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR1121~AS170 (B, PROC, nuevo): T = 3.427, p = 0.002695 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR273A~UR273B (B, LOTE, nuevo): T = 3.602, p = 0.002786 [H], q_BH_w = 0.609, q_BY_w = 1
+[TOP] UR053A~UR053D (A, LOTE, nuevo): T = 3.985, p = 0.002949 [H], q_BH_w = 0.609, q_BY_w = 1
+[TOP] UR053C~UR053D (A, LOTE, VISTO_EN_P07): T = 4.551, p = 0.003181 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR273B~UR275 (B, PROC, nuevo): T = 3.450, p = 0.003555 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] UR267B~UR268 (B, PROC, nuevo): T = 3.181, p = 0.003945 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] HP025~HP026 (A, PROC, VISTO_EN_P07): T = 4.215, p = 0.004398 [H], q_BH_w = 1, q_BY_w = 1
+[TOP] AS075~AS079 (B, LOTE, nuevo): T = 2.869, p = 0.008996 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR283~UR292A (A, PROC, nuevo): T = 2.663, p = 0.009495 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR255~UR256 (B, LOTE, nuevo): T = 2.876, p = 0.009995 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR066~UR067 (A, PROC, CONTROL_POSITIVO): T = 3.281, p = 0.01049 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] HP012~HP017 (A, PROC, nuevo): T = 3.568, p = 0.01099 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR269~UR273B (B, PROC, nuevo): T = 2.910, p = 0.01249 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR263~UR273A (B, PROC, nuevo): T = 3.066, p = 0.01349 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] UR199~HP017 (B, PROC, nuevo): T = 2.564, p = 0.01349 [B1], q_BH_w = 1, q_BY_w = 1
+[TOP] HP003~HP012 (A, PROC, nuevo): T = 3.640, p = 0.01549 [B1], q_BH_w = 1, q_BY_w = 1
+[SALIDA] F2_pares.csv (4,128 filas), F2_resumen.json; tiempo total 25 s

@@ -1,0 +1,188 @@
+{
+  "ciego_a_resultados": true,
+  "insumos_sha256": {
+    "khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+    "maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f"
+  },
+  "nudos_por_tipo_y_direccion": [
+    {
+      "tipo": "S",
+      "dir": "Z",
+      "n": 49306
+    },
+    {
+      "tipo": "S",
+      "dir": "S",
+      "n": 17697
+    },
+    {
+      "tipo": "L",
+      "dir": "S",
+      "n": 12091
+    },
+    {
+      "tipo": "L",
+      "dir": "Z",
+      "n": 10973
+    },
+    {
+      "tipo": "S",
+      "dir": "U",
+      "n": 8052
+    },
+    {
+      "tipo": "E",
+      "dir": "Z",
+      "n": 5339
+    },
+    {
+      "tipo": "L",
+      "dir": "U",
+      "n": 3315
+    },
+    {
+      "tipo": "E",
+      "dir": "S",
+      "n": 2001
+    },
+    {
+      "tipo": "E",
+      "dir": "U",
+      "n": 1015
+    },
+    {
+      "tipo": "SP",
+      "dir": "Z",
+      "n": 199
+    },
+    {
+      "tipo": "''",
+      "dir": "S",
+      "n": 126
+    },
+    {
+      "tipo": "TF",
+      "dir": "S",
+      "n": 126
+    },
+    {
+      "tipo": "''",
+      "dir": "Z",
+      "n": 109
+    },
+    {
+      "tipo": "",
+      "dir": "Z",
+      "n": 59
+    },
+    {
+      "tipo": "SP",
+      "dir": "U",
+      "n": 46
+    },
+    {
+      "tipo": "",
+      "dir": "U",
+      "n": 35
+    },
+    {
+      "tipo": "",
+      "dir": "",
+      "n": 34
+    },
+    {
+      "tipo": "EE",
+      "dir": "U",
+      "n": 34
+    },
+    {
+      "tipo": "EE",
+      "dir": "Z",
+      "n": 31
+    },
+    {
+      "tipo": "",
+      "dir": "S",
+      "n": 24
+    }
+  ],
+  "quipus_nudos_S_y_Z_ge2": 257,
+  "quipus_nudos_S_y_Z_por_created_by": {
+    "gurton": 49,
+    "julia": 41,
+    "katie": 39,
+    "cbrezine": 36,
+    "tania": 30,
+    "eric": 22,
+    "jclindaniel": 21,
+    "leah": 9,
+    "chandra": 8,
+    "luca": 2
+  },
+  "quipus_mixtos_dir_y_RV": 90,
+  "cuerdas_con_S_y_Z_simultaneos": {
+    "cuerdas": 3276,
+    "quipus": 238
+  },
+  "cuerdas_cambio_mismo_tipo_nudo": [
+    {
+      "tipo_nudo": "E",
+      "cuerdas": 23,
+      "quipus": 10
+    },
+    {
+      "tipo_nudo": "L",
+      "cuerdas": 43,
+      "quipus": 19
+    },
+    {
+      "tipo_nudo": "S",
+      "cuerdas": 128,
+      "quipus": 54
+    }
+  ],
+  "subsidiarias_con_ATTACH_POS_y_padre_anudado": {
+    "subsidiarias": 9305,
+    "quipus": 375,
+    "quipus_ge10_subs": 189
+  },
+  "quipus_fibra_mixta_algodon_camelido_ge2": {
+    "n_quipus": 4,
+    "lista_ciega": [
+      {
+        "kh": "KH0240",
+        "created_by": "katie",
+        "prov": "Leymebamba",
+        "n_cot": 456,
+        "n_cam": 16
+      },
+      {
+        "kh": "KH0249",
+        "created_by": "cbrezine",
+        "prov": "Leymebamba",
+        "n_cot": 20,
+        "n_cam": 2
+      },
+      {
+        "kh": "KH0281",
+        "created_by": "eric",
+        "prov": "",
+        "n_cot": 33,
+        "n_cam": 51
+      },
+      {
+        "kh": "KH0468",
+        "created_by": "gurton",
+        "prov": "Ica/Pisco",
+        "n_cot": 821,
+        "n_cam": 43
+      }
+    ]
+  },
+  "cobertura_nivel1_grosor_angulo_torsion": {
+    "total_nivel1": 38854,
+    "con_grosor": 4421,
+    "con_angulo": 53,
+    "con_torsion_SZ": 31327
+  }
+}

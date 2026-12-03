@@ -1,0 +1,15 @@
+=== _motor_P07b.py autopruebas + micro-benchmark §9.1 (2026-12-02T18:19:39) ===
+Python 3.13.14 | numpy 2.3.5 | pandas 2.3.3 | numba 0.68.0 | hilos 20
+[HASH] 18 SHA-256 (§0.2 + preregistro + E0) coinciden
+[CARGA] A: 683 quipus con color (526 con >=10 y >=2 colores); B elegibles: 367 (= n_elig_B 367); m_A = 1891, m_B = 2237; D_quipu reproduce E0: True
+[A4] 10 pares reales x 3 nulos x 200 réplicas x 2 variantes: max|f32-f64| = 1.262e-05 -> OK (umbral 1e-4); int16 no habilitado
+[DET] prange 2 corridas + partición en tandas, 3 pares x 3 nulos x 3000 réplicas: bit a bit idénticas (20 hilos)
+[FUNC-A] AS101 - Part 2~KH0042: T_A=2.352 (ex), n_aln=8, filtro=False, BC etapa=B0 p_par=0.1961, p_N2_exacto=None, n_anudados=7
+[FUNC-B] KH0027~KH0028: S_B=1.413, T_B=-0.058, filtro=False, NMI=0.0, p_NMI=1
+[9.1] ESCALON_0 n_b7=100 n_std=500: proyección E1+E2 = 341.6 min (F1 4.8, F2 0.8, B6b 39.7, B7b 296.3)
+[9.1] ESCALON_1 n_b7=50 n_std=500: proyección E1+E2 = 224.9 min (F1 4.8, F2 0.8, B6b 39.7, B7b 179.6)
+[9.1] ESCALON_2 n_b7=50 n_std=200: proyección E1+E2 = 214.6 min (F1 4.8, F2 0.6, B6b 29.7, B7b 179.6)
+[9.1] AVISO: ni el escalón 2 queda bajo 60 min; la escalera no permite más cambios (§9.1)
+[BENCH] 100,000 alineamientos SW reales (Cohorte A, nulo N3, float32 fastmath, prange) en 1.03 s -> 1.582e+09 celdas/s; celdas medias/alineamiento intra-A = 15,762, B = 589
+[9.1] Escalón congelado: ESCALON_2
+=== TODAS LAS AUTOPRUEBAS OK (23.4 s) ===

@@ -1,0 +1,4 @@
+=== P07: Completar Benchmark de Potencia Sembrada (B7) y consolidar resultados_P07.json ===
+Pool potencia sembrada (UR/AS, 35 <= n <= 200, >=4 colores): 172 quipus
+  [163.8s] L=10: filtro=92/100 | potencia corpus BH (1.09e-6)=0/100 (0.0%) | potencia archivo (1e-3)=28/100 (28.0%)
+  [962.9s] L=15: filtro=97/100 | potencia corpus BH (1.09e-6)=2/100 (2.0%) | potencia archivo (1e-3)=67/100 (67.0%)

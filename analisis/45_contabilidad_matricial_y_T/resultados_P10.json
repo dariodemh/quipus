@@ -1,0 +1,664 @@
+{
+  "preregistro": "P10 v1.1",
+  "modo": "CONFIRMATORIO",
+  "semilla": 20261210,
+  "insumos_sha256": {
+    "maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+    "dedup_T_M_P10.csv": "d6c8d5bca72ccb7d8b4ac93246c0798ce82b377748313d39d25e93bb2e0b0669"
+  },
+  "holm": [
+    {
+      "test": "P10.1",
+      "p": 0.0214,
+      "p_holm": 0.0642,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P10.2",
+      "p": 0.227377,
+      "p_holm": 0.235776,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P10.3",
+      "p": 0.117888,
+      "p_holm": 0.235776,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P10.4",
+      "p": 0.0035,
+      "p_holm": 0.014,
+      "rechaza": true,
+      "etiqueta": "CONFIRMADO"
+    }
+  ],
+  "veredicto_global": "SOLO_PATRON_ERROR_DECIMAL",
+  "P10.1": {
+    "K": 214,
+    "p_Simes": 0.0214,
+    "catalogo_BH_lt_005": [
+      {
+        "hits": 2,
+        "n_elig": 11,
+        "desc": "G(4x18):primero(2/11)",
+        "p_fila": 0.0001,
+        "p_fila_dig": 8e-05,
+        "p": 0.0001,
+        "B_fila": 50000,
+        "B_dig": 50000,
+        "kh_id": "KH0362",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 0.0214
+      }
+    ],
+    "top_10": [
+      {
+        "hits": 2,
+        "n_elig": 11,
+        "desc": "G(4x18):primero(2/11)",
+        "p_fila": 0.0001,
+        "p_fila_dig": 8e-05,
+        "p": 0.0001,
+        "B_fila": 50000,
+        "B_dig": 50000,
+        "kh_id": "KH0362",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 0.0214
+      },
+      {
+        "hits": 4,
+        "n_elig": 12,
+        "desc": "B(3x29):primero(4/12)",
+        "p_fila": 0.00192,
+        "p_fila_dig": 0.002117,
+        "p": 0.002117,
+        "B_fila": 5208,
+        "B_dig": 4724,
+        "kh_id": "KH0618",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 0.226519
+      },
+      {
+        "hits": 3,
+        "n_elig": 5,
+        "desc": "G(4x5):b0_eq_b1_b2(3/5)",
+        "p_fila": 0.00088,
+        "p_fila_dig": 0.009794,
+        "p": 0.009794,
+        "B_fila": 11360,
+        "B_dig": 1021,
+        "kh_id": "KH0608",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 0.698639
+      },
+      {
+        "hits": 3,
+        "n_elig": 6,
+        "desc": "G(3x8):primero(3/6)",
+        "p_fila": 0.000328,
+        "p_fila_dig": 0.048077,
+        "p": 0.048077,
+        "B_fila": 30516,
+        "B_dig": 208,
+        "kh_id": "KH0381",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 1,
+        "n_elig": 16,
+        "desc": "B(3x16):primero(1/16)",
+        "p_fila": 0.05618,
+        "p_fila_dig": 0.052356,
+        "p": 0.05618,
+        "B_fila": 178,
+        "B_dig": 191,
+        "kh_id": "KH0112",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 2,
+        "n_elig": 5,
+        "desc": "G(7x8):b0_eq_b1_b2(2/5)",
+        "p_fila": 0.002795,
+        "p_fila_dig": 0.057803,
+        "p": 0.057803,
+        "B_fila": 3578,
+        "B_dig": 173,
+        "kh_id": "KH0389",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 6,
+        "n_elig": 28,
+        "desc": "B(3x188):primero(6/28)",
+        "p_fila": 0.073529,
+        "p_fila_dig": 0.039216,
+        "p": 0.073529,
+        "B_fila": 136,
+        "B_dig": 255,
+        "kh_id": "KH0242",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 4,
+        "n_elig": 24,
+        "desc": "B(3x35):primero(4/24)",
+        "p_fila": 0.050505,
+        "p_fila_dig": 0.073529,
+        "p": 0.073529,
+        "B_fila": 198,
+        "B_dig": 136,
+        "kh_id": "KH0028",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 2,
+        "n_elig": 32,
+        "desc": "B(4x56):b0_eq_b1_b2(2/32)",
+        "p_fila": 0.084034,
+        "p_fila_dig": 0.073529,
+        "p": 0.084034,
+        "B_fila": 119,
+        "B_dig": 136,
+        "kh_id": "KH0192",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      },
+      {
+        "hits": 4,
+        "n_elig": 17,
+        "desc": "B(4x28):ultimo(4/17)",
+        "p_fila": 0.093458,
+        "p_fila_dig": 0.103093,
+        "p": 0.103093,
+        "B_fila": 107,
+        "B_dig": 97,
+        "kh_id": "KH0297",
+        "en_S_EXP": false,
+        "held_out": 0,
+        "q_BH": 1.0
+      }
+    ],
+    "sens_con_S_EXP": {
+      "K": 241,
+      "p_Simes": 0.001607,
+      "top_5_exp": [
+        {
+          "hits": 14,
+          "n_elig": 15,
+          "desc": "B(6x18):b0_eq_b1_b2(14/15)",
+          "p_fila": 2e-05,
+          "p_fila_dig": 2e-05,
+          "p": 2e-05,
+          "B_fila": 50000,
+          "B_dig": 50000,
+          "kh_id": "KH0049",
+          "en_S_EXP": true,
+          "held_out": 0
+        },
+        {
+          "hits": 7,
+          "n_elig": 8,
+          "desc": "G(4x8):primero(7/8)",
+          "p_fila": 2e-05,
+          "p_fila_dig": 2e-05,
+          "p": 2e-05,
+          "B_fila": 50000,
+          "B_dig": 50000,
+          "kh_id": "KH0134",
+          "en_S_EXP": true,
+          "held_out": 0
+        },
+        {
+          "hits": 12,
+          "n_elig": 19,
+          "desc": "B(3x19):ultimo(12/19)",
+          "p_fila": 2e-05,
+          "p_fila_dig": 2e-05,
+          "p": 2e-05,
+          "B_fila": 50000,
+          "B_dig": 50000,
+          "kh_id": "QU005",
+          "en_S_EXP": true,
+          "held_out": 0
+        },
+        {
+          "hits": 1,
+          "n_elig": 5,
+          "desc": "G(3x8):ultimo(1/5)",
+          "p_fila": 0.035211,
+          "p_fila_dig": 0.178571,
+          "p": 0.178571,
+          "B_fila": 284,
+          "B_dig": 56,
+          "kh_id": "KH0440",
+          "en_S_EXP": true,
+          "held_out": 0
+        },
+        {
+          "hits": 1,
+          "n_elig": 32,
+          "desc": "B(3x288):ultimo(1/32)",
+          "p_fila": 0.136986,
+          "p_fila_dig": 0.27027,
+          "p": 0.27027,
+          "B_fila": 73,
+          "B_dig": 37,
+          "kh_id": "KH0468",
+          "en_S_EXP": true,
+          "held_out": 0
+        }
+      ]
+    },
+    "sens_tol1_p_lt_001": [
+      {
+        "hits": 2,
+        "n_elig": 11,
+        "desc": "G(4x18):primero(2/11)",
+        "p_fila": 0.0002,
+        "p_fila_dig": 0.0006,
+        "p": 0.0006,
+        "B_fila": 5000,
+        "B_dig": 5000,
+        "kh_id": "KH0362"
+      },
+      {
+        "hits": 3,
+        "n_elig": 5,
+        "desc": "G(7x8):b0_eq_b1_b2(3/5)",
+        "p_fila": 0.0004,
+        "p_fila_dig": 0.009166,
+        "p": 0.009166,
+        "B_fila": 5000,
+        "B_dig": 1091,
+        "kh_id": "KH0389"
+      }
+    ],
+    "sens_tgt_ge10_p_lt_001": [
+      {
+        "hits": 2,
+        "n_elig": 11,
+        "desc": "G(4x18):primero(2/11)",
+        "p_fila": 0.0002,
+        "p_fila_dig": 0.0002,
+        "p": 0.0002,
+        "B_fila": 5000,
+        "B_dig": 5000,
+        "kh_id": "KH0362"
+      },
+      {
+        "hits": 3,
+        "n_elig": 5,
+        "desc": "G(4x5):b0_eq_b1_b2(3/5)",
+        "p_fila": 0.0016,
+        "p_fila_dig": 0.005559,
+        "p": 0.005559,
+        "B_fila": 5000,
+        "B_dig": 1799,
+        "kh_id": "KH0608"
+      }
+    ],
+    "sens_PS1_p_lt_001": []
+  },
+  "P10.2": {
+    "n_quipus": 104,
+    "n_extremos": 149,
+    "T_obs": 2,
+    "M_col": {
+      "E": 0.8954,
+      "p": 0.227377
+    },
+    "M2": {
+      "E": 0.7355,
+      "p": 0.166883
+    },
+    "p_prim": 0.227377,
+    "sens_cuerda_individual": {
+      "T_obs": 3,
+      "E_M2": 0.6513,
+      "p_M2": 0.028697
+    },
+    "p_Simes_quipus": 1.0,
+    "catalogo_BH_lt_005": [],
+    "aciertos_detalle": [
+      {
+        "kh_id": "KH0052",
+        "extremo": "primero",
+        "color": "MB",
+        "valor": 18
+      },
+      {
+        "kh_id": "KH0149",
+        "extremo": "primero",
+        "color": "G",
+        "valor": 50
+      }
+    ],
+    "interseccion_P10_1_BH": []
+  },
+  "P10.3": {
+    "N": 69,
+    "estado": "EVALUADO",
+    "T_obs": 2,
+    "T_obs_solo_S1": 2,
+    "M_grp": {
+      "E": 0.3282,
+      "p": 0.034297
+    },
+    "M2": {
+      "E": 0.609,
+      "p": 0.117888
+    },
+    "p_prim": 0.117888,
+    "sens_nT_eq_nsuperiores": {
+      "N": 45,
+      "T_obs": 0
+    },
+    "aciertos": [
+      {
+        "kh": "KH0055",
+        "cuerda": "p28",
+        "v": 34
+      },
+      {
+        "kh": "KH0055",
+        "cuerda": "p64",
+        "v": 48
+      }
+    ]
+  },
+  "P10.4": {
+    "N_hamming1": 19,
+    "estado": "EVALUADO",
+    "T_obs_delta1": 12,
+    "tasa_obs": 0.6316,
+    "E_tasa_M_grp": 0.2772,
+    "B_efectivo_M_grp": 10000,
+    "p_prim": 0.0035,
+    "sens_con_expuestos_10_tablas": {
+      "N_hamming1": 31,
+      "T_obs_delta1": 13,
+      "tasa_obs": 0.4194,
+      "E_tasa_M_grp": 0.2727,
+      "p": 0.070693
+    },
+    "detalle_hamming1": [
+      {
+        "kh": "AS001",
+        "cuerda": "p14",
+        "v": 93,
+        "S": 83,
+        "delta_digito": 1
+      },
+      {
+        "kh": "AS007",
+        "cuerda": "p88",
+        "v": 152,
+        "S": 153,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0062",
+        "cuerda": "p14",
+        "v": 49,
+        "S": 47,
+        "delta_digito": 2
+      },
+      {
+        "kh": "KH0062",
+        "cuerda": "p28",
+        "v": 305,
+        "S": 307,
+        "delta_digito": 2
+      },
+      {
+        "kh": "KH0079",
+        "cuerda": "p104",
+        "v": 200,
+        "S": 100,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0080",
+        "cuerda": "p120",
+        "v": 169,
+        "S": 163,
+        "delta_digito": 6
+      },
+      {
+        "kh": "KH0085",
+        "cuerda": "p18",
+        "v": 30,
+        "S": 40,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0217",
+        "cuerda": "p71",
+        "v": 492,
+        "S": 493,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0277",
+        "cuerda": "p41",
+        "v": 120,
+        "S": 100,
+        "delta_digito": 2
+      },
+      {
+        "kh": "KH0278",
+        "cuerda": "p9",
+        "v": 25,
+        "S": 24,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0323",
+        "cuerda": "p68",
+        "v": 20,
+        "S": 24,
+        "delta_digito": 4
+      },
+      {
+        "kh": "KH0381",
+        "cuerda": "p18",
+        "v": 340,
+        "S": 300,
+        "delta_digito": 4
+      },
+      {
+        "kh": "KH0405",
+        "cuerda": "p21",
+        "v": 1417,
+        "S": 1517,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0424",
+        "cuerda": "p32",
+        "v": 79,
+        "S": 78,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0477",
+        "cuerda": "p30",
+        "v": 61,
+        "S": 31,
+        "delta_digito": 3
+      },
+      {
+        "kh": "KH0482",
+        "cuerda": "p34",
+        "v": 316,
+        "S": 306,
+        "delta_digito": 1
+      },
+      {
+        "kh": "KH0577",
+        "cuerda": "p17",
+        "v": 842,
+        "S": 742,
+        "delta_digito": 1
+      },
+      {
+        "kh": "QU014",
+        "cuerda": "p43",
+        "v": 935,
+        "S": 925,
+        "delta_digito": 1
+      },
+      {
+        "kh": "QU016",
+        "cuerda": "p37",
+        "v": 21,
+        "S": 20,
+        "delta_digito": 1
+      }
+    ]
+  },
+  "D10.5_bidireccionalidad_T": {
+    "n_quipus_con_aciertos_exclusivos": 23,
+    "quipus_solo_izq": 20,
+    "quipus_solo_der": 2,
+    "quipus_mixtos": 1,
+    "por_quipu": {
+      "AS001": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 2
+      },
+      "AS002": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 1
+      },
+      "AS003": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 1
+      },
+      "AS004": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 1
+      },
+      "AS006": {
+        "solo_izq": 4,
+        "solo_der": 0,
+        "n_T_elig": 6
+      },
+      "AS007": {
+        "solo_izq": 4,
+        "solo_der": 0,
+        "n_T_elig": 9
+      },
+      "KH0055": {
+        "solo_izq": 6,
+        "solo_der": 0,
+        "n_T_elig": 11
+      },
+      "KH0079": {
+        "solo_izq": 6,
+        "solo_der": 0,
+        "n_T_elig": 16
+      },
+      "KH0109": {
+        "solo_izq": 6,
+        "solo_der": 0,
+        "n_T_elig": 8
+      },
+      "KH0217": {
+        "solo_izq": 7,
+        "solo_der": 0,
+        "n_T_elig": 12
+      },
+      "KH0235": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 1
+      },
+      "KH0277": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 4
+      },
+      "KH0323": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 9
+      },
+      "KH0358": {
+        "solo_izq": 0,
+        "solo_der": 6,
+        "n_T_elig": 17
+      },
+      "KH0359": {
+        "solo_izq": 0,
+        "solo_der": 4,
+        "n_T_elig": 8
+      },
+      "KH0405": {
+        "solo_izq": 2,
+        "solo_der": 2,
+        "n_T_elig": 6
+      },
+      "KH0424": {
+        "solo_izq": 2,
+        "solo_der": 0,
+        "n_T_elig": 7
+      },
+      "KH0482": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 4
+      },
+      "QU009": {
+        "solo_izq": 3,
+        "solo_der": 0,
+        "n_T_elig": 6
+      },
+      "QU014": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 6
+      },
+      "QU015": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 5
+      },
+      "QU016": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 4
+      },
+      "QU019": {
+        "solo_izq": 1,
+        "solo_der": 0,
+        "n_T_elig": 5
+      }
+    }
+  },
+  "tiempo_s": 232.5
+}

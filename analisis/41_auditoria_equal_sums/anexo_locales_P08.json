@@ -1,0 +1,876 @@
+{
+  "etiqueta": "Anexo exploratorio / post-hoc C5 — fuera de la familia Holm sellada de P08; sin alfa confirmatorio",
+  "seed": 20261204,
+  "B": 1000,
+  "umbrales": [
+    20,
+    50,
+    100
+  ],
+  "definicion": "PPS_local: para cada cuerda colgante con v > 10, el tramo izquierdo y el derecho empiezan en la primera cuerda anudada contigua (saltando ceros) y suman exactamente v, con longitud >= 2 y v > longitud (regla KFG). 'sin filtro' quita el post-filtro KFG que excluye tramos contenidos en el grupo de la suma; 'intra' = al menos un tramo contenido en ese grupo.",
+  "verificacion_P08_1b": {
+    "con_filtro_S100": 3,
+    "sellado": 3
+  },
+  "pps_local": {
+    "PPS_local_sin_filtro (incluye intra-grupo)": {
+      "S>=20": {
+        "obs": 33,
+        "E_M2": 20.494,
+        "ratio_M2": 1.61,
+        "p_M2": 0.007,
+        "E_M_IG": 25.218,
+        "ratio_M_IG": 1.309,
+        "p_M_IG": 0.043,
+        "obs_intra": 23,
+        "E_M2_intra": 12.572,
+        "E_M_IG_intra": 13.936
+      },
+      "S>=50": {
+        "obs": 12,
+        "E_M2": 4.969,
+        "ratio_M2": 2.415,
+        "p_M2": 0.004,
+        "E_M_IG": 11.062,
+        "ratio_M_IG": 1.085,
+        "p_M_IG": 0.4106,
+        "obs_intra": 6,
+        "E_M2_intra": 2.345,
+        "E_M_IG_intra": 4.764
+      },
+      "S>=100": {
+        "obs": 5,
+        "E_M2": 1.131,
+        "ratio_M2": 4.421,
+        "p_M2": 0.007,
+        "E_M_IG": 4.537,
+        "ratio_M_IG": 1.102,
+        "p_M_IG": 0.4735,
+        "obs_intra": 2,
+        "E_M2_intra": 0.505,
+        "E_M_IG_intra": 2.408
+      }
+    },
+    "PPS_local_con_filtro_KFG": {
+      "S>=20": {
+        "obs": 10,
+        "E_M2": 7.922,
+        "ratio_M2": 1.262,
+        "p_M2": 0.2747,
+        "E_M_IG": 11.282,
+        "ratio_M_IG": 0.886,
+        "p_M_IG": 0.7602
+      },
+      "S>=50": {
+        "obs": 6,
+        "E_M2": 2.624,
+        "ratio_M2": 2.287,
+        "p_M2": 0.049,
+        "E_M_IG": 6.298,
+        "ratio_M_IG": 0.953,
+        "p_M_IG": 0.6633
+      },
+      "S>=100": {
+        "obs": 3,
+        "E_M2": 0.626,
+        "ratio_M2": 4.792,
+        "p_M2": 0.024,
+        "E_M_IG": 2.129,
+        "ratio_M_IG": 1.409,
+        "p_M_IG": 0.3207
+      }
+    }
+  },
+  "quipus_S_ge_100_sin_filtro": [
+    {
+      "kh_id": "AS006",
+      "kfg_id": "AS006",
+      "casos": [
+        {
+          "cuerda": "p7",
+          "S": 105,
+          "intra": 0
+        }
+      ]
+    },
+    {
+      "kh_id": "KH0277",
+      "kfg_id": "UR047",
+      "casos": [
+        {
+          "cuerda": "p30",
+          "S": 100,
+          "intra": 0
+        }
+      ]
+    },
+    {
+      "kh_id": "KH0123",
+      "kfg_id": "UR1109",
+      "casos": [
+        {
+          "cuerda": "p175",
+          "S": 200,
+          "intra": 1
+        }
+      ]
+    },
+    {
+      "kh_id": "KH0478",
+      "kfg_id": "UR242",
+      "casos": [
+        {
+          "cuerda": "p64",
+          "S": 170,
+          "intra": 1
+        }
+      ]
+    },
+    {
+      "kh_id": "KH0482",
+      "kfg_id": "UR246",
+      "casos": [
+        {
+          "cuerda": "p25",
+          "S": 288,
+          "intra": 0
+        }
+      ]
+    }
+  ],
+  "top10_pps_local": [
+    {
+      "kh_id": "KH0323",
+      "n": 5
+    },
+    {
+      "kh_id": "MM001",
+      "n": 4
+    },
+    {
+      "kh_id": "KH0674",
+      "n": 3
+    },
+    {
+      "kh_id": "KH0583",
+      "n": 2
+    },
+    {
+      "kh_id": "KH0042",
+      "n": 2
+    },
+    {
+      "kh_id": "AS006",
+      "n": 1
+    },
+    {
+      "kh_id": "AS007",
+      "n": 1
+    },
+    {
+      "kh_id": "KH0022",
+      "n": 1
+    },
+    {
+      "kh_id": "KH0181",
+      "n": 1
+    },
+    {
+      "kh_id": "KH0231",
+      "n": 1
+    }
+  ],
+  "casos_P08_1b": {
+    "AS006": {
+      "kfg_id": "AS006",
+      "museo": "Museum of the American Indian, Heye Foundation",
+      "inventario": "nan",
+      "n": 42,
+      "casos": [
+        {
+          "cuerda": "p7",
+          "S": 105,
+          "pos": 7,
+          "grupo": 1,
+          "color": "W:MB",
+          "union": "T",
+          "izq": [
+            "p1=5[g0,W,Unknown]",
+            "p2=24[g0,W,Unknown]",
+            "p3=9[g0,W,Unknown]",
+            "p4=47[g0,W:MB,Unknown]",
+            "p5=10[g0,W:MB,Unknown]",
+            "p6=10[g0,W:MB,Unknown]"
+          ],
+          "der": [
+            "p8=6[g2,W:MB,Unknown]",
+            "p9=28[g2,MB,Unknown]",
+            "p10=12[g2,MB,Unknown]",
+            "p11=51[g2,W,Unknown]",
+            "p12=8[g2,W,Unknown]"
+          ],
+          "ventana": [
+            "p1=5[g0,W,Unknown]",
+            "p2=24[g0,W,Unknown]",
+            "p3=9[g0,W,Unknown]",
+            "p4=47[g0,W:MB,Unknown]",
+            "p5=10[g0,W:MB,Unknown]",
+            "p6=10[g0,W:MB,Unknown]",
+            "p7=105[g1,W:MB,T]",
+            "p8=6[g2,W:MB,Unknown]",
+            "p9=28[g2,MB,Unknown]",
+            "p10=12[g2,MB,Unknown]",
+            "p11=51[g2,W,Unknown]",
+            "p12=8[g2,W,Unknown]",
+            "p13=15[g2,W,Unknown]",
+            "p14=120[g3,W:MB,T]"
+          ],
+          "grupos_implicados": [
+            0,
+            1,
+            2
+          ],
+          "hermanos": [
+            {
+              "kh_id": "AS001",
+              "kfg_id": "AS001",
+              "n": 14,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "AS002",
+              "kfg_id": "AS002",
+              "n": 7,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "AS003",
+              "kfg_id": "AS003",
+              "n": 7,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "AS004",
+              "kfg_id": "AS004",
+              "n": 19,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": true,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "AS005",
+              "kfg_id": "AS005",
+              "n": 40,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "AS007",
+              "kfg_id": "AS007",
+              "n": 146,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": true,
+              "n_pps_local_sin_filtro": 1,
+              "pps_local_S_ge_100": []
+            }
+          ],
+          "izq_grupo_completo": true,
+          "der_grupo_completo": false,
+          "singleton_vs_total_grupo_previo": [
+            [
+              105,
+              105
+            ],
+            [
+              120,
+              120
+            ],
+            [
+              127,
+              118
+            ],
+            [
+              138,
+              138
+            ],
+            [
+              140,
+              140
+            ],
+            [
+              93,
+              102
+            ]
+          ],
+          "n_singleton_igual_total_previo": "4/6"
+        }
+      ],
+      "todos_pps_local_sin_filtro": [
+        "p7=105"
+      ]
+    },
+    "KH0277": {
+      "kfg_id": "UR047",
+      "museo": "Museo Larco",
+      "inventario": "#3",
+      "n": 47,
+      "casos": [
+        {
+          "cuerda": "p30",
+          "S": 100,
+          "pos": 30,
+          "grupo": 6,
+          "color": "W",
+          "union": "U",
+          "izq": [
+            "p20=10[g5,W,R]",
+            "p21=10[g5,W,R]",
+            "p22=10[g5,W,R]",
+            "p23=10[g5,W,R]",
+            "p24=10[g5,W,R]",
+            "p25=10[g5,W,R]",
+            "p26=10[g5,W,R]",
+            "p27=10[g5,W,R]",
+            "p28=10[g5,W,R]",
+            "p29=10[g5,W,R]"
+          ],
+          "der": [
+            "p31=10[g7,W,R]",
+            "p32=10[g7,W,R]",
+            "p33=10[g7,W,R]",
+            "p34=10[g7,W,R]",
+            "p35=10[g7,W,R]",
+            "p36=10[g7,W,R]",
+            "p37=10[g7,W:AB,R]",
+            "p38=10[g7,W:AB,R]",
+            "p39=10[g7,W:AB,R]",
+            "p40=10[g7,W:AB,V]"
+          ],
+          "ventana": [
+            "p18=10[g3,W,R]",
+            "p19=13[g4,W,U]",
+            "p20=10[g5,W,R]",
+            "p21=10[g5,W,R]",
+            "p22=10[g5,W,R]",
+            "p23=10[g5,W,R]",
+            "p24=10[g5,W,R]",
+            "p25=10[g5,W,R]",
+            "p26=10[g5,W,R]",
+            "p27=10[g5,W,R]",
+            "p28=10[g5,W,R]",
+            "p29=10[g5,W,R]",
+            "p30=100[g6,W,U]",
+            "p31=10[g7,W,R]",
+            "p32=10[g7,W,R]",
+            "p33=10[g7,W,R]",
+            "p34=10[g7,W,R]",
+            "p35=10[g7,W,R]",
+            "p36=10[g7,W,R]",
+            "p37=10[g7,W:AB,R]",
+            "p38=10[g7,W:AB,R]",
+            "p39=10[g7,W:AB,R]",
+            "p40=10[g7,W:AB,V]",
+            "p41=120[g8,W,U]",
+            "p42=10[g9,AB:MB,V]"
+          ],
+          "grupos_implicados": [
+            5,
+            6,
+            7
+          ],
+          "hermanos": [
+            {
+              "kh_id": "KH0275",
+              "kfg_id": "UR045",
+              "n": 125,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "KH0276",
+              "kfg_id": "UR046",
+              "n": 76,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "KH0278",
+              "kfg_id": "UR048",
+              "n": 46,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "KH0279",
+              "kfg_id": "UR049",
+              "n": 238,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            }
+          ],
+          "izq_grupo_completo": true,
+          "der_grupo_completo": true,
+          "singleton_vs_total_grupo_previo": [
+            [
+              60,
+              60
+            ],
+            [
+              13,
+              100
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              120,
+              100
+            ]
+          ],
+          "n_singleton_igual_total_previo": "2/4"
+        }
+      ],
+      "todos_pps_local_sin_filtro": [
+        "p30=100"
+      ]
+    },
+    "KH0482": {
+      "kfg_id": "UR246",
+      "museo": "Ethnologisches Museum, Berlin, Germany",
+      "inventario": "VA 42607 d",
+      "n": 34,
+      "casos": [
+        {
+          "cuerda": "p25",
+          "S": 288,
+          "pos": 25,
+          "grupo": 5,
+          "color": "AB",
+          "union": "U",
+          "izq": [
+            "p17=8[g4,AB,V]",
+            "p18=91[g4,AB,V]",
+            "p19=6[g4,AB,V]",
+            "p20=7[g4,AB,V]",
+            "p21=147[g4,AB,V]",
+            "p22=9[g4,AB,V]",
+            "p23=11[g4,AB,V]",
+            "p24=9[g4,AB,V]"
+          ],
+          "der": [
+            "p26=8[g6,W:HB,V]",
+            "p27=95[g6,W:HB,V]",
+            "p28=5[g6,W:HB,V]",
+            "p29=11[g6,W:HB,V]",
+            "p30=151[g6,W:HB,V]",
+            "p31=11[g6,W:HB,V]",
+            "p32=7[g6,W:HB,V]"
+          ],
+          "ventana": [
+            "p15=15[g3,W,V]",
+            "p16=18[g3,W,V]",
+            "p17=8[g4,AB,V]",
+            "p18=91[g4,AB,V]",
+            "p19=6[g4,AB,V]",
+            "p20=7[g4,AB,V]",
+            "p21=147[g4,AB,V]",
+            "p22=9[g4,AB,V]",
+            "p23=11[g4,AB,V]",
+            "p24=9[g4,AB,V]",
+            "p25=288[g5,AB,U]",
+            "p26=8[g6,W:HB,V]",
+            "p27=95[g6,W:HB,V]",
+            "p28=5[g6,W:HB,V]",
+            "p29=11[g6,W:HB,V]",
+            "p30=151[g6,W:HB,V]",
+            "p31=11[g6,W:HB,V]",
+            "p32=7[g6,W:HB,V]",
+            "p33=18[g6,W:HB,V]",
+            "p34=316[g7,W:HB,U]"
+          ],
+          "grupos_implicados": [
+            4,
+            5,
+            6
+          ],
+          "hermanos": [
+            {
+              "kh_id": "KH0478",
+              "kfg_id": "UR242",
+              "n": 206,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": true,
+              "n_pps_local_sin_filtro": 1,
+              "pps_local_S_ge_100": [
+                "p64=170"
+              ]
+            },
+            {
+              "kh_id": "KH0479",
+              "kfg_id": "UR243",
+              "n": 28,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "KH0480",
+              "kfg_id": "UR244",
+              "n": 72,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 1,
+              "pps_local_S_ge_100": []
+            },
+            {
+              "kh_id": "KH0481",
+              "kfg_id": "UR245",
+              "n": 7,
+              "S_presente": false,
+              "tramo_izq_presente": false,
+              "tramo_der_presente": false,
+              "ventana_presente": false,
+              "grupo_misma_secuencia_colores": false,
+              "n_pps_local_sin_filtro": 0,
+              "pps_local_S_ge_100": []
+            }
+          ],
+          "izq_grupo_completo": true,
+          "der_grupo_completo": false,
+          "singleton_vs_total_grupo_previo": [
+            [
+              290,
+              211
+            ],
+            [
+              288,
+              288
+            ],
+            [
+              316,
+              306
+            ]
+          ],
+          "n_singleton_igual_total_previo": "1/3"
+        }
+      ],
+      "todos_pps_local_sin_filtro": [
+        "p25=288"
+      ]
+    }
+  },
+  "KH0696_xlsx_pps_local": [
+    "p32=149"
+  ],
+  "cruce_P07b": {
+    "AS006": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {},
+      "nota": "Heye Foundation, procedencia Unknown: sin lote R1/R2 ni procedencia R3 en P07b."
+    },
+    "KH0277": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {},
+      "nota": "Museo Larco: R2 desactivado por numeración ordinal [E5]; sin procedencia arqueológica limpia."
+    },
+    "KH0482": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": true,
+      "unidades": [
+        "museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482",
+        "procedencia:pachacamac"
+      ],
+      "niveles": [
+        "LOTE",
+        "PROC"
+      ],
+      "n_pares_P07b": 76,
+      "min_p_real": 0.0784314,
+      "par_min": "KH0451~KH0482",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "SOLO_ESTRUCTURA_SIN_PARTICION_CROMATICA": 54,
+        "INDETERMINADO_VALORES": 22
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482": 0.0073,
+        "procedencia:pachacamac": -0.0005
+      }
+    },
+    "KH0696": {
+      "n_pps_local_sin_filtro": 0,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {},
+      "nota": "No está en el Corpus Maestro de 689 ni en el universo P07b (solo Excel oficial KFG)."
+    },
+    "KH0326": {
+      "n_pps_local_sin_filtro": 0,
+      "en_P07b": true,
+      "unidades": [
+        "procedencia:santa"
+      ],
+      "niveles": [
+        "PROC"
+      ],
+      "n_pares_P07b": 5,
+      "min_p_real": 0.196078,
+      "par_min": "KH0326~KH0328",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "INDETERMINADO_VALORES": 5
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "procedencia:santa": -0.0001
+      }
+    },
+    "KH0323": {
+      "n_pps_local_sin_filtro": 5,
+      "en_P07b": true,
+      "unidades": [
+        "procedencia:santa"
+      ],
+      "niveles": [
+        "PROC"
+      ],
+      "n_pares_P07b": 6,
+      "min_p_real": 0.294118,
+      "par_min": "KH0323~KH0325",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "INDETERMINADO_VALORES": 5,
+        "SOLO_ESTRUCTURA_SIN_PARTICION_CROMATICA": 1
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "procedencia:santa": -0.0001
+      }
+    },
+    "MM001": {
+      "n_pps_local_sin_filtro": 4,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {}
+    },
+    "KH0674": {
+      "n_pps_local_sin_filtro": 3,
+      "en_P07b": true,
+      "unidades": [
+        "museo_consecutivo:KH0674+KH0675"
+      ],
+      "niveles": [
+        "LOTE"
+      ],
+      "n_pares_P07b": 1,
+      "min_p_real": 1.0,
+      "par_min": "KH0674~KH0675",
+      "clase_par_min": "SOLO_ESTRUCTURA_SIN_PARTICION_CROMATICA",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "SOLO_ESTRUCTURA_SIN_PARTICION_CROMATICA": 1
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "museo_consecutivo:KH0674+KH0675": 0.0033
+      }
+    },
+    "KH0583": {
+      "n_pps_local_sin_filtro": 2,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {}
+    },
+    "KH0042": {
+      "n_pps_local_sin_filtro": 2,
+      "en_P07b": true,
+      "unidades": [
+        "procedencia:pachacamac"
+      ],
+      "niveles": [
+        "PROC"
+      ],
+      "n_pares_P07b": 80,
+      "min_p_real": 0.0784314,
+      "par_min": "KH0042~KH0174",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "SOLO_ESTRUCTURA_SIN_PARTICION_CROMATICA": 53,
+        "INDETERMINADO_VALORES": 27
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "procedencia:pachacamac": -0.0005
+      }
+    },
+    "AS007": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {}
+    },
+    "KH0022": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": true,
+      "unidades": [
+        "museo_consecutivo:KH0022+KH0024+KH0026+KH0029"
+      ],
+      "niveles": [
+        "LOTE"
+      ],
+      "n_pares_P07b": 1,
+      "min_p_real": 1.0,
+      "par_min": "KH0022~KH0029",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "INDETERMINADO_VALORES": 1
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "museo_consecutivo:KH0022+KH0024+KH0026+KH0029": -0.003699
+      }
+    },
+    "KH0181": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": true,
+      "unidades": [
+        "museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486"
+      ],
+      "niveles": [
+        "LOTE"
+      ],
+      "n_pares_P07b": 1,
+      "min_p_real": 1.0,
+      "par_min": "KH0151~KH0181",
+      "clase_par_min": "INDETERMINADO_VALORES",
+      "q_BH_w_min": 1.0,
+      "clases": {
+        "INDETERMINADO_VALORES": 1
+      },
+      "dp_F1a_dejar_unidad_fuera": {
+        "museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486": -0.002199
+      }
+    },
+    "KH0231": {
+      "n_pps_local_sin_filtro": 1,
+      "en_P07b": false,
+      "unidades": [],
+      "niveles": [],
+      "n_pares_P07b": 0,
+      "min_p_real": null,
+      "par_min": null,
+      "clase_par_min": null,
+      "q_BH_w_min": null,
+      "clases": {},
+      "dp_F1a_dejar_unidad_fuera": {}
+    }
+  },
+  "elapsed_sec": 5.0
+}

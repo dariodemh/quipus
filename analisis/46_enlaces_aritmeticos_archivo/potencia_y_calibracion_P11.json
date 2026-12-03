@@ -1,0 +1,20 @@
+{
+  "potencia_sintetica": {
+    "P11_1_pot_0005": 0.4667,
+    "P11_2_pot_0005": 1.0,
+    "P11_3_pot_0005": 1.0
+  },
+  "calibracion_inter_archivo": {
+    "P11_1": {
+      "n": 1000,
+      "fp_p_lt_001": 0,
+      "tasa": 0.0
+    },
+    "P11_2": {
+      "n": 1000,
+      "fp_p_lt_001": 0,
+      "tasa": 0.0
+    }
+  },
+  "tiempo_s": 41.7
+}

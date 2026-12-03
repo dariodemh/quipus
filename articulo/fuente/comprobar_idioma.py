@@ -12,6 +12,7 @@ OTRO = {'en': r'\b(de|del|los|las|que|con|sin|para|por|una|sumas?|cuerdas?|fila|
 PERMITIDO = re.compile(r'Banco Central de Reserva del Perú|Depósito del Inga|Nueva corónica y buen gobierno|Valle del Santa|'
                        r'San Pedro de Corongo|Museo de Arte de Cleveland|Lo que suman los quipus|resumen en español|Leer en español|'
                        r'Read in English|Guamán Poma de Ayala|Depósito del Inga|\((SIN|SUM)\)|Before: SIN|coincidences?|Code of the Quipu|Inka History in Knots|Khipu Field Guide|Open Khipu Repository|'
+                       r'Journal of Archaeological Science|SUM\(knot_value_type\)|^sumas$|'
                        r'«[^»]*»|“[^”]*”|\b[A-Z][a-z]+, [A-Z]\. \(\d{4}\)[^\n]*', re.S)
 
 with sync_playwright() as p:

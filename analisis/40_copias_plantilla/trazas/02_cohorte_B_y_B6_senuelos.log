@@ -1,0 +1,24 @@
+=== P07 (v1.1 post-equipo-rojo): Copias de plantilla ===
+Pares conocidos de valor (04 + Issue #2): 34
+Cohorte A: 513 quipus, m_A = 46023 pares (congelado = 46023)
+Cohorte A: pares NO_EVALUABLE_N2 (1/D > 0.05/m_A): 266
+[0.6s] Reutilizando Cohorte A ya completada (misma semilla 20261202) desde cohorte_A_resultados.csv...
+
+[0.6s] Preparando Cohorte B (estructura de grupos)...
+Cohorte B: 367 quipus, m_B = 67161 pares (congelado = 67161)
+[48.8s] Cohorte B filtro ok: 5540; candidatos B1=2000: 854
+[70.9s] Cohorte B candidatos Besag-Clifford: 127
+  [344.7s] BC Cohorte B 25/127
+  [353.2s] BC Cohorte B 50/127
+  [361.9s] BC Cohorte B 75/127
+  [382.4s] BC Cohorte B 100/127
+  [393.0s] BC Cohorte B 125/127
+  [394.1s] BC Cohorte B 127/127
+[394.1s] Cohorte B: q_BH < 0.05 = 0 | q_BY < 0.05 = 0
+UR118~UR119 en Cohorte B: {'score': 49.21845426851324, 'p_B': 0.00020641965115078957, 'q_BH': 1.0}
+
+[406.3s] Ejecutando Control Negativo B6 (20 corpus señuelo UR vs AS con biyección de frecuencias)...
+[493.0s] Control negativo señuelo (20 corpus): FP por corpus = [0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], FWER/FDR medio = 0.150
+
+[493.0s] Ejecutando Benchmark de Potencia Sembrada B7 (L=10,15,20,30 x 100 pares)...
+  Potencia sembrada L=10: 0/99 (0.0%)

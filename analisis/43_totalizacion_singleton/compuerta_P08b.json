@@ -1,0 +1,80 @@
+{
+  "preregistro": "P08b v1.1",
+  "ciego_a_sumas": true,
+  "insumos": {
+    "maestro_quipus.csv": {
+      "bytes": 87401,
+      "sha256": "39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0",
+      "coincide": true
+    },
+    "maestro_cuerdas.csv": {
+      "bytes": 8621813,
+      "sha256": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+      "coincide": true
+    }
+  },
+  "B7_duplicados_kh_orden_primarios": 0,
+  "B7_grupo": {
+    "quipus_con_colgantes_primarios": 689,
+    "quipus_sin_colgantes_primarios": 0,
+    "solo_0": 88,
+    "solo_ge1": 1,
+    "mezcla_0_y_ge1": 596,
+    "todo_nulo": 4,
+    "quipus_con_algun_grupo_nulo": 6,
+    "cuerdas_primarias_grupo_nulo": 247,
+    "cuerdas_primarias_grupo_no_entero": 0
+  },
+  "recuentos": {
+    "rachas_singleton_total": 5686,
+    "quipus_con_rachas_singleton": 348,
+    "singletons_valor_no_entero_o_nulo_R8": 0,
+    "elegibles_corpus": 379,
+    "quipus_con_elegibles_corpus": 141,
+    "elegibles_motivadores": {
+      "AS006": 6,
+      "KH0277": 4,
+      "KH0482": 4,
+      "KH0696": 0
+    },
+    "N_conf": 365,
+    "Q_conf": 138,
+    "N_conf_por_J_v_B2c": {
+      "J_v<=1": 27,
+      "J_v==2": 13,
+      "J_v==3": 14,
+      "J_v>=4": 311
+    },
+    "fraccion_N_conf_informativa_M_grp_R2": 0.926,
+    "N_conf_informativos_M_grp_J_v_ge2": 338,
+    "N_conf_solo_izquierda": 83,
+    "N_conf_solo_derecha": 78,
+    "N_both_P08b2": 204,
+    "Q_both_P08b2": 61,
+    "N_ge20_P08b3": 305,
+    "Q_ge20_P08b3": 118,
+    "quipus_con_ge2_elegibles": 58,
+    "quipus_con_ge2_elegibles_y_J_v_ge4_K_P08b5": 48,
+    "elegibles_en_K_P08b5": 263,
+    "elegibles_sin_color_base": 3,
+    "elegibles_held_out": 1,
+    "quipus_held_out_con_elegibles": 1,
+    "KH0696_en_maestro": false,
+    "quipus_rachas_ge90pct_singleton_R10": 58
+  },
+  "cobertura_columnas_primarios": {
+    "color_base": 0.9707,
+    "union": 0.9673,
+    "largo": 0.9851,
+    "region": 0.9594,
+    "museo": 0.9971,
+    "created_by": 0.9202
+  },
+  "B9_expuestos": {
+    "n_quipus": 17,
+    "elegibles_conf_en_expuestos": 30,
+    "quipus_expuestos_con_elegibles": 9,
+    "sha256_csv": "286f438dd8404738c8812366f908d301ae1a8d44ff1a03aa18a5ffd9886804d2"
+  },
+  "estado": "COMPUERTA_SUPERADA"
+}

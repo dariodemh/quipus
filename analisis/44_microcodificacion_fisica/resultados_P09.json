@@ -1,0 +1,771 @@
+{
+  "preregistro": "P09 v1.1",
+  "modo": "CONFIRMATORIO",
+  "semilla": 20261209,
+  "B": 10000,
+  "insumos_sha256": {
+    "khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
+  },
+  "holm": [
+    {
+      "test": "P09.1",
+      "T_obs": 0.01171,
+      "p": 0.405159,
+      "p_holm": 0.634736,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P09.2",
+      "T_obs": -0.05704,
+      "p": 0.013399,
+      "p_holm": 0.066995,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P09.3",
+      "T_obs": 0.01766,
+      "p": 0.317368,
+      "p_holm": 0.634736,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P09.4",
+      "T_obs": 0.0828,
+      "p": 0.030697,
+      "p_holm": 0.122788,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    },
+    {
+      "test": "P09.5",
+      "T_obs": 0.06334,
+      "p": 0.10429,
+      "p_holm": 0.31287,
+      "rechaza": false,
+      "etiqueta": "NEGATIVO"
+    }
+  ],
+  "veredicto_global": "SIN_EVIDENCIA_MICROCODIFICACION_ADICIONAL",
+  "P09.1": {
+    "n_estratos": 88,
+    "n_cuerdas": 999,
+    "n_quipus": 32,
+    "T_obs": 0.01171,
+    "E": -9e-05,
+    "sd": 0.01404,
+    "p": 0.405159,
+    "control_TWIST": {
+      "n_estratos": 90,
+      "n_cuerdas": 995,
+      "n_quipus": 32,
+      "T_obs": 0.01054,
+      "E": -2e-05,
+      "sd": 0.01413,
+      "p": 0.46027
+    },
+    "sens_libre_intra_quipu": {
+      "n_estratos": 52,
+      "n_cuerdas": 3957,
+      "n_quipus": 52,
+      "T_obs": 0.04137,
+      "E": -5e-05,
+      "sd": 0.00943,
+      "p": 0.0005
+    },
+    "por_tipo_nudo": {
+      "E": {
+        "n_estratos": 6,
+        "n_cuerdas": 41,
+        "n_quipus": 4,
+        "T_obs": 0.19484,
+        "E": -0.00108,
+        "sd": 0.13442,
+        "p": 0.168416
+      },
+      "L": {
+        "n_estratos": 13,
+        "n_cuerdas": 178,
+        "n_quipus": 5,
+        "T_obs": 0.07223,
+        "E": -0.00105,
+        "sd": 0.05473,
+        "p": 0.250875
+      },
+      "S": {
+        "n_estratos": 7,
+        "n_cuerdas": 77,
+        "n_quipus": 6,
+        "T_obs": 0.04919,
+        "E": 0.00059,
+        "sd": 0.05978,
+        "p": 0.414293
+      }
+    },
+    "R2_twist_coprimario_activado": false,
+    "LORO_cb": {
+      "fragil_LORO": true,
+      "detalle": {
+        "cbrezine": {
+          "T_excl": 0.02451,
+          "n_rem": 68,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "eric": {
+          "T_excl": 0.01249,
+          "n_rem": 84,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "gurton": {
+          "T_excl": 0.01584,
+          "n_rem": 82,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "jclindaniel": {
+          "T_excl": 0.01427,
+          "n_rem": 86,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "julia": {
+          "T_excl": 0.01314,
+          "n_rem": 84,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "katie": {
+          "T_excl": -0.02668,
+          "n_rem": 52,
+          "mismo_signo": false,
+          "retiene_50pct": true
+        },
+        "luca": {
+          "T_excl": 0.01074,
+          "n_rem": 86,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "tania": {
+          "T_excl": 0.01806,
+          "n_rem": 74,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    },
+    "LORO_pref": {
+      "fragil_LORO": true,
+      "detalle": {
+        "AS": {
+          "T_excl": 0.01174,
+          "n_rem": 85,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "HP": {
+          "T_excl": 0.01276,
+          "n_rem": 87,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "JC": {
+          "T_excl": 0.01115,
+          "n_rem": 87,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "UR": {
+          "T_excl": -0.00071,
+          "n_rem": 5,
+          "mismo_signo": false,
+          "retiene_50pct": false
+        }
+      }
+    }
+  },
+  "P09.2": {
+    "n_quipus": 101,
+    "n_estratos": 942,
+    "n_cuerdas": 5319,
+    "T_obs": -0.05704,
+    "mediana_obs": -0.05643,
+    "E": 0.0154,
+    "sd": 0.01893,
+    "p": 0.013399,
+    "frac_positivos": 0.4455,
+    "sens_con_rotas": {
+      "n_quipus": 105,
+      "n_estratos": 1065,
+      "n_cuerdas": 6053,
+      "T_obs": -0.05075,
+      "mediana_obs": -0.05643,
+      "E": 0.01601,
+      "sd": 0.01621,
+      "p": 0.013993,
+      "frac_positivos": 0.4286
+    },
+    "sens_paridad": {
+      "n_quipus": 101,
+      "n_estratos": 942,
+      "n_cuerdas": 5319,
+      "T_obs": 0.04319,
+      "mediana_obs": 0.04109,
+      "E": 0.01405,
+      "sd": 0.02047,
+      "p": 0.086457,
+      "frac_positivos": 0.5446
+    },
+    "sens_control_TWIST": {
+      "n_quipus": 101,
+      "n_estratos": 941,
+      "n_cuerdas": 5268,
+      "T_obs": -0.06302,
+      "mediana_obs": -0.06805,
+      "E": 0.01309,
+      "sd": 0.01907,
+      "p": 0.004498,
+      "frac_positivos": 0.4356
+    },
+    "LORO_cb": {
+      "fragil_LORO": false,
+      "detalle": {
+        "cbrezine": {
+          "T_excl": -0.1049,
+          "n_rem": 88,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "chandra": {
+          "T_excl": -0.05366,
+          "n_rem": 98,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "eric": {
+          "T_excl": -0.06447,
+          "n_rem": 95,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "gurton": {
+          "T_excl": -0.04179,
+          "n_rem": 83,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "jclindaniel": {
+          "T_excl": -0.0299,
+          "n_rem": 91,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "julia": {
+          "T_excl": -0.07741,
+          "n_rem": 83,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "katie": {
+          "T_excl": -0.03283,
+          "n_rem": 84,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "leah": {
+          "T_excl": -0.05075,
+          "n_rem": 98,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "luca": {
+          "T_excl": -0.05201,
+          "n_rem": 99,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "tania": {
+          "T_excl": -0.06382,
+          "n_rem": 90,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    }
+  },
+  "P09.3": {
+    "n_quipus": 99,
+    "n_estratos": 1042,
+    "n_cuerdas": 5809,
+    "T_obs": 0.01766,
+    "mediana_obs": 0.02586,
+    "E": 0.00065,
+    "sd": 0.01744,
+    "p": 0.317368,
+    "frac_positivos": 0.5556,
+    "sens_sin_blanco_W": {
+      "n_quipus": 88,
+      "n_estratos": 771,
+      "n_cuerdas": 4168,
+      "T_obs": -0.02535,
+      "mediana_obs": -0.0,
+      "E": -0.00782,
+      "sd": 0.0201,
+      "p": 0.244378,
+      "frac_positivos": 0.4773
+    },
+    "sens_binario_W": {
+      "n_quipus": 75,
+      "n_estratos": 811,
+      "n_cuerdas": 4419,
+      "T_obs": 0.03409,
+      "mediana_obs": 0.05866,
+      "E": 0.00363,
+      "sd": 0.01895,
+      "p": 0.08096,
+      "frac_positivos": 0.6
+    },
+    "sens_control_TWIST": {
+      "n_quipus": 98,
+      "n_estratos": 1039,
+      "n_cuerdas": 5754,
+      "T_obs": 0.01965,
+      "mediana_obs": 0.03001,
+      "E": 0.00037,
+      "sd": 0.01681,
+      "p": 0.237881,
+      "frac_positivos": 0.5612
+    },
+    "LORO_cb": {
+      "fragil_LORO": true,
+      "detalle": {
+        "cbrezine": {
+          "T_excl": 0.01384,
+          "n_rem": 87,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "chandra": {
+          "T_excl": 0.0226,
+          "n_rem": 97,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "eric": {
+          "T_excl": 0.03023,
+          "n_rem": 94,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "gurton": {
+          "T_excl": 0.01155,
+          "n_rem": 84,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "jclindaniel": {
+          "T_excl": 0.0016,
+          "n_rem": 88,
+          "mismo_signo": true,
+          "retiene_50pct": false
+        },
+        "julia": {
+          "T_excl": 0.01893,
+          "n_rem": 82,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "katie": {
+          "T_excl": 0.01956,
+          "n_rem": 84,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "leah": {
+          "T_excl": 0.01706,
+          "n_rem": 97,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "luca": {
+          "T_excl": 0.01619,
+          "n_rem": 98,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "tania": {
+          "T_excl": 0.02359,
+          "n_rem": 89,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    }
+  },
+  "P09.4": {
+    "n_quipus": 54,
+    "n_estratos": 75,
+    "n_cuerdas": 1703,
+    "T_obs": 0.0828,
+    "mediana_obs": 0.08283,
+    "E": -0.01634,
+    "sd": 0.03463,
+    "p": 0.030697,
+    "frac_positivos": 0.5926,
+    "sens_intra_padre": {
+      "n_quipus": 25,
+      "n_estratos": 69,
+      "n_cuerdas": 269,
+      "T_obs": 0.31458,
+      "mediana_obs": 0.28868,
+      "E": 0.00136,
+      "sd": 0.07764,
+      "p": 0.0005,
+      "frac_positivos": 0.84
+    },
+    "sens_sin_estrat_digitos_confusor": {
+      "n_quipus": 70,
+      "n_estratos": 70,
+      "n_cuerdas": 2912,
+      "T_obs": -0.01948,
+      "mediana_obs": -0.02719,
+      "E": 0.00018,
+      "sd": 0.02828,
+      "p": 0.484758,
+      "frac_positivos": 0.4714
+    },
+    "sens_cero_en_sub": {
+      "n_quipus": 26,
+      "n_estratos": 32,
+      "n_cuerdas": 904,
+      "T_obs": 0.01151,
+      "mediana_obs": 0.09006,
+      "E": 0.00081,
+      "sd": 0.04543,
+      "p": 0.807096,
+      "frac_positivos": 0.6154
+    },
+    "sens_mismo_color": {
+      "n_quipus": 50,
+      "n_estratos": 70,
+      "n_cuerdas": 1630,
+      "T_obs": 0.01938,
+      "mediana_obs": 0.00545,
+      "E": -0.00236,
+      "sd": 0.03492,
+      "p": 0.58071,
+      "frac_positivos": 0.5
+    },
+    "sens_con_rotas": {
+      "n_quipus": 62,
+      "n_estratos": 93,
+      "n_cuerdas": 2543,
+      "T_obs": 0.14918,
+      "mediana_obs": 0.13662,
+      "E": -0.01198,
+      "sd": 0.0272,
+      "p": 0.0005,
+      "frac_positivos": 0.7419
+    },
+    "LORO_cb": {
+      "fragil_LORO": false,
+      "detalle": {
+        "cbrezine": {
+          "T_excl": 0.08434,
+          "n_rem": 47,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "chandra": {
+          "T_excl": 0.09013,
+          "n_rem": 53,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "eric": {
+          "T_excl": 0.09564,
+          "n_rem": 50,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "gurton": {
+          "T_excl": 0.06718,
+          "n_rem": 41,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "jclindaniel": {
+          "T_excl": 0.0701,
+          "n_rem": 52,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "julia": {
+          "T_excl": 0.07189,
+          "n_rem": 47,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "katie": {
+          "T_excl": 0.05912,
+          "n_rem": 45,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "leah": {
+          "T_excl": 0.08878,
+          "n_rem": 51,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "luca": {
+          "T_excl": 0.08533,
+          "n_rem": 53,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "tania": {
+          "T_excl": 0.11129,
+          "n_rem": 47,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    }
+  },
+  "P09.5": {
+    "n_quipus": 76,
+    "n_estratos": 569,
+    "n_cuerdas": 2310,
+    "T_obs": 0.06334,
+    "mediana_obs": 0.04287,
+    "E": 0.0357,
+    "sd": 0.02181,
+    "p": 0.10429,
+    "frac_positivos": 0.5526,
+    "quipus_un_solo_grosor_excluidos": 10,
+    "sens_libre_intra_quipu": {
+      "n_quipus": 82,
+      "n_estratos": 82,
+      "n_cuerdas": 3047,
+      "T_obs": 0.04766,
+      "mediana_obs": 0.06058,
+      "E": -0.00064,
+      "sd": 0.02477,
+      "p": 0.046977,
+      "frac_positivos": 0.5488
+    },
+    "sens_solo_positivos": {
+      "n_quipus": 68,
+      "n_estratos": 414,
+      "n_cuerdas": 1632,
+      "T_obs": 0.02515,
+      "mediana_obs": 0.03054,
+      "E": 0.01886,
+      "sd": 0.02342,
+      "p": 0.423788,
+      "frac_positivos": 0.5294
+    },
+    "sens_control_color": {
+      "n_quipus": 77,
+      "n_estratos": 213,
+      "n_cuerdas": 2664,
+      "T_obs": 0.07839,
+      "mediana_obs": 0.06547,
+      "E": -0.00496,
+      "sd": 0.02553,
+      "p": 0.003498,
+      "frac_positivos": 0.5844
+    },
+    "sens_con_rotas": {
+      "n_quipus": 81,
+      "n_estratos": 643,
+      "n_cuerdas": 2727,
+      "T_obs": 0.07894,
+      "mediana_obs": 0.08434,
+      "E": 0.03231,
+      "sd": 0.02041,
+      "p": 0.009495,
+      "frac_positivos": 0.5926
+    },
+    "LORO_cb": {
+      "fragil_LORO": false,
+      "detalle": {
+        "cbrezine": {
+          "T_excl": 0.04528,
+          "n_rem": 62,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "eric": {
+          "T_excl": 0.06678,
+          "n_rem": 77,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "gurton": {
+          "T_excl": 0.10199,
+          "n_rem": 36,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "katie": {
+          "T_excl": 0.06751,
+          "n_rem": 73,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "leah": {
+          "T_excl": 0.0688,
+          "n_rem": 79,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "luca": {
+          "T_excl": 0.06302,
+          "n_rem": 78,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "tania": {
+          "T_excl": 0.0479,
+          "n_rem": 75,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    },
+    "LORO_pref": {
+      "fragil_LORO": false,
+      "detalle": {
+        "AS": {
+          "T_excl": 0.06032,
+          "n_rem": 78,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        },
+        "UR": {
+          "T_excl": 0.17535,
+          "n_rem": 2,
+          "mismo_signo": true,
+          "retiene_50pct": true
+        }
+      }
+    }
+  },
+  "D09.6_mecanica": {
+    "TWIST_x_knot_DIR": {
+      "n_estratos": 8,
+      "n_cuerdas": 229,
+      "n_quipus": 3,
+      "T_obs": -0.02185,
+      "E": 0.00017,
+      "sd": 0.0217,
+      "p": 0.325337
+    },
+    "dif_frac_Z_S_menos_L": {
+      "n_quipus": 349,
+      "mediana": 0.0,
+      "media": 0.1755,
+      "frac_S_mas_Z_que_L": 0.3209
+    }
+  },
+  "D09.7_cambios_mismo_tipo": {
+    "por_tipo": {
+      "S": 128,
+      "E": 23,
+      "L": 43
+    },
+    "por_created_by": {
+      "gurton": 38,
+      "cbrezine": 24,
+      "leah": 24,
+      "katie": 20,
+      "julia": 19,
+      "luca": 18,
+      "eric": 17,
+      "chandra": 16,
+      "tania": 16,
+      "jclindaniel": 2
+    },
+    "ubicacion": {
+      "distinto_ordinal": 130,
+      "mismo_ordinal": 64
+    }
+  },
+  "D09.8_fibra_mixta": {
+    "KH0240": {
+      "algodon": {
+        "n": 456,
+        "mediana": 2.0,
+        "media": 23.71,
+        "pct_pos": 0.726
+      },
+      "camelido": {
+        "n": 16,
+        "mediana": 0.0,
+        "media": 21.75,
+        "pct_pos": 0.25
+      }
+    },
+    "KH0249": {
+      "otro": {
+        "n": 2,
+        "mediana": 0.0,
+        "media": 0.0,
+        "pct_pos": 0.0
+      },
+      "algodon": {
+        "n": 20,
+        "mediana": 14.5,
+        "media": 22.55,
+        "pct_pos": 0.8
+      },
+      "camelido": {
+        "n": 2,
+        "mediana": 0.0,
+        "media": 0.0,
+        "pct_pos": 0.0
+      }
+    },
+    "KH0281": {
+      "otro": {
+        "n": 9,
+        "mediana": 0.0,
+        "media": 0.0,
+        "pct_pos": 0.0
+      },
+      "camelido": {
+        "n": 51,
+        "mediana": 9.0,
+        "media": 9.12,
+        "pct_pos": 1.0
+      },
+      "algodon": {
+        "n": 33,
+        "mediana": 9.0,
+        "media": 9.15,
+        "pct_pos": 1.0
+      }
+    },
+    "KH0468": {
+      "algodon": {
+        "n": 821,
+        "mediana": 0.0,
+        "media": 31.96,
+        "pct_pos": 0.275
+      },
+      "camelido": {
+        "n": 43,
+        "mediana": 0.0,
+        "media": 0.0,
+        "pct_pos": 0.0
+      }
+    }
+  },
+  "tiempo_s": 5.8
+}

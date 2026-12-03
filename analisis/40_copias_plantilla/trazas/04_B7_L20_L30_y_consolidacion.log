@@ -1,0 +1,19 @@
+=== P07: Completar Benchmark de Potencia Sembrada (B7) y consolidar resultados_P07.json ===
+Pool potencia sembrada (UR/AS, 35 <= n <= 200, >=4 colores): 172 quipus
+  L=10 (n=100 exacto 950k): filtro=92/100 | corpus BH=0.0% | archivo(1e-3)=28.0%
+  L=15 (n=100 exacto 950k): filtro=97/100 | corpus BH=2.0% | archivo(1e-3)=67.0%
+  [95.9s] L=20: filtro=99/99 | archivo(1e-3)=90/99 (90.9%) | corpus BH exacto(n=10)=5/9 (56%) | Gumbel N2(n=100)=59/99 (59.6%)
+  [235.1s] L=30: filtro=99/99 | archivo(1e-3)=97/99 (98.0%) | corpus BH exacto(n=10)=8/10 (80%) | Gumbel N2(n=100)=79/99 (79.8%)
+
+=== Top 5 Cohorte A (detalles completos) ===
+  kh_A   kfg_A   kh_B  kfg_B reg  score  n_aln  col_exact    p_par     q_BH  spec_reciproca  tasa_exacta   rho_val  p_rho_estrat      proc_A      proc_B                              museo_A                     museo_B
+KH0237   UR001 KH0301  UR064  UR 44.338     34     0.6765 0.000001 0.069034            True      0.00000 -0.179016      0.379620  Leymebamba Huaquerones Centro Mallqui, Leymebamba, Amazonas            Puruchuco Museum
+KH0283  UR053A KH0285 UR053C  UR 36.948     43     0.8837 0.000005 0.115057            True      0.00000  0.613046      0.000999     Unknown     Unknown          Banco Central de la Reserva Banco Central de la Reserva
+KH0040 UR1033F  AS033    NaN  AS 32.663     18     1.0000 0.000031 0.481601            True      1.00000  1.000000      0.000999     Unknown         NaN   Peabody Museum, Harvard University                         NaN
+KH0300   UR063 KH0301  UR064  UR 37.257     27     0.7407 0.001299 1.000000           False      0.25000  0.740070      0.048951     Unknown Huaquerones                     Puruchuco Museum            Puruchuco Museum
+KH0138  UR1124 KH0139    NaN  AS 16.375     27     0.9630 0.001447 1.000000            True      0.60000  0.626402      0.011988     Marquez         NaN       Museum für Völkerkunde, Berlin       Ethnologisches Museum
+KH0301   UR064 KH0304  UR067  UR 18.731     13     0.7692 0.001641 1.000000            True          NaN       NaN           NaN Huaquerones Huaquerones                     Puruchuco Museum                     Unknown
+KH0275   UR045 KH0316  UR079  UR 19.589     12     1.0000 0.001661 1.000000           False      0.12500 -0.007133      0.513487     Unknown Huaquerones                          Museo Larco            Puruchuco Museum
+KH0285  UR053C KH0286 UR053D  UR 48.883     41     0.9268 0.002464 1.000000            True      0.02439  0.513782      0.000999     Unknown     Unknown          Banco Central de la Reserva Banco Central de la Reserva
+
+[235.2s] Guardado resultados_P07.json | Veredicto congelado: SIN_POTENCIA (+ DESCALIBRADO)

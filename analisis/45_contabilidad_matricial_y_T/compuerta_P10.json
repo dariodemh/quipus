@@ -1,0 +1,31 @@
+{
+  "ciego_a_sumas": true,
+  "insumos_sha256": {
+    "maestro_quipus.csv": "39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0",
+    "maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+    "dedup_T_M_P10.csv": "d6c8d5bca72ccb7d8b4ac93246c0798ce82b377748313d39d25e93bb2e0b0669"
+  },
+  "dedup_1to1": {
+    "T_marcadas_p0": 318,
+    "T_intercaladas_excluidas": 5,
+    "M_marcadas_p0": 482,
+    "quipus_con_T": 49,
+    "quipus_con_M": 59,
+    "por_criterio": {
+      "kfg_union_T": 82,
+      "1to1_t_gvl": 206,
+      "1to1_m_gvl": 377,
+      "1to1_m_vl": 44,
+      "1to1_m_gv": 61,
+      "1to1_t_vl": 25,
+      "1to1_t_gv": 5
+    },
+    "reconciliacion_n_superiores_coinciden": 30,
+    "reconciliacion_n_superiores_difieren": 20
+  },
+  "S_EXP_n_quipus": 48,
+  "P10_1_vistas_elegibles_todos": 304,
+  "P10_1_vistas_elegibles_sin_S_EXP": 269,
+  "P10_2_quipus_conf_sin_S_EXP": 104,
+  "P10_2_extremos_conf_sin_S_EXP": 149
+}

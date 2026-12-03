@@ -1,0 +1,229 @@
+{
+  "protocolo": "P11 v1.1 — Anexo Post-Hoc Auditable",
+  "curva_potencia_P11_1": [
+    {
+      "k_sumas_inyectadas": 4,
+      "n": 25,
+      "pot_p_lt_0005": 0.0,
+      "pot_p_le_00005": 0.0,
+      "mediana_p_Mgrp": 0.113636
+    },
+    {
+      "k_sumas_inyectadas": 5,
+      "n": 25,
+      "pot_p_lt_0005": 0.0,
+      "pot_p_le_00005": 0.0,
+      "mediana_p_Mgrp": 0.026525
+    },
+    {
+      "k_sumas_inyectadas": 6,
+      "n": 25,
+      "pot_p_lt_0005": 0.6,
+      "pot_p_le_00005": 0.0,
+      "mediana_p_Mgrp": 0.003998
+    },
+    {
+      "k_sumas_inyectadas": 7,
+      "n": 25,
+      "pot_p_lt_0005": 0.76,
+      "pot_p_le_00005": 0.28,
+      "mediana_p_Mgrp": 0.0008
+    },
+    {
+      "k_sumas_inyectadas": 8,
+      "n": 25,
+      "pot_p_lt_0005": 0.88,
+      "pot_p_le_00005": 0.56,
+      "mediana_p_Mgrp": 0.0004
+    },
+    {
+      "k_sumas_inyectadas": 9,
+      "n": 25,
+      "pot_p_lt_0005": 0.88,
+      "pot_p_le_00005": 0.72,
+      "mediana_p_Mgrp": 0.0004
+    }
+  ],
+  "cota_honesta_P11_1": "Bajo M_grp (piso combinatorio 4/k!), P11.1 descarta transferencias aritméticas monótonas de escala Inkawasi (k >= 7–9 sumas distintas en orden, potencia ~84–92 %), mientras transferencias cortas de k <= 5 quedan por debajo de la resolución de orden.",
+  "chequeo_sin_orden_ge50": {
+    "total_pares_dirigidos_con_k_ge_6": 11,
+    "top_5_intra_archivo": [
+      {
+        "src": "KH0192",
+        "dst": "KH0562",
+        "nivel": "PROC",
+        "k_ge50": 10,
+        "peso": 101.7,
+        "p_M2_contencion": 0.08046,
+        "valores": [
+          119,
+          129,
+          140,
+          171,
+          173,
+          183,
+          189,
+          275,
+          300,
+          302
+        ]
+      },
+      {
+        "src": "KH0674",
+        "dst": "KH0675",
+        "nivel": "LOTE",
+        "k_ge50": 8,
+        "peso": 68.0,
+        "p_M2_contencion": 0.28536,
+        "valores": [
+          55,
+          56,
+          64,
+          70,
+          120,
+          125,
+          126,
+          130
+        ]
+      },
+      {
+        "src": "KH0446",
+        "dst": "KH0192",
+        "nivel": "PROC",
+        "k_ge50": 8,
+        "peso": 64.6,
+        "p_M2_contencion": 0.21939,
+        "valores": [
+          60,
+          70,
+          80,
+          100,
+          108,
+          120,
+          160,
+          250
+        ]
+      },
+      {
+        "src": "KH0246",
+        "dst": "KH0247",
+        "nivel": "PROC",
+        "k_ge50": 7,
+        "peso": 65.7,
+        "p_M2_contencion": 0.11294,
+        "valores": [
+          87,
+          96,
+          106,
+          112,
+          120,
+          126,
+          214
+        ]
+      },
+      {
+        "src": "KH0437",
+        "dst": "KH0549",
+        "nivel": "PROC",
+        "k_ge50": 7,
+        "peso": 64.6,
+        "p_M2_contencion": 0.1994,
+        "valores": [
+          58,
+          69,
+          71,
+          74,
+          83,
+          93,
+          94
+        ]
+      }
+    ],
+    "controles_inkawasi": {
+      "UR278->UR266": {
+        "k_ge50": 11,
+        "p_M2_contencion": 0.0005,
+        "valores": [
+          1278,
+          1384,
+          1506,
+          1842,
+          1876,
+          2089,
+          2229,
+          2919,
+          2950,
+          3618,
+          4273
+        ]
+      },
+      "UR278->UR275": {
+        "k_ge50": 7,
+        "p_M2_contencion": 0.0005,
+        "valores": [
+          1278,
+          1842,
+          1876,
+          2089,
+          2229,
+          2950,
+          4273
+        ]
+      }
+    },
+    "nota": "Incluso eliminando el requisito de orden monótono, el mejor par intra-archivo (KH0192->KH0562, k=10) no supera el nulo M2 de contención (p≈0.07), mientras ambos controles de Inkawasi alcanzan p=0.0005."
+  },
+  "quipus_pairs1_con_colgantes_sin_grupo": [
+    [
+      "KH0028",
+      92,
+      11
+    ],
+    [
+      "KH0030",
+      28,
+      6
+    ],
+    [
+      "KH0038",
+      23,
+      10
+    ],
+    [
+      "KH0040",
+      19,
+      2
+    ],
+    [
+      "KH0042",
+      95,
+      17
+    ],
+    [
+      "KH0047",
+      58,
+      6
+    ],
+    [
+      "KH0048",
+      40,
+      6
+    ],
+    [
+      "KH0065",
+      19,
+      3
+    ],
+    [
+      "KH0082",
+      271,
+      75
+    ],
+    [
+      "KH0087",
+      34,
+      7
+    ]
+  ],
+  "tiempo_s": 39.5
+}

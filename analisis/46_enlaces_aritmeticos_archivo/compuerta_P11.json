@@ -1,0 +1,32 @@
+{
+  "ciego_a_sumas": true,
+  "insumos_sha256": {
+    "maestro_quipus.csv": "39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0",
+    "maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+    "archivos_P07b.csv": "dff878347a06df755ca028d9feb4576519d8767f2352424b542170275345edc6",
+    "pares_P07b.csv": "29d4c10581eb93ccdf6056ff829d60fa4be71213446a3eecb824ba74fc57792d",
+    "dedup_T_M_P10.csv": "d6c8d5bca72ccb7d8b4ac93246c0798ce82b377748313d39d25e93bb2e0b0669",
+    "pares_copia.csv": "a9792d2d390e7c467b1626782d0fb0e0b34a9c6eea67535c89d5b4cbf8900f6c"
+  },
+  "quipus_control_excluidos": 76,
+  "pares_excluidos_copias_dups_vistos": 266,
+  "pares_unicos_conf_base": 2378,
+  "P11_1_m1": 1563,
+  "P11_1_por_nivel": {
+    "PROC": 1438,
+    "LOTE": 125
+  },
+  "P11_2_m2": 2022,
+  "P11_2_por_nivel": {
+    "PROC": 1849,
+    "LOTE": 173
+  },
+  "P11_3_m3": 2326,
+  "P11_3_unidades_excluidas_gt25": [
+    {
+      "unidad": "procedencia:pachacamac",
+      "nivel": "PROC",
+      "n_elig": 83
+    }
+  ]
+}

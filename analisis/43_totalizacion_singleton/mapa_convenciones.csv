@@ -1,0 +1,690 @@
+kh_id,T_n,T_aciertos,T_E,sing_n,sing_H,sing_E,sing_H3,sing_H3_E,borde_n,borde_cab,borde_pie,borde_E,R10,motivador,expuesto,region,museo,created_by,borde_aciertos,c1,c2,c3
+AS001,0,0,0.0,2,1,0.0279,0,0.0,2,0,0,0.0,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,True,False
+AS002,0,0,0.0,1,1,1.0,0,0.0,1,0,0,0.0,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,True,False
+AS003,0,0,0.0,1,1,0.2439,0,0.0,1,0,0,0.0,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,True,False
+AS004,0,0,0.0,2,1,0.0021,0,0.0,2,0,0,0.0,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,True,False
+AS005,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,False,False
+AS006,0,0,0.0,6,4,0.0924,0,0.0091,6,0,0,0.0,False,True,False,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,0,False,True,False
+AS007,0,0,0.0,9,4,0.1048,0,0.12510000000000002,26,0,2,1.463,False,False,True,Unknown,"Museum of the American Indian, Heye Foundation",SIN_DATO,2,False,True,True
+AS008,0,0,0.0,2,0,0.0,0,0.0002,41,0,1,1.0,False,False,False,Unknown,"Pitt Rivers Museum, University of Oxford",SIN_DATO,1,False,False,True
+AS009,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Pitt Rivers Museum, University of Oxford",SIN_DATO,0,False,False,False
+AS033,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,SIN_DATO,SIN_DATO,ascher_databook,0,False,False,False
+AS101 - Part 1,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",SIN_DATO,0,False,False,False
+AS101 - Part 2,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",SIN_DATO,0,False,False,False
+AS162,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,SIN_DATO,SIN_DATO,ascher_databook,0,False,False,False
+KH0001,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0011,2,1,0.109,2,0,0.0087,0,0.0596,5,0,0,0.0,False,False,False,Unknown,"Niedersächsische Landesmuseum, Hanover, West Germany",katie,0,True,False,False
+KH0012,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Niedersächsische Landesmuseum, Hanover, West Germany",katie,0,False,False,False
+KH0013,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Niedersächsische Landesmuseum, Hanover, West Germany",leah,0,False,False,False
+KH0014,1,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Unknown,"Niedersächsische Landesmuseum, Hanover, West Germany",leah,0,False,False,False
+KH0015,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,British Museum,leah,0,False,False,False
+KH0016,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0017,0,0,0.0,0,0,0.0,0,0.0,1,1,0,1.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,1,False,False,True
+KH0018,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0019,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0020,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0021,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0022,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0024,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0025,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0026,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0027,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0028,0,0,0.0,2,0,0.0004,0,0.0102,11,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0029,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0030,0,0,0.0,2,0,0.0049,0,0.0,6,0,0,0.0,False,False,False,Unknown,"University Museum, University of Pennsylvania",leah,0,False,False,False
+KH0031,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.0,False,False,False,Unknown,"Museum Voor Land-en Volkenkunde, Rotterdam, Holland",leah,0,False,False,False
+KH0032,0,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0033,0,0,0.0,1,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0034,0,0,0.0,0,0,0.0,0,0.0,102,0,1,1.219,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,1,False,False,True
+KH0035,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0036,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.664,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0037,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0038,0,0,0.0,0,0,0.0,0,0.0,1,0,1,0.653,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,1,False,False,True
+KH0039,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0040,0,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0041,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0042,0,0,0.0,0,0,0.0,0,0.0,18,0,0,0.0,False,False,False,Unknown,"National Museum, Smithsonian, Washington, D.C.",tania,0,False,False,False
+KH0043,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Brooklyn Museum,leah,0,False,False,False
+KH0044,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Brooklyn Museum,leah,0,False,False,False
+KH0045,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Brooklyn Museum,leah,0,False,False,False
+KH0046,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,Brooklyn Museum,leah,0,False,False,False
+KH0047,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador",leah,0,False,False,False
+KH0048,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador",leah,0,False,False,False
+KH0049,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia de Perú",julia,0,False,False,False
+KH0050,0,0,0.0,1,0,0.0518,1,0.0762,10,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0051,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0052,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0053,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0054,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0055,11,6,0.145,11,6,0.1136,0,0.041800000000000004,16,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",tania,0,True,True,False
+KH0056,0,0,0.0,1,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0057,0,0,0.0,1,0,0.0566,0,0.1281,16,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología, e Historia del Perú",julia,0,False,False,False
+KH0058,0,0,0.0,0,0,0.0,0,0.0,10,1,0,0.353,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia de Perú",julia,1,False,False,True
+KH0059,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.481,False,False,False,Unknown,"Museo Amano, Lima, Peru",leah,0,False,False,False
+KH0060,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Amano, Lima, Peru",leah,0,False,False,False
+KH0061,0,0,0.0,0,0,0.0,0,0.0,17,0,0,0.0,False,False,False,Unknown,"owner Ana Maria Soldi, Lima, Peru",tania,0,False,False,False
+KH0062,5,0,0.03,5,0,0.0428,0,0.0334,5,0,0,0.0,False,False,False,Unknown,"Museo Nacional, Lima, Peru",leah,0,False,False,False
+KH0063,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,0,False,False,False
+KH0064,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,0,False,False,False
+KH0065,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,0,False,False,False
+KH0066,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,0,False,False,False
+KH0067,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Valle de Ica Hacienda Callango Ocucaje,eric,0,False,False,False
+KH0068,2,0,0.0,0,0,0.0,0,0.0,50,0,0,0.0,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,0,False,False,False
+KH0069,0,0,0.0,0,0,0.0,0,0.0,9,1,0,0.668,False,False,False,Unknown,"Museo de Ica, Ica, Peru",leah,1,False,False,True
+KH0070,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0071,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.646,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0072,1,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0073,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0074,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0075,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0076,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0077,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0078,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",leah,0,False,False,False
+KH0079,19,6,0.17600000000000002,19,6,0.2067,2,0.21020000000000003,28,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",eric,0,True,True,False
+KH0080,3,0,0.009000000000000001,3,0,0.013300000000000001,0,0.030900000000000004,13,0,0,0.0,False,False,False,Unknown,"O. Nunez del Prado, Cuzco",eric,0,False,False,False
+KH0081,0,0,0.0,1,0,0.0,0,0.0,34,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0082,0,0,0.0,4,1,0.0744,0,0.0287,218,0,0,0.0,False,False,False,Unknown,"owner Percy Dauelsberg, Arica, Chile",katie,0,False,True,False
+KH0083,0,0,0.0,1,0,0.0,0,0.0,3,0,0,0.0,True,False,False,"Inka, Playa Miller",Museo Chileno de Arte Precolombino,cbrezine,0,False,False,False
+KH0084,0,0,0.0,0,0,0.0,0,0.0,23,0,0,0.0,False,False,False,Unknown,"owner Percy Dauelsberg, Arica, Chile",eric,0,False,False,False
+KH0085,5,0,0.0,5,1,0.0446,0,0.025599999999999998,6,0,0,0.0,False,False,False,Unknown,Unknown,eric,0,False,True,False
+KH0086,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,Unknown,leah,0,False,False,False
+KH0087,0,0,0.0,0,0,0.0,0,0.0,18,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",eric,0,False,False,False
+KH0088,0,0,0.0,0,0,0.0,0,0.0,33,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",tania,0,False,False,False
+KH0089,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,0,False,False,False
+KH0090,0,0,0.0,0,0,0.0,0,0.0,9,0,1,0.507,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,1,False,False,True
+KH0091,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,"South Coast, Peru","Musee Quai Branly, Paris, France",leah,0,False,False,False
+KH0092,0,0,0.0,0,0,0.0,0,0.0,15,1,0,0.982,False,False,False,Unknown,"Musee de l Homme, Paris, France",tania,1,False,False,True
+KH0093,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,0,False,False,False
+KH0094,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,0,False,False,False
+KH0095,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,0,False,False,False
+KH0096,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Musee de l Homme, Paris, France",leah,0,False,False,False
+KH0097,0,0,0.0,0,0,0.0,0,0.0,25,0,0,0.0,False,False,False,Unknown,"Musee Quai Branly, Paris, France",tania,0,False,False,False
+KH0098,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Musee d Ethnographie, Geneva, Switzerland",leah,0,False,False,False
+KH0099,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),leah,0,False,False,False
+KH0100,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,0,False,False,False
+KH0101,0,0,0.0,0,0,0.0,0,0.0,23,0,1,0.666,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",tania,1,False,False,True
+KH0102,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",leah,0,False,False,False
+KH0103,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",leah,0,False,False,False
+KH0104,0,0,0.0,3,0,0.0331,1,0.0387,15,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",tania,0,False,False,False
+KH0105,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",leah,0,False,False,False
+KH0106,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",eric,0,False,False,False
+KH0107,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",leah,0,False,False,False
+KH0108,0,0,0.0,1,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",tania,0,False,False,False
+KH0109,8,6,0.29,8,6,0.25420000000000004,0,0.0501,11,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",tania,0,True,True,False
+KH0110,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0111,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0112,0,0,0.0,0,0,0.0,0,0.0,16,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0113,0,0,0.0,1,1,0.0041,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,True,False
+KH0116,0,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0117,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0118,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",katie,0,False,False,False
+KH0119,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0120,0,0,0.0,3,0,0.0021999999999999997,0,0.0019000000000000002,8,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0121,0,0,0.0,1,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0122,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0123,0,0,0.0,0,0,0.0,0,0.0,61,0,0,0.0,False,False,True,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0124,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0125,0,0,0.0,2,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0126,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0127,0,0,0.0,0,0,0.0,0,0.0,14,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0128,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0129,0,0,0.0,0,0,0.0,0,0.0,14,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0130,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0131,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0132,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0133,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0134,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0135,0,0,0.0,0,0,0.0,0,0.0,80,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0136,0,0,0.0,2,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0137,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0138,0,0,0.0,1,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0139,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,SIN_DATO,Ethnologisches Museum,ascher_databook,0,False,False,False
+KH0140,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0141,0,0,0.0,0,0,0.0,0,0.0,13,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0142,0,0,0.0,1,1,1.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,True,False
+KH0143,0,0,0.0,0,0,0.0,0,0.0,23,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0144,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0145,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0146,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,SIN_DATO,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0147,0,0,0.0,0,0,0.0,0,0.0,14,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0148,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0149,0,0,0.0,1,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0150,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0151,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0152,0,0,0.0,0,0,0.0,0,0.0,20,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0153,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0154,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0155,0,0,0.0,2,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0156,0,0,0.0,0,0,0.0,0,0.0,20,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0157,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0158,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0159,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0160,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0161,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0162,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0163,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0164,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0165,0,0,0.0,0,0,0.0,0,0.0,25,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0166,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0167,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0168,0,0,0.0,1,0,0.0011,0,0.0004,17,2,0,1.0150000000000001,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,2,False,False,True
+KH0169,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0170,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0171,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0172,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0173,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0174,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0175,0,0,0.0,0,0,0.0,0,0.0,4,1,0,1.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,1,False,False,True
+KH0176,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0177,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0178,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0179,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0180,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0181,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0182,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0183,0,0,0.0,0,0,0.0,0,0.0,20,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0184,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0185,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0186,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.46,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0187,0,0,0.0,0,0,0.0,0,0.0,16,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0188,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0189,0,0,0.0,0,0,0.0,0,0.0,4,1,0,0.6599999999999999,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,1,False,False,True
+KH0190,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0191,0,0,0.0,1,0,0.0139,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0192,0,0,0.0,0,0,0.0,0,0.0,45,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0193,0,0,0.0,0,0,0.0,0,0.0,25,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0194,0,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0195,0,0,0.0,1,0,0.0,0,0.018,7,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0196,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0197,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0198,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0199,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0200,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0201,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0202,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0203,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0204,0,0,0.0,0,0,0.0,0,0.0,6,0,1,0.666,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,1,False,False,True
+KH0205,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0206,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0207,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.671,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",katie,0,False,False,False
+KH0208,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0209,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0210,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0211,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0212,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0213,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0214,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0215,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0216,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0217,12,6,0.079,12,7,0.038,0,0.0179,12,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,True,True,False
+KH0218,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",katie,0,False,False,False
+KH0219,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Lowie Museum, University of California, Berkeley",katie,0,False,False,False
+KH0220,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Lowie Museum, University of California, Berkeley",katie,0,False,False,False
+KH0221,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,"Lowie Museum, University of California, Berkeley",katie,0,False,False,False
+KH0222,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Lowie Museum, University of California, Berkeley",katie,0,False,False,False
+KH0223,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Lowie Museum, University of California, Berkeley",katie,0,False,False,False
+KH0224,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museum of Culture History, University of California, Los Angeles",katie,0,False,False,False
+KH0225,0,0,0.0,0,0,0.0,0,0.0,28,0,0,0.0,False,False,False,Unknown,"Museum of Science, Buffalo, New York",katie,0,False,False,False
+KH0226,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museum of Science, Buffalo, New York",katie,0,False,False,False
+KH0227,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum of Science, Buffalo, New York",katie,0,False,False,False
+KH0228,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Museum fur Volkerkunde, Vienna",eric,0,False,False,False
+KH0229,0,0,0.0,1,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Royal Ontario Museum, Toronto",katie,0,False,False,False
+KH0230,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Field Museum of Natural History, Chicago, IL",katie,0,False,False,False
+KH0231,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"N195161prstkovo Museum, Prague",katie,0,False,False,False
+KH0232,3,0,0.0,0,0,0.0,0,0.0,13,0,0,0.0,False,False,False,Unknown,"Joslyn Art Museum, Omaha, Nebraska",katie,0,False,False,False
+KH0233,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"owner Leo J. Harris, St. Paul, Minnesota",katie,0,False,False,False
+KH0234,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",katie,0,False,False,False
+KH0235,1,1,0.0,2,2,0.0366,0,0.0256,5,0,0,0.0,False,False,False,Unknown,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",katie,0,True,True,False
+KH0236,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",katie,0,False,False,False
+KH0237,1,1,0.029,0,0,0.0,0,0.0,23,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,True,False,False
+KH0238,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0239,0,0,0.0,0,0,0.0,0,0.0,11,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0240,9,0,0.004,2,0,0.0296,0,0.0006,41,0,0,0.681,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0241,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0242,0,0,0.0,0,0,0.0,0,0.0,28,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0243,0,0,0.0,0,0,0.0,0,0.0,11,0,0,1.353,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0244,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0245,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0246,0,0,0.0,5,1,0.057,0,0.0156,22,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,True,False
+KH0247,0,0,0.0,0,0,0.0,0,0.0,23,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0248,0,0,0.0,0,0,0.0,0,0.0,6,1,0,0.353,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,1,False,False,True
+KH0249,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0250,0,0,0.0,1,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0251,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0252,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0253,2,0,0.138,1,0,0.0088,0,0.022,11,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0254,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0255,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0256,0,0,0.0,1,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",cbrezine,0,False,False,False
+KH0257,0,0,0.0,0,0,0.0,0,0.0,17,0,0,0.387,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0258,0,0,0.0,0,0,0.0,0,0.0,30,0,0,0.0,False,False,False,Chachapoyas,"Centro Mallqui, Leymebamba, Amazonas",katie,0,False,False,False
+KH0259,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,0,False,False,False
+KH0260,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,0,False,False,False
+KH0261,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museum Fur Volkerkunde, Munich, W. Germany",tania,0,False,False,False
+KH0262,0,0,0.0,0,0,0.0,0,0.0,3,0,1,0.6739999999999999,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,1,False,False,True
+KH0263,0,0,0.0,1,0,0.0,0,0.007,5,0,0,0.0,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,0,False,False,False
+KH0264,0,0,0.0,0,0,0.0,0,0.0,7,2,0,0.767,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,2,False,False,True
+KH0265,0,0,0.0,2,0,0.0002,0,0.0,6,0,0,0.0,False,False,False,Unknown,Phoebe Hearst Museum of Anthropology,tania,0,False,False,False
+KH0266,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Phoebe Hearst Museum of Anthropology,luca,0,False,False,False
+KH0267,0,0,0.0,3,0,0.051699999999999996,0,0.0742,11,1,0,1.0,False,False,False,Unknown,"Museo de la Nacion, Lima, Peru",eric,1,False,False,True
+KH0268,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museo Chileno de Arte Precolombino,tania,0,False,False,False
+KH0269,0,0,0.0,0,0,0.0,0,0.0,23,0,0,0.0,False,False,False,Unknown,"Museo Amano, Lima, Peru",tania,0,False,False,False
+KH0270,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Amano, Lima, Peru",luca,0,False,False,False
+KH0271,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Universidad de San Martin de Porres,eric,0,False,False,False
+KH0272,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0273,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0274,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Peabody Museum, Harvard University",katie,0,False,False,False
+KH0275,0,0,0.0,0,0,0.0,0,0.0,27,0,0,2.1710000000000003,False,False,True,Unknown,Museo Larco,tania,0,False,False,False
+KH0276,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,True,Unknown,Museo Larco,leah,0,False,False,False
+KH0277,4,2,1.079,4,2,0.6191,0,0.0,5,0,0,0.0,False,True,False,Unknown,Museo Larco,leah,0,True,True,False
+KH0278,1,0,0.051,4,0,0.09079999999999999,0,0.0325,9,0,0,0.0,False,False,True,Unknown,Museo Larco,leah,0,False,False,False
+KH0279,0,0,0.0,1,0,0.0,0,0.0,24,0,0,0.0,False,False,True,Unknown,Museo Larco,leah,0,False,False,False
+KH0280,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Private Collection: Anna Maria Soldi,cbrezine,0,False,False,False
+KH0281,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva del Peru,eric,0,False,False,False
+KH0282,0,0,0.0,0,0,0.0,0,0.0,24,0,0,0.0,False,False,False,Unknown,Museo Central - Banco Central de Reserva,eric,0,False,False,False
+KH0283,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva,cbrezine,0,False,False,False
+KH0284,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva,cbrezine,0,False,False,False
+KH0285,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva,cbrezine,0,False,False,False
+KH0286,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva,cbrezine,0,False,False,False
+KH0287,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Banco Central de la Reserva,cbrezine,0,False,False,False
+KH0288,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Private Collection: Anna Maria Soldi,eric,0,False,False,False
+KH0289,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Museo Oro, Fundaci195179n Miguel Mujica Gallo",cbrezine,0,False,False,False
+KH0290,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Rijksmuseum fur Volkerkunde, Leiden, Holland",chandra,0,False,False,False
+KH0291,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Rijksmuseum fur Volkerkunde, Leiden, Holland",chandra,0,False,False,False
+KH0292,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Rijksmuseum fur Volkerkunde, Leiden, Holland",chandra,0,False,False,False
+KH0293,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Nazca,"Museum Fur Volkerkunde, Munich, W. Germany",cbrezine,0,False,False,False
+KH0294,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",chandra,0,False,False,False
+KH0295,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",chandra,0,False,False,False
+KH0296,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Lowe Art Museum, University of Miami",eric,0,False,False,False
+KH0297,0,0,0.0,0,0,0.0,0,0.0,17,0,0,0.652,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0298,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0299,0,0,0.0,2,0,0.0045,0,0.0012000000000000001,1,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0300,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0301,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0302,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0303,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0304,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Puruchuco,Unknown,cbrezine,0,False,False,False
+KH0305,0,0,0.0,0,0,0.0,0,0.0,17,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0306,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0307,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0308,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0309,0,0,0.0,1,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0310,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0311,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0312,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0313,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0314,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0315,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0316,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0317,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0318,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0319,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0320,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museo Chileno de Arte Precolombino,tania,0,False,False,False
+KH0321,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,luca,0,False,False,False
+KH0322,0,0,0.0,1,0,0.0018,0,0.0,21,1,0,0.9560000000000001,False,False,False,Unknown,Museo Temple Radicati,tania,1,False,False,True
+KH0323,9,1,0.453,9,1,0.2508,0,0.0154,38,0,0,0.471,False,False,True,Unknown,Museo Temple Radicati,cbrezine,0,True,True,False
+KH0324,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,cbrezine,0,False,False,False
+KH0325,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,cbrezine,0,False,False,False
+KH0326,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,cbrezine,0,False,False,False
+KH0327,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,cbrezine,0,False,False,False
+KH0328,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,cbrezine,0,False,False,False
+KH0329,0,0,0.0,0,0,0.0,0,0.0,12,1,0,1.0,False,False,False,Unknown,Museo Temple Radicati,tania,1,False,False,True
+KH0330,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0331,0,0,0.0,1,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0332,0,0,0.0,1,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0333,0,0,0.0,0,0,0.0,0,0.0,9,0,1,0.659,False,False,False,Unknown,Museo Temple Radicati,tania,1,False,False,True
+KH0334,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0335,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0336,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0337,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0338,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0339,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0340,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0341,0,0,0.0,1,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0342,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0343,0,0,0.0,1,0,0.032,0,0.1088,2,0,1,0.656,False,False,False,Unknown,Museo Temple Radicati,tania,1,False,False,True
+KH0344,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0345,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0346,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museo Temple Radicati,eric,0,False,False,False
+KH0347,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,Museo Temple Radicati,tania,0,False,False,False
+KH0348,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museo Temple Radicati,eric,0,False,False,False
+KH0349,0,0,0.0,1,0,0.0,0,0.0057,30,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0350,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0351,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0352,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.328,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",Chandra,0,False,False,False
+KH0353,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0354,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0355,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.665,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0356,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,False,False
+KH0357,0,0,0.0,0,0,0.0,0,0.0,3,1,0,0.659,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,1,False,False,True
+KH0358,17,0,0.164,18,6,0.038099999999999995,0,0.0126,23,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",chandra,0,False,True,False
+KH0359,8,0,0.018000000000000002,8,4,0.0103,0,0.0018,24,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,True,False
+KH0360,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0361,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0362,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0363,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0364,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0365,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0366,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",tania,0,False,False,False
+KH0367,0,0,0.0,0,0,0.0,0,0.0,6,1,0,0.521,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",eric,1,False,False,True
+KH0368,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum of Worldculture, Goteborg, Sweden",eric,0,False,False,False
+KH0369,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo Chileno de Arte Precolombino,tania,0,False,False,False
+KH0370,0,0,0.0,1,0,0.0002,0,0.0,6,0,0,0.0,False,False,False,Unknown,Museo Chileno de Arte Precolombino,cbrezine,0,False,False,False
+KH0371,0,0,0.0,1,0,0.0004,0,0.0003,8,0,0,0.0,False,False,False,Unknown,Museo Chileno de Arte Precolombino,cbrezine,0,False,False,False
+KH0372,0,0,0.0,1,0,0.0,0,0.0004,9,0,0,0.0,False,False,False,Unknown,Museo Chileno de Arte Precolombino,cbrezine,0,False,False,False
+KH0373,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Chileno de Arte Precolombino,tania,0,False,False,False
+KH0374,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Lowe Art Museum, University of Miami",gurton,0,False,False,False
+KH0375,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Lowe Art Museum, University of Miami",eric,0,False,False,False
+KH0376,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Lowe Art Museum, University of Miami",eric,0,False,False,False
+KH0377,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Lowe Art Museum, University of Miami",eric,0,False,False,False
+KH0378,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Lowe Art Museum, University of Miami",eric,0,False,False,False
+KH0379,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0380,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.497,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0381,3,0,0.012,3,0,0.0064,0,0.0015,3,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0382,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0383,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0384,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,On loan to Ica Museum,eric,0,False,False,False
+KH0385,0,0,0.0,7,0,0.0052,0,0.020200000000000003,0,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0386,0,0,0.0,3,0,0.0212,0,0.0079,4,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0387,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0388,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0389,15,15,0.899,15,0,0.0536,0,0.022400000000000003,16,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,True,False,False
+KH0390,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0391,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0392,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0393,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0394,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0395,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0396,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0397,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0398,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0399,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0400,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0401,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Valle de Ica Hacienda Callango Ocucaje,eric,0,False,False,False
+KH0402,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0403,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo Regional de Ica,eric,0,False,False,False
+KH0404,0,0,0.0,2,0,0.0,0,0.0,11,0,0,0.0,False,False,False,Puruchuco,Puruchuco Museum,cbrezine,0,False,False,False
+KH0405,6,2,0.098,6,4,0.012199999999999999,0,0.0077,6,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,True,True,False
+KH0406,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0407,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0408,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0409,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0410,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0411,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0412,0,0,0.0,1,0,0.1099,0,0.0,0,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0413,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0414,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0415,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0416,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0417,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0418,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0419,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0420,0,0,0.0,0,0,0.0,0,0.0,4,0,1,1.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,1,False,False,True
+KH0421,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0422,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0423,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0424,7,2,0.041,7,2,0.042300000000000004,0,0.0235,8,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,True,True,False
+KH0425,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"American Museum of Natural History, NY",gurton,0,False,False,False
+KH0426,0,0,0.0,0,0,0.0,0,0.0,14,1,0,1.0,False,False,False,Unknown,Musee Quai Branly,gurton,1,False,False,True
+KH0427,0,0,0.0,1,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Musee Quai Branly, Paris, France",gurton,0,False,False,False
+KH0428,0,0,0.0,0,0,0.0,0,0.0,21,0,1,0.383,False,False,False,"Central Coast, Peru","Musee Quai Branly, Paris, France",gurton,1,False,False,True
+KH0429,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,"Central Coast, Peru","Musee Quai Branly, Paris, France",gurton,0,False,False,False
+KH0430,0,0,0.0,1,0,0.0257,0,0.0013,4,0,0,0.0,False,False,False,"Central Coast, Peru","Musee Quai Branly, Paris, France",gurton,0,False,False,False
+KH0431,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0432,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0433,0,0,0.0,2,0,0.0197,0,0.0468,23,1,0,0.825,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,1,False,False,True
+KH0434,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0435,0,0,0.0,1,0,0.0,0,0.0,16,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0436,0,0,0.0,0,0,0.0,0,0.0,37,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0437,0,0,0.0,0,0,0.0,0,0.0,26,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0438,4,0,0.001,4,0,0.0002,0,0.00030000000000000003,7,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0439,7,1,0.094,7,0,0.0012,0,0.0011,9,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,True,False,False
+KH0440,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0441,0,0,0.0,2,0,0.0227,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0442,0,0,0.0,3,0,0.0563,1,0.0374,4,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0443,0,0,0.0,0,0,0.0,0,0.0,4,1,0,0.661,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,1,False,False,True
+KH0444,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0445,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0446,0,0,0.0,0,0,0.0,0,0.0,31,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0447,0,0,0.0,0,0,0.0,0,0.0,9,0,2,1.0070000000000001,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,2,False,False,True
+KH0448,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0449,0,0,0.0,1,0,0.0,0,0.0,15,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0450,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0451,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0452,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0453,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0454,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0455,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0456,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0457,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0458,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0459,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0460,0,0,0.0,1,1,0.0068,0,0.0,7,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,True,False
+KH0461,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0462,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0463,0,0,0.0,1,0,0.0002,0,0.0059,7,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0464,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0465,0,0,0.0,1,0,0.0628,0,0.0051,1,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0466,0,0,0.0,0,0,0.0,0,0.0,18,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0467,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0468,0,0,0.0,0,0,0.0,0,0.0,80,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0469,0,0,0.0,0,0,0.0,0,0.0,21,0,0,0.0,False,False,False,"North-Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0470,0,0,0.0,1,0,0.0022,0,0.0,21,0,0,0.0,False,False,False,"North-Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0471,0,0,0.0,0,0,0.0,0,0.0,13,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0472,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0473,0,0,0.0,1,0,0.0183,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0474,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0475,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0476,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0477,4,1,0.22799999999999998,4,0,0.08960000000000001,0,0.0769,5,0,0,0.0,False,False,False,Unknown,"Ethnologisches Museum, Berlin, Germany",gurton,0,True,False,False
+KH0478,0,0,0.0,0,0,0.0,0,0.0,19,0,0,0.0,False,False,True,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0479,0,0,0.0,1,0,0.0,0,0.0,9,0,0,0.0,False,False,True,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0480,0,0,0.0,0,0,0.0,0,0.0,11,0,0,0.0,False,False,True,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0481,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,True,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0482,4,2,0.16099999999999998,4,1,0.0168,0,0.0,4,0,0,0.0,False,True,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,True,True,False
+KH0483,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0484,0,0,0.0,1,0,0.0,0,0.0,5,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0485,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,"Central Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,0,False,False,False
+KH0486,0,0,0.0,0,0,0.0,0,0.0,4,0,2,2.0,False,False,False,"South Coast, Peru","Ethnologisches Museum, Berlin, Germany",gurton,2,False,False,True
+KH0487,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum fur Volkerkunde, Leipzig",julia,0,False,False,False
+KH0488,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museum fur Volkerkunde, Leipzig",julia,0,False,False,False
+KH0489,0,0,0.0,1,0,0.0123,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museum fur Volkerkunde, Leipzig",julia,0,False,False,False
+KH0490,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum fur Volkerkunde, Leipzig",julia,0,False,False,False
+KH0491,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Projecto Incahuasi,julia,0,False,False,False
+KH0492,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0493,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Projecto Arqueologico Incahuasi,gurton,0,False,False,False
+KH0494,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0495,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0496,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0497,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0498,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0499,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0500,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0501,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0502,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0503,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0504,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0505,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0506,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0507,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0508,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0509,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0510,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0511,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0512,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Proyecto Inahuasi,julia,0,False,False,False
+KH0513,0,0,0.0,1,0,0.0011,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0514,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0515,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0516,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0517,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0518,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0519,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,julia,0,False,False,False
+KH0520,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0521,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0522,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0523,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0524,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0525,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0526,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0527,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0528,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0529,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0530,0,0,0.0,1,0,0.0,1,0.125,7,0,0,0.651,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0531,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0532,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nac., Pueblo Libre",jclindaniel,0,False,False,False
+KH0533,0,0,0.0,1,0,0.0,0,0.0,2,0,0,0.0,False,False,False,near Lima,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0534,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0535,0,0,0.0,0,0,0.0,0,0.0,14,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0536,0,0,0.0,2,0,0.0,0,0.0,1,0,0,0.0,True,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0537,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0538,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0539,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0540,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0541,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0542,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0543,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0544,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0545,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0546,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.319,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0547,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0548,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0549,0,0,0.0,0,0,0.0,0,0.0,19,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0550,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0551,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0552,0,0,0.0,0,0,0.0,0,0.0,4,1,0,0.996,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,1,False,False,True
+KH0553,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0554,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0555,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0556,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0557,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0558,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0559,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0560,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0561,0,0,0.0,1,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0562,0,0,0.0,0,0,0.0,0,0.0,12,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0563,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0564,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Museo de Sitio de Pachacamac,gurton,0,False,False,False
+KH0565,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0566,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0567,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Historia, Archaeología y Antropología de Perú",julia,0,False,False,False
+KH0568,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia de Perú",julia,0,False,False,False
+KH0569,0,0,0.0,1,0,0.0002,0,0.0,13,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Histora del Peru",julia,0,False,False,False
+KH0570,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0571,0,0,0.0,0,0,0.0,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología, e Historia del Perú",julia,0,False,False,False
+KH0572,0,0,0.0,1,0,0.0298,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0573,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0574,0,0,0.0,1,0,0.0033,0,0.0,7,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0575,0,0,0.0,0,0,0.0,0,0.0,9,0,1,1.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",julia,1,False,False,True
+KH0576,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia Nacional del Peru",julia,0,False,False,False
+KH0577,0,0,0.0,2,0,0.0058,0,0.0068,4,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",julia,0,False,False,False
+KH0578,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueología, Antropología e Historia del Perú",julia,0,False,False,False
+KH0579,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",julia,0,False,False,False
+KH0580,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",julia,0,False,False,False
+KH0581,0,0,0.0,3,0,0.008299999999999998,0,0.0,4,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0582,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0583,0,0,0.0,5,1,0.1622,1,0.0061,2,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",julia,0,False,True,False
+KH0584,0,0,0.0,1,0,0.0235,0,0.0,5,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0585,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museo Nacion de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0586,0,0,0.0,10,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0587,0,0,0.0,1,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0588,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",julia,0,False,False,False
+KH0608,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0609,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0610,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0611,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0612,0,0,0.0,1,0,0.0006,0,0.0,5,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0613,0,0,0.0,1,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0614,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0615,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0616,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0617,0,0,0.0,1,0,0.0291,0,0.0,17,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0618,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0619,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0620,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0621,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0622,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0623,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0624,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0625,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0626,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0627,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,Unknown,Proyecto Incahausi,jclindaniel,0,False,False,False
+KH0628,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0629,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.477,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0630,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Proyecto Incahuasi,jclindaniel,0,False,False,False
+KH0631,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,SIN_DATO,University of St Andrews,okr_extra_xlsx,0,False,False,False
+KH0633,0,0,0.0,0,0,0.0,0,0.0,4,0,0,0.0,False,False,False,SIN_DATO,The British Museum,okr_extra_xlsx,0,False,False,False
+KH0634,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,SIN_DATO,The British Museum,okr_extra_xlsx,0,False,False,False
+KH0635,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,SIN_DATO,The British Museum,okr_extra_xlsx,0,False,False,False
+KH0638,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0639,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0640,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0641,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0642,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0643,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0644,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0645,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0646,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0647,0,0,0.0,0,0,0.0,0,0.0,4,0,1,0.67,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,1,False,False,True
+KH0648,0,0,0.0,1,0,0.0064,0,0.0,9,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0649,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0650,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0651,0,0,0.0,0,0,0.0,0,0.0,11,0,0,0.0,False,False,False,SIN_DATO,"Museo Nacional de Arqueología, Antropología e Historia del Perú",okr_extra_xlsx,0,False,False,False
+KH0653,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0654,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0655,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0656,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0657,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0658,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0659,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0660,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0661,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0662,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0663,0,0,0.0,0,0,0.0,0,0.0,1,0,0,0.0,False,False,False,South Coast,Sitio arqueológico Huacones-Vilcahuasi,huacones_jpg,0,False,False,False
+KH0674,0,0,0.0,0,0,0.0,0,0.0,41,1,1,3.152,False,False,True,SIN_DATO,Dumbarton Oaks,okr_transcritos_pdf,2,False,False,True
+KH0675,0,0,0.0,0,0,0.0,0,0.0,10,0,0,0.0,False,False,False,SIN_DATO,Dumbarton Oaks,okr_transcritos_pdf,0,False,False,False
+KH0676,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,False,False,False,SIN_DATO,Brooklyn Museum,okr_transcritos_pdf,0,False,False,False
+KH0702,0,0,0.0,0,0,0.0,0,0.0,16,0,0,0.0,False,False,False,SIN_DATO,Museo Amano,okr_extra_xlsx,0,False,False,False
+MM001,0,0,0.0,0,0,0.0,0,0.0,21,1,0,0.489,False,False,False,Huacho,Landesmuseum Hannover,SIN_DATO,1,False,False,True
+MM002,0,0,0.0,2,0,0.0073,0,0.0,7,0,0,0.0,False,False,False,Unknown,Lippisches Landesmuseum Detmold,SIN_DATO,0,False,False,False
+MM003,0,0,0.0,0,0,0.0,0,0.0,6,0,0,0.0,False,False,False,Unknown,Lippisches Landesmuseum Detmold,SIN_DATO,0,False,False,False
+MM004,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,Unknown,Lippisches Landesmuseum Detmold,SIN_DATO,0,False,False,False
+MM005,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Museum am Rothenbaum, Kulturen und Kunste der Welt (MARKK), Hamburg. Formerly Museum fur Volkerkunde",SIN_DATO,0,False,False,False
+MM006/AN001,0,0,0.0,2,0,0.0007,0,0.0,3,0,0,0.0,False,False,False,unknown,"Museum Fur Volkerkunde, Hamburg, Germany",SIN_DATO,0,False,False,False
+MM007/AN002,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,unknown,"Museum Fur Volkerkunde, Hamburg, Germany",SIN_DATO,0,False,False,False
+MM008,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM009,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM010,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM011,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM012,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM013,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM014,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM015,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM016,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM017,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,Museum der Kulturen (Basel),SIN_DATO,0,False,False,False
+MM018,0,0,0.0,1,0,0.0,0,0.0,8,0,0,0.0,False,False,False,Unknown,"Museo de América, Madrid, Spain",SIN_DATO,0,False,False,False
+MM019,0,0,0.0,0,0,0.0,0,0.0,27,1,0,0.484,False,False,False,Unknown,"Linden Museum, Stuttgart, Germany",SIN_DATO,1,False,False,True
+MM020,0,0,0.0,0,0,0.0,0,0.0,15,0,0,0.0,False,False,False,Unknown,"Linden Museum, Stuttgart, Germany",SIN_DATO,0,False,False,False
+MM021,0,0,0.0,2,0,0.0038,0,0.0,14,0,0,0.0,False,False,False,Unknown,"Weltkulturenmuseum, Frankfurt, Germany",SIN_DATO,0,False,False,False
+QU001,0,0,0.0,0,0,0.0,0,0.0,8,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU002,0,0,0.0,0,0,0.0,0,0.0,9,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU003,0,0,0.0,1,0,0.005,0,0.0003,4,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU004,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU005,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU006,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU007,0,0,0.0,0,0,0.0,0,0.0,23,0,0,0.479,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU008,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU009,0,0,0.0,6,4,0.026900000000000004,0,0.004399999999999999,10,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,True,False
+QU010,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU011,0,0,0.0,8,0,0.018199999999999997,0,0.0183,14,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU012,0,0,0.0,3,0,0.0089,0,0.0039,7,0,0,0.473,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU013,0,0,0.0,0,0,0.0,0,0.0,30,0,1,1.189,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,1,False,False,True
+QU014,0,0,0.0,7,1,0.024399999999999998,0,0.0093,24,0,0,0.6719999999999999,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,True,False
+QU015,0,0,0.0,6,1,0.008499999999999999,0,0.0224,21,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,True,False
+QU016,0,0,0.0,3,1,0.0098,1,0.024,12,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,True,False
+QU017,0,0,0.0,0,0,0.0,0,0.0,5,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,False,False
+QU018,0,0,0.0,1,0,0.0,0,0.0,3,1,0,1.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,1,False,False,True
+QU019,0,0,0.0,4,1,0.032100000000000004,0,0.0254,23,0,0,0.0,False,False,False,"Inka, Late Horizon",Dallas Museum of Art,SIN_DATO,0,False,True,False
+QU020,0,0,0.0,0,0,0.0,0,0.0,3,0,0,0.0,False,False,False,Unknown,"Logan Museum, Beloit College, Beloit, Wisconsin, USA",SIN_DATO,0,False,False,False
+QU021,0,0,0.0,0,0,0.0,0,0.0,18,0,0,0.0,False,False,False,Unknown,"Logan Museum, Beloit College, Beloit, Wisconsin, USA",SIN_DATO,0,False,False,False
+QU022,0,0,0.0,0,0,0.0,0,0.0,0,0,0,0.0,True,False,False,Unknown,"Logan Museum, Beloit College, Beloit, Wisconsin, USA",SIN_DATO,0,False,False,False
+UR1124 Detail 1,0,0,0.0,0,0,0.0,0,0.0,2,0,0,0.0,False,False,False,Unknown,"Museum für Völkerkunde, Berlin",SIN_DATO,0,False,False,False

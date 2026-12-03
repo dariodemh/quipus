@@ -1,0 +1,486 @@
+{
+  "preregistro": "P11 v1.1",
+  "modo": "CONFIRMATORIO",
+  "semilla": 20261211,
+  "h_stop": 10,
+  "B_max": 300000,
+  "P11_3_en_Holm": false,
+  "holm": [
+    {
+      "test": "P11.1",
+      "p": 1.0,
+      "p_holm": 1.0,
+      "rechaza": false
+    },
+    {
+      "test": "P11.2",
+      "p": 1.0,
+      "p_holm": 1.0,
+      "rechaza": false
+    }
+  ],
+  "veredicto_global": "SIN_NUEVOS_ENLACES_ARITMETICOS_DETECTADOS",
+  "P11.1": {
+    "m": 1563,
+    "p_Simes_w": 1.0,
+    "catalogo_BH_w_lt_005": [],
+    "top_10": [
+      {
+        "score": 53.44,
+        "ndist": 6,
+        "dir": 3,
+        "p_M2": 0.0275482,
+        "p_Mgrp": 0.0473934,
+        "p": 0.0473934,
+        "B_M2": 363,
+        "B_Mgrp": 211,
+        "kh_A": "KH0468",
+        "kh_B": "KH0470",
+        "nivel": "LOTE",
+        "w": 4.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 68.92,
+        "ndist": 9,
+        "dir": 3,
+        "p_M2": 0.0833333,
+        "p_Mgrp": 0.0234192,
+        "p": 0.0833333,
+        "B_M2": 120,
+        "B_Mgrp": 427,
+        "kh_A": "KH0147",
+        "kh_B": "KH0437",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 63.72,
+        "ndist": 10,
+        "dir": 4,
+        "p_M2": 0.0114943,
+        "p_Mgrp": 0.0980392,
+        "p": 0.0980392,
+        "B_M2": 870,
+        "B_Mgrp": 102,
+        "kh_A": "KH0152",
+        "kh_B": "KH0350",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 38.8,
+        "ndist": 5,
+        "dir": 3,
+        "p_M2": 0.1086957,
+        "p_Mgrp": 0.1333333,
+        "p": 0.1333333,
+        "B_M2": 92,
+        "B_Mgrp": 75,
+        "kh_A": "KH0193",
+        "kh_B": "KH0349",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 44.48,
+        "ndist": 7,
+        "dir": 1,
+        "p_M2": 0.0719424,
+        "p_Mgrp": 0.1388889,
+        "p": 0.1388889,
+        "B_M2": 139,
+        "B_Mgrp": 72,
+        "kh_A": "KH0082",
+        "kh_B": "KH0372",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 47.6,
+        "ndist": 8,
+        "dir": 1,
+        "p_M2": 0.1538462,
+        "p_Mgrp": 0.1666667,
+        "p": 0.1666667,
+        "B_M2": 65,
+        "B_Mgrp": 60,
+        "kh_A": "KH0323",
+        "kh_B": "KH0325",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 36.24,
+        "ndist": 5,
+        "dir": 3,
+        "p_M2": 0.0847458,
+        "p_Mgrp": 0.1851852,
+        "p": 0.1851852,
+        "B_M2": 118,
+        "B_Mgrp": 54,
+        "kh_A": "KH0237",
+        "kh_B": "KH0242",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 25.64,
+        "ndist": 4,
+        "dir": 2,
+        "p_M2": 0.1428571,
+        "p_Mgrp": 0.1851852,
+        "p": 0.1851852,
+        "B_M2": 70,
+        "B_Mgrp": 54,
+        "kh_A": "KH0109",
+        "kh_B": "KH0456",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 24.39,
+        "ndist": 4,
+        "dir": 2,
+        "p_M2": 0.0334448,
+        "p_Mgrp": 0.212766,
+        "p": 0.212766,
+        "B_M2": 299,
+        "B_Mgrp": 47,
+        "kh_A": "KH0042",
+        "kh_B": "KH0187",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "score": 41.0,
+        "ndist": 7,
+        "dir": 2,
+        "p_M2": 0.2173913,
+        "p_Mgrp": 0.1960784,
+        "p": 0.2173913,
+        "B_M2": 46,
+        "B_Mgrp": 51,
+        "kh_A": "KH0433",
+        "kh_B": "KH0469",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      }
+    ]
+  },
+  "P11.2": {
+    "m": 2022,
+    "p_Simes_w": 1.0,
+    "catalogo_BH_w_lt_005": [],
+    "top_10": [
+      {
+        "ndist": 8,
+        "r": 0.5,
+        "p": 0.0081235,
+        "B": 1231,
+        "kh_A": "KH0240",
+        "kh_B": "KH0252",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 6,
+        "r": 0.6667,
+        "p": 0.0202429,
+        "B": 494,
+        "kh_A": "KH0440",
+        "kh_B": "KH0456",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 6,
+        "r": 0.6667,
+        "p": 0.0287356,
+        "B": 348,
+        "kh_A": "KH0431",
+        "kh_B": "KH0482",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 6,
+        "r": 0.25,
+        "p": 0.0625,
+        "B": 160,
+        "kh_A": "KH0238",
+        "kh_B": "KH0258",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 7,
+        "r": 0.2,
+        "p": 0.0694444,
+        "B": 144,
+        "kh_A": "KH0325",
+        "kh_B": "KH0326",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 8,
+        "r": 0.75,
+        "p": 0.0917431,
+        "B": 109,
+        "kh_A": "KH0431",
+        "kh_B": "KH0446",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 6,
+        "r": 10.0,
+        "p": 0.0990099,
+        "B": 101,
+        "kh_A": "KH0147",
+        "kh_B": "KH0439",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 8,
+        "r": 0.5,
+        "p": 0.1515152,
+        "B": 66,
+        "kh_A": "KH0147",
+        "kh_B": "KH0435",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 6,
+        "r": 0.5,
+        "p": 0.1666667,
+        "B": 60,
+        "kh_A": "KH0108",
+        "kh_B": "KH0435",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      },
+      {
+        "ndist": 7,
+        "r": 0.75,
+        "p": 0.1694915,
+        "B": 59,
+        "kh_A": "KH0247",
+        "kh_B": "KH0258",
+        "nivel": "PROC",
+        "w": 1.0,
+        "q_BH_w": 1.0,
+        "q_BY_w": 1.0
+      }
+    ]
+  },
+  "P11.3": {
+    "m": 2326,
+    "p_Simes": 1.0,
+    "en_Holm": false,
+    "catalogo_BH_lt_005": [],
+    "top_10": [
+      {
+        "obs_G": 1,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.0297619,
+        "B": 336,
+        "unidad": "procedencia:nazca",
+        "nivel": "PROC",
+        "tri": [
+          "KH0152",
+          "KH0156",
+          "KH0235"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.0314465,
+        "B": 318,
+        "unidad": "procedencia:nazca",
+        "nivel": "PROC",
+        "tri": [
+          "KH0034",
+          "KH0156",
+          "KH0193"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 4,
+        "obs": 4,
+        "p": 0.0591716,
+        "B": 169,
+        "unidad": "procedencia:huacho",
+        "nivel": "PROC",
+        "tri": [
+          "KH0101",
+          "KH0433",
+          "KH0469"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 4,
+        "obs": 4,
+        "p": 0.0833333,
+        "B": 120,
+        "unidad": "procedencia:leymebamba",
+        "nivel": "PROC",
+        "tri": [
+          "KH0240",
+          "KH0245",
+          "KH0252"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.1149425,
+        "B": 87,
+        "unidad": "procedencia:leymebamba",
+        "nivel": "PROC",
+        "tri": [
+          "KH0240",
+          "KH0246",
+          "KH0258"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 2,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.1219512,
+        "B": 82,
+        "unidad": "procedencia:nazca",
+        "nivel": "PROC",
+        "tri": [
+          "KH0152",
+          "KH0156",
+          "KH0350"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.1369863,
+        "B": 73,
+        "unidad": "procedencia:leymebamba",
+        "nivel": "PROC",
+        "tri": [
+          "KH0240",
+          "KH0242",
+          "KH0246"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 6,
+        "obs": 6,
+        "p": 0.1960784,
+        "B": 51,
+        "unidad": "procedencia:nazca",
+        "nivel": "PROC",
+        "tri": [
+          "KH0152",
+          "KH0156",
+          "KH0349"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 4,
+        "obs": 4,
+        "p": 0.2040816,
+        "B": 49,
+        "unidad": "procedencia:nazca",
+        "nivel": "PROC",
+        "tri": [
+          "KH0034",
+          "KH0152",
+          "KH0193"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      },
+      {
+        "obs_G": 1,
+        "obs_C": 5,
+        "obs": 5,
+        "p": 0.2083333,
+        "B": 48,
+        "unidad": "procedencia:leymebamba",
+        "nivel": "PROC",
+        "tri": [
+          "KH0246",
+          "KH0252",
+          "KH0257"
+        ],
+        "q_BH": 1.0,
+        "q_BY": 1.0
+      }
+    ]
+  },
+  "tiempo_s": 11.0
+}

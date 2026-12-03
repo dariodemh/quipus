@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-construir_overview.py: Genera el Resumen Visual de 18 láminas (print-to-PDF ready) en español e inglés:
+construir_overview.py: Genera el Resumen Visual (número de láminas según build_slides) (print-to-PDF ready) en español e inglés:
   - articulo/overview.es.html
   - articulo/overview.html
 
@@ -110,7 +110,7 @@ def build_slides(lang, ctx):
         <div class="grid4" style="margin-top:26px">
           <div class="card"><div class="big">689</div>{"quipus unificados (+ KH0652)<br>60,969 cuerdas" if es else "unified khipus (+ KH0652)<br>60,969 cords"}</div>
           <div class="card"><div class="big">39</div>{"quipus <i>held-out</i> puros<br>fuera de muestra" if es else "pure held-out khipus<br>out-of-sample"}</div>
-          <div class="card"><div class="big">{reg['total_pruebas']}</div>{"pruebas en el registro<br>(26 bajo protocolos SHA-256)" if es else "tests in register<br>(26 under SHA-256 protocols)"}</div>
+          <div class="card"><div class="big">{reg['total_pruebas']}</div>{f"pruebas en el registro<br>({ctx['n_prot']} bajo protocolos SHA-256)" if es else f"tests in register<br>({ctx['n_prot']} under SHA-256 protocols)"}</div>
           <div class="card"><div class="big">0–1 %</div>{"FPR empírica del lector v2<br>en nivel “apoyado”" if es else "empirical FPR of reader v2<br>at “indication” tier"}</div>
         </div>
         <p style="margin-top:22px;font-family:system-ui,sans-serif;font-size:0.88rem;color:#cfc6b9">{"Repositorio abierto: github.com/dariodemh/quipus · Semilla fija: 20261127 · Todos los negativos publicados con igual visibilidad que los positivos." if es else "Open repository: github.com/dariodemh/quipus · Fixed seed: 20261127 · Every negative result published with equal prominence to positive findings."}</p>"""
@@ -389,10 +389,56 @@ def build_slides(lang, ctx):
         </div>"""
     ))
 
-    # 15. Lector v2 + Empirical FPR Calibration
+    # 15. Bloque E: P07, P07b y P08
+    slides.append((False,
+        "14 · Formularios compartidos e igualdades de suma (Bloque E · P07, P07b, P08)" if es else "14 · Shared Formats & Equal Sums (Block E · P07, P07b, P08)",
+        "0 pares nuevos y 0/8 pruebas Holm: lo que sí queda es local" if es else "0 New Pairs and 0/8 Holm Tests: What Remains Is Local",
+        f"""<div class="grid3">
+          <div class="card">
+            <span class="tag t-bad">{"P07 · P07b · SOLO REPLICACIÓN EXPLORATORIA" if es else "P07 · P07b · EXPLORATORY REPLICATION ONLY"}</span>
+            <h3 style="margin-top:8px">{"Formularios con cifras distintas" if es else "Shared Formats, Different Figures"}</h3>
+            {"Global: 46,023 pares por color + 67,161 por estructura. Intra-archivo: 4,128 pares en 125 unidades (calibrado en B6b; los 4 FP de P07 eran espejos UR1xxx). <b>0 pares nuevos</b> tras BH/BY; firma agregada nula (τ<sub>b</sub> = −0.029, p = 0.833)." if es else "Global: 46,023 color pairs + 67,161 structure pairs. Within-archive: 4,128 pairs in 125 units (calibrated in B6b; P07's 4 FPs were UR1xxx mirrors). <b>0 new pairs</b> after BH/BY; aggregate signature null (τ<sub>b</sub> = −0.029, p = 0.833)."}
+          </div>
+          <div class="card">
+            <span class="tag t-warn">{"INDICIOS" if es else "INDICATIONS"}</span>
+            <h3 style="margin-top:8px">{"UR053A~UR053C e Inkawasi" if es else "UR053A~UR053C & Inkawasi"}</h3>
+            {"UR053A~UR053C (ATE 3517): re-detección, p = 7.62×10⁻⁶, 14 tríadas W/RL/AB; correlación intracolor solo en W, sin factor fijo. Formato compartido en Inkawasi: F1a p = 0.036 nominal (cohorte B p = 0.0062); sin las 7 unidades de Inkawasi ni z degenerados, p = 0.169." if es else "UR053A~UR053C (ATE 3517): re-detection, p = 7.62×10⁻⁶, 14 W/RL/AB triads; within-color correlation only in W, no fixed factor. Shared format at Inkawasi: F1a p = 0.036 nominal (cohort B p = 0.0062); without the 7 Inkawasi units and degenerate z, p = 0.169."}
+          </div>
+          <div class="card">
+            <span class="tag t-bad">{"P08 · 0/8 HOLM · P08b · FUGA T" if es else "P08 · 0/8 HOLM · P08b · T-LEAK"}</span>
+            <h3 style="margin-top:8px">{"«Equal Sums» y cuerdas aisladas" if es else "Equal Sums & Isolated Cords"}</h3>
+            {"2,169 obs. vs 2,239 en M2 (p = 0.958); Poisson subestima ~355×. Gradiente −0.586: Simpson (+0.014 estrat.). En KH0696, g4–g5 es raro (p = 0.0004), no en el corpus (LEE p = 0.565). En P08b, 60/67 aciertos y 7/7 quipus eran <b>cuerdas T</b> aplanadas en KFG (P puro: 6/171, p = 0.053; borde: 0.94×); T suma en ambos sentidos (UR118/119 a derecha)." if es else "2,169 obs. vs. 2,239 under M2 (p = 0.958); Poisson underestimates ~355×. Gradient −0.586: Simpson (+0.014 strat.). KH0696 g4–g5 is locally rare (p = 0.0004), not corpus-wide (LEE p = 0.565). In P08b, 60/67 hits & 7/7 khipus were <b>top cords T</b> flattened in KFG (pure P: 6/171, p = 0.053; edge: 0.94×); T totals both ways (UR118/119 right)."}
+          </div>
+        </div>"""
+    ))
+
+    # 16. Block F: P09 (OKR Physical Micro-Coding), P10 (Matrix/T), P11 (Inter-Khipu Links)
+    slides.append((False,
+        "15 · Bloque F: Microcodificación OKR, matrices/T y enlaces (P09–P11)" if es else "15 · Block F: OKR Micro-Coding, Matrices/T & Inter-Khipu Links (P09–P11)",
+        "Tres protocolos finales: subsidiarias altas, desajustes ±1 en T y cota inter-quipu" if es else "Three Final Protocols: Upper Subsidiaries, ±1 T-Slips, and Inter-Khipu Bounds",
+        f"""<div class="grid3">
+          <div class="card">
+            <span class="tag t-warn">{"P09 · 0/5 CONGELADO · P09.4 LITERAL p_Holm = 0.022" if es else "P09 · 0/5 FROZEN · P09.4 LITERAL p_Holm = 0.022"}</span>
+            <h3 style="margin-top:8px">{"Microcodificación física OKR" if es else "OKR Physical Micro-Coding"}</h3>
+            {"<b>P09.1</b> S/Z×R/V intra-grupo: nulo (p = 0.405; libre infla a 0.0005). <b>P09.2</b> S/Z×valor: ~78 % artefacto S/L (p = 0.854 estrat.). <b>P09.4</b> subsidiarias arriba del 1.er nudo del padre duplican valor (10.5 vs 5.0; estadístico literal p_Holm = 0.022; resiste longitud FE = +0.950). <b>P09.5</b> grosor: nulo (p = 0.104)." if es else "<b>P09.1</b> within-group S/Z×R/V: null (p = 0.405; free shuffle inflates to 0.0005). <b>P09.2</b> S/Z×value: ~78% S/L artifact (p = 0.854 strat.). <b>P09.4</b> upper subsidiaries above parent's 1st knot double median value (10.5 vs. 5.0; literal stat p_Holm = 0.022; holds controlling length FE = +0.950). <b>P09.5</b> thickness: null (p = 0.104)."}
+          </div>
+          <div class="card">
+            <span class="tag t-ok">{"P10.4 CONFIRMADO · p_Holm = 0.014" if es else "P10.4 CONFIRMED · p_Holm = 0.014"}</span>
+            <h3 style="margin-top:8px">{"Matrices, totales por color y T" if es else "Matrices, Color Totals & Top Cords T"}</h3>
+            {"<b>P10.4</b> |Δd|=1 en desajustes Hamming-1 de T: 12/19 vs 27.7 % (p_Holm = 0.014; sin 3 artefactos 9/16, p = 0.005; 0 acarreos olvidados, pico ±1 nudo). <b>P10.1</b> matrices fuera de S_EXP: Holm = 0.064; único hit BH = <b>KH0362/UR122</b> (copia dañada de KH0049, recuperada a ciegas en 3 cols intactas: 2283, 2274, 15649/15652; 0 tablas nuevas). <b>P10.2/P10.3</b> nulos; <b>KH0405</b> T jerárquico p21=p11+p20." if es else "<b>P10.4</b> |Δd|=1 among Hamming-1 T mismatches: 12/19 vs. 27.7% (p_Holm = 0.014; minus 3 artifacts 9/16, p = 0.005; 0 forgotten carries, ±1 knot peak). <b>P10.1</b> non-S_EXP matrices: Holm = 0.064; sole BH hit = <b>KH0362/UR122</b> (damaged KH0049 copy, blindly recovered from 3 intact cols: 2283, 2274, 15649/15652; 0 new systems). <b>P10.2/P10.3</b> null; <b>KH0405</b> hierarchical T p21=p11+p20."}
+          </div>
+          <div class="card">
+            <span class="tag t-bad">{"P11 · 0/2 HOLM · p_Simes = 1.0" if es else "P11 · 0/2 HOLM · p_Simes = 1.0"}</span>
+            <h3 style="margin-top:8px">{"Enlaces aritméticos intra-archivo" if es else "Within-Archive Arithmetic Links"}</h3>
+            {"Fuera de Inkawasi y Puruchuco (controles p = 5×10⁻⁵; FPR inter-archivo = 0/1,000): <b>0/1,563</b> pares P11.1, <b>0/2,022</b> proporcionales P11.2 y <b>0/2,326</b> tríos P11.3 (todo p_Simes = 1.0). Incluso sin orden monótono, top par p = 0.080 vs controles 0.0005. Cota: ausencia de enlaces k ≥ 7–9 (potencia 76–88 %)." if es else "Outside Inkawasi & Puruchuco (controls p = 5×10⁻⁵; inter-archive FPR = 0/1,000): <b>0/1,563</b> P11.1 pairs, <b>0/2,022</b> proportional P11.2 pairs, and <b>0/2,326</b> P11.3 triples (all p_Simes = 1.0). Even dropping order, top pair p = 0.080 vs. controls 0.0005. Bound: no k ≥ 7–9 links (76–88% power)."}
+          </div>
+        </div>"""
+    ))
+
+    # 17. Lector v2 + Empirical FPR Calibration
     fdet = fpr["fpr_por_detector"]
     slides.append((False,
-        "14 · Lector de Quipus v2 y Calibración Empírica de FPR" if es else "14 · Khipu Reader v2 & Empirical FPR Calibration",
+        "16 · Lector de Quipus v2 y Calibración Empírica de FPR" if es else "16 · Khipu Reader v2 & Empirical FPR Calibration",
         "21 pruebas de regresión y 0–1 % de falsos positivos en nivel “apoyado”" if es else "21 Regression Checks and 0–1% False-Positive Rate at “Indication” Tier",
         f"""<p>{"El lector v2 de línea de comandos resuelve cualquier quipu del Corpus Maestro (689 objetos, incluidos KH0674, QU005, RT-16905 y Huacones) o cualquier CSV externo. Probamos sus detectores internos en <b>100 quipus sintéticos realistas barajados</b>:" if es else "Command-line Reader v2 resolves any Master Corpus khipu (689 objects, including KH0674, QU005, RT-16905, and Huacones) or any external CSV. We calibrated its detectors on <b>100 realistic shuffled synthetic khipus</b>:"}</p>
         <table>
@@ -405,37 +451,32 @@ def build_slides(lang, ctx):
             <tr><td><code>totales_columna</code></td><td>0/100 (0%)</td><td><b>0/100 (0%)</b></td><td><span class="tag t-ok">{"CALIBRADO" if es else "CALIBRATED"}</span></td></tr>
           </tbody>
         </table>
-        <p style="margin-top:12px" class="muted">{"Calibrado sobre los 5 detectores internos rápidos (IC 95 % límite superior: 3.6 % para 0/100 y 5.4 % para 1/100). En género automático: 92 % queda en SIN (79 %) o baja (13 %) y 0 % en alta." if es else "Calibrated across the 5 fast internal detectors (95% CI upper bound: 3.6% for 0/100, 5.4% for 1/100). Automatic genre: 92% remain SIN (79%) or low (13%) and 0% high."}</p>"""
+        <p style="margin-top:12px" class="muted">{"Calibrado sobre los 5 detectores internos rápidos (IC 95 % límite superior: 3.6 % para 0/100 y 5.4 % para 1/100). En género automático: 92 % queda en SIN (79 %) o baja (13 %) y 0 % en alta." if es else "Calibrated across the 5 fast internal detectors (95% CI upper bound: 3.6% for 0/100, 5.4% for 1/100). Automatic genre: 92% remain unassigned (SIN) at 79% or low at 13%, and 0% high."}</p>"""
     ))
 
-    # 16. Unified Searchable Test Register & SHA-256 Architecture
+    # 18. Unified Searchable Test Register & SHA-256 Architecture
     slides.append((False,
-        "15 · Arquitectura de credibilidad" if es else "15 · Credibility Architecture",
+        "17 · Arquitectura de credibilidad" if es else "17 · Credibility Architecture",
         f"Registro unificado de {reg['total_pruebas']} entradas y hashes locales SHA-256" if es else f"Unified {reg['total_pruebas']}-Entry Register and Local SHA-256 Seals",
         f"""<div class="grid2">
           <div class="card">
             <h3>{"Desglose del Registro Unificado (test_register.html)" if es else "Unified Register Breakdown (test_register.html)"}</h3>
-            <p>{f"• <b>{reg['total_pruebas']} entradas totales</b>: {reg['historicas_v1']} históricas (v1) + {reg['nuevas_v2']} nuevas (Bloques A–D v2, todos los ítems cerrados).<br>• <b>26 pruebas bajo protocolos congelados</b> con Holm exacto (m=6 en P01).<br>• <b>Negativos, refutados y desviaciones</b> visibles con la misma prominencia que los positivos." if es else f"• <b>{reg['total_pruebas']} total entries</b>: {reg['historicas_v1']} historical (v1) + {reg['nuevas_v2']} new (Blocks A–D v2, all items closed).<br>• <b>26 tests under frozen protocols</b> with exact Holm adjustment (m=6 in P01).<br>• <b>Negatives, refutations, and deviations</b> shown with equal prominence to positive findings."}</p>
+            <p>{f"• <b>{reg['total_pruebas']} entradas totales</b>: {reg['historicas_v1']} históricas (v1) + {reg['nuevas_v2']} nuevas (Bloques A–F v2, todos los ítems cerrados).<br>• <b>{ctx['n_prot']} pruebas bajo protocolos congelados</b> con Holm exacto (m=6 en P01).<br>• <b>Negativos, refutados y desviaciones</b> visibles con la misma prominencia que los positivos." if es else f"• <b>{reg['total_pruebas']} total entries</b>: {reg['historicas_v1']} historical (v1) + {reg['nuevas_v2']} new (Blocks A–F v2, all items closed).<br>• <b>{ctx['n_prot']} tests under frozen protocols</b> with exact Holm adjustment (m=6 in P01).<br>• <b>Negatives, refutations, and deviations</b> shown with equal prominence to positive findings."}</p>
             <p>{"Búsqueda instantánea sin conexión por ID, quipu, bloque o veredicto." if es else "Instant offline search by ID, khipu, block, or verdict."}</p>
           </div>
           <div class="card">
-            <h3>{"Sellos SHA-256 archivados en Zenodo (v2.0.2)" if es else "SHA-256 Seals Archived on Zenodo (v2.0.2)"}</h3>
+            <h3>{"Sellos SHA-256 de los trece protocolos (P01–P06 archivados en Zenodo v2.0.2)" if es else "SHA-256 Seals of the Thirteen Protocols (P01–P06 archived on Zenodo v2.0.2)"}</h3>
             <div class="mono" style="font-size:0.75rem;line-height:1.65">
-              P01: 9c8346f026f710e9…<br>
-              P02: fe169457c81eed41…<br>
-              P03: 49bc9f1f061cc2c7…<br>
-              P04: bfa1d02ceec83353…<br>
-              P05: 21152013979545e4…<br>
-              P06: b44a3293e4182065…
+              {"<br>".join(f"{k.split('_')[0]}: {v[:16]}…" for k, v in sorted(reg['manifiesto_sha256'].items()) if k[:1] == 'P')}
             </div>
             <p style="margin-top:8px" class="muted">{"Revisados por un segundo modelo de IA (Claude Opus) antes y después de la ejecución (no equivale a revisión por pares humana)." if es else "Reviewed by a second AI model (Claude Opus) before and after execution (not equivalent to human peer review)."}</p>
           </div>
         </div>"""
     ))
 
-    # 17. Strict Prior-Art Attribution & Corrections
+    # 19. Strict Prior-Art Attribution & Corrections
     slides.append((False,
-        "16 · Atribución rigurosa y autocorrecciones" if es else "16 · Strict Prior-Art Attribution & Self-Corrections",
+        "18 · Atribución rigurosa y autocorrecciones" if es else "18 · Strict Prior-Art Attribution & Self-Corrections",
         "Construir sobre el trabajo de especialistas y corregir errores en público" if es else "Building on Specialist Scholarship and Correcting Errors Publicly",
         f"""<div class="grid2">
           <div class="card">
@@ -449,14 +490,14 @@ def build_slides(lang, ctx):
         </div>"""
     ))
 
-    # 18. Next Steps: Zenodo DOI & Peer-Reviewed Journal
+    # 20. Next Steps: Zenodo DOI & Peer-Reviewed Journal
     slides.append((True,
-        "17 · Próximo paso: Zenodo v2.0.2 y revista científica" if es else "17 · Next Step: Zenodo v2.0.2 & Peer-Reviewed Journal",
+        "19 · Próximo paso: Zenodo v2.0.2 y revista científica" if es else "19 · Next Step: Zenodo v2.0.2 & Peer-Reviewed Journal",
         "De ensayo abierto a estándar replicable de evaluación cuantitativa" if es else "From Open Essay to a Replicable Standard for Quantitative Khipu Auditing",
         f"""<div class="grid2">
           <div class="card">
             <h3>{"1. Depósito Zenodo v2.0.2 (DOI 10.5281/zenodo.24600101)" if es else "1. Zenodo v2.0.2 Deposit (DOI 10.5281/zenodo.24600101)"}</h3>
-            {f"Congela el Corpus Maestro (689 quipus), los 6 protocolos SHA-256, el Registro Unificado de {reg['total_pruebas']} pruebas (HTML/JSON/CSV), el Lector v2 con FPR calibrada y el ensayo bilingüe bajo CC BY 4.0 / MIT." if es else f"Freezes the 689-khipu Master Corpus, 6 SHA-256 protocols, the {reg['total_pruebas']}-test Unified Register (HTML/JSON/CSV), Reader v2 with calibrated FPR, and the bilingual essay under CC BY 4.0 / MIT."}
+            {f"Congeló el Corpus Maestro (689 quipus), los 6 protocolos SHA-256 P01–P06, el Registro Unificado de 98 pruebas de entonces (HTML/JSON/CSV), el Lector v2 con FPR calibrada y el ensayo bilingüe bajo CC BY 4.0 / MIT. P07–P11 (registro actual de {reg['total_pruebas']} pruebas) son posteriores." if es else f"Froze the 689-khipu Master Corpus, the 6 SHA-256 protocols P01–P06, the then 98-test Unified Register (HTML/JSON/CSV), Reader v2 with calibrated FPR, and the bilingual essay under CC BY 4.0 / MIT. P07–P11 (current {reg['total_pruebas']}-test register) came later."}
           </div>
           <div class="card">
             <h3>{"2. Envío a revista revisada por pares" if es else "2. Peer-Reviewed Journal Submission"}</h3>
@@ -497,15 +538,15 @@ def render_deck(lang, ctx):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{"Resumen Visual (18 láminas): Lo que suman los quipus v2.0.2" if es else "Visual Overview (18 slides): What the Khipus Add Up To v2.0.2"}</title>
+<title>{f"Resumen Visual ({total} láminas): Lo que suman los quipus v2.0.2" if es else f"Visual Overview ({total} slides): What the Khipus Add Up To v2.0.2"}</title>
 <style>{CSS}</style>
 </head>
 <body>
 <div class="toolbar">
-  <div><b>{"Resumen Visual (18 láminas)" if es else "Visual Overview (18 slides)"}</b> · {"Lo que suman los quipus v2.0.2" if es else "What the Khipus Add Up To v2.0.2"}</div>
+  <div><b>{f"Resumen Visual ({total} láminas)" if es else f"Visual Overview ({total} slides)"}</b> · {"Lo que suman los quipus v2.0.2" if es else "What the Khipus Add Up To v2.0.2"}</div>
   <div>
     <a href="{art_href}">{"Ensayo completo" if es else "Full Essay"}</a>
-    <a href="registro_pruebas.html">{"Registro (98 pruebas)" if es else "Register (98 tests)"}</a>
+    <a href="registro_pruebas.html">{f"Registro ({ctx['reg']['total_pruebas']} pruebas)" if es else f"Register ({ctx['reg']['total_pruebas']} tests)"}</a>
     <a href="{other_href}">{other_lbl}</a>
     <button onclick="window.print()">{"Guardar / Imprimir PDF" if es else "Print / Save PDF"}</button>
   </div>
@@ -529,6 +570,11 @@ def main():
         "p5": load_json(AN / "38_bloque_C/resultados_P05.json"),
         "p6": load_json(AN / "39_bloque_D/resultados_P06.json"),
     }
+    # Conteo exacto dinámico de pruebas prerregistradas / bajo protocolo congelado (P01–P08 incl. P07b)
+    ctx["n_prot"] = sum(
+        1 for x in ctx["reg"]["pruebas"]
+        if ("Prerregistrada" in x["tipo"] or "Protocolo" in x["tipo"])
+    )
     for lang, fname in [("es", "overview.es.html"), ("en", "overview.html")]:
         html = render_deck(lang, ctx)
         out = ART / fname

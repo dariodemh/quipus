@@ -1,0 +1,366 @@
+{
+  "protocolo": "P10 v1.1 — Anexo Post-Hoc Auditable",
+  "veredicto_congelado_script": "SOLO_PATRON_ERROR_DECIMAL",
+  "P10_4_desglose_posicional_delta1": {
+    "decenas_pm10": 4,
+    "unidades_pm1": 5,
+    "centenas_pm100": 3
+  },
+  "P10_4_sensibilidades_posthoc": {
+    "base_congelada": {
+      "N_hamming1": 19,
+      "T_obs_delta1": 12,
+      "tasa_obs": 0.6316,
+      "E_tasa_M_grp": 0.2772,
+      "p": 0.0035,
+      "p_x4_Holm_aprox": 0.014
+    },
+    "sin_3_artefactos_centenas": {
+      "N_hamming1": 16,
+      "T_obs_delta1": 9,
+      "tasa_obs": 0.5625,
+      "E_tasa_M_grp": 0.2038,
+      "p": 0.005099,
+      "p_x4_Holm_aprox": 0.020396
+    },
+    "sin_3_artefactos_y_sin_KH0482": {
+      "N_hamming1": 15,
+      "T_obs_delta1": 8,
+      "tasa_obs": 0.5333,
+      "E_tasa_M_grp": 0.1944,
+      "p": 0.008199,
+      "p_x4_Holm_aprox": 0.032796
+    },
+    "KH0577_recodificado_744_sin_KH0079_KH0405": {
+      "N_hamming1": 17,
+      "T_obs_delta1": 9,
+      "tasa_obs": 0.5294,
+      "E_tasa_M_grp": 0.1909,
+      "p": 0.0044,
+      "p_x4_Holm_aprox": 0.0176
+    },
+    "sin_todo_S_EXP": {
+      "N_hamming1": 13,
+      "T_obs_delta1": 8,
+      "tasa_obs": 0.6154,
+      "E_tasa_M_grp": 0.2361,
+      "p": 0.008499,
+      "p_x4_Holm_aprox": 0.033996
+    }
+  },
+  "P10_4_artefactos_centenas": {
+    "KH0079_p104": "T=200 = 100 (grupo izq) + 100 (grupo der): cuerda superior centrada entre dos subgrupos (mismo patrón que p68=51+51 y p95=25+25).",
+    "KH0405_p21": "T=1417 = p11(612) + p20(805): total jerárquico exacto sobre dos T vecinas; el motor lo emparejó por error con g9=1517.",
+    "KH0577_p17": "Errata de fuente KFG (HP047.xlsx): '7S(8.0,S),798;4S...,40;4L...,4' suma 842 pero 7 nudos S valen 700 (T real = 744 -> Delta_digito = 2). Maestro: [{'kh_id': 'KH0577', 'cuerda': 'p17', 'valor': 842.0}]"
+  },
+  "P10_4_conclusiones_acotadas": "El exceso |Delta_digito|==1 resiste la retirada de los 3 artefactos (p=0.0051) y de todo S_EXP (p=0.0085), pero hay 0 acarreos olvidados genuinos; el patrón limpio es un pico en +-1 unidad (7 casos vs 3 en +-2) y algunos +10, compatible con un nudo de más o de menos, sin demostrar especificidad de acarreo decimal.",
+  "KH0362_matriz_danada_4x18": {
+    "n_grupos_len18": 4,
+    "columnas_intactas": [
+      {
+        "col": 0,
+        "fila0_objetivo": 15652,
+        "sumandos": [
+          2967,
+          6197,
+          6485
+        ],
+        "suma_123": 15649,
+        "diff": 3,
+        "alguna_rota_B": false
+      },
+      {
+        "col": 1,
+        "fila0_objetivo": 2283,
+        "sumandos": [
+          457,
+          951,
+          875
+        ],
+        "suma_123": 2283,
+        "diff": 0,
+        "alguna_rota_B": false
+      },
+      {
+        "col": 8,
+        "fila0_objetivo": 2274,
+        "sumandos": [
+          447,
+          855,
+          972
+        ],
+        "suma_123": 2274,
+        "diff": 0,
+        "alguna_rota_B": false
+      }
+    ],
+    "todas_las_columnas": [
+      {
+        "col": 0,
+        "fila0_objetivo": 15652,
+        "sumandos": [
+          2967,
+          6197,
+          6485
+        ],
+        "suma_123": 15649,
+        "diff": 3,
+        "alguna_rota_B": false
+      },
+      {
+        "col": 1,
+        "fila0_objetivo": 2283,
+        "sumandos": [
+          457,
+          951,
+          875
+        ],
+        "suma_123": 2283,
+        "diff": 0,
+        "alguna_rota_B": false
+      },
+      {
+        "col": 2,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          151,
+          1348
+        ],
+        "suma_123": 1499,
+        "diff": -1499,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 3,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          136,
+          754
+        ],
+        "suma_123": 890,
+        "diff": -890,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 4,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          1146,
+          1070
+        ],
+        "suma_123": 2216,
+        "diff": -2216,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 5,
+        "fila0_objetivo": 3625,
+        "sumandos": [
+          0,
+          1590,
+          1301
+        ],
+        "suma_123": 2891,
+        "diff": 734,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 6,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          1615,
+          1507
+        ],
+        "suma_123": 3122,
+        "diff": -3122,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 7,
+        "fila0_objetivo": 2667,
+        "sumandos": [
+          516,
+          960,
+          1180
+        ],
+        "suma_123": 2656,
+        "diff": 11,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 8,
+        "fila0_objetivo": 2274,
+        "sumandos": [
+          447,
+          855,
+          972
+        ],
+        "suma_123": 2274,
+        "diff": 0,
+        "alguna_rota_B": false
+      },
+      {
+        "col": 9,
+        "fila0_objetivo": 100,
+        "sumandos": [
+          0,
+          3840,
+          4000
+        ],
+        "suma_123": 7840,
+        "diff": -7740,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 10,
+        "fila0_objetivo": 333,
+        "sumandos": [
+          0,
+          1856,
+          900
+        ],
+        "suma_123": 2756,
+        "diff": -2423,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 11,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          2578,
+          1187
+        ],
+        "suma_123": 3765,
+        "diff": -3765,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 12,
+        "fila0_objetivo": 140,
+        "sumandos": [
+          0,
+          89,
+          1446
+        ],
+        "suma_123": 1535,
+        "diff": -1395,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 13,
+        "fila0_objetivo": 200,
+        "sumandos": [
+          400,
+          974,
+          0
+        ],
+        "suma_123": 1374,
+        "diff": -1174,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 14,
+        "fila0_objetivo": 270,
+        "sumandos": [
+          0,
+          1146,
+          990
+        ],
+        "suma_123": 2136,
+        "diff": -1866,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 15,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          1095,
+          1000
+        ],
+        "suma_123": 2095,
+        "diff": -2095,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 16,
+        "fila0_objetivo": 0,
+        "sumandos": [
+          0,
+          849,
+          1060
+        ],
+        "suma_123": 1909,
+        "diff": -1909,
+        "alguna_rota_B": true
+      },
+      {
+        "col": 17,
+        "fila0_objetivo": 210,
+        "sumandos": [
+          0,
+          790,
+          1000
+        ],
+        "suma_123": 1790,
+        "diff": -1580,
+        "alguna_rota_B": true
+      }
+    ]
+  },
+  "KH0405_arquitectura_T_bidireccional_y_jerarquica": {
+    "cuerdas_T": [
+      {
+        "cuerda": "p5",
+        "v_int": 658,
+        "g_num": 1.0,
+        "orden": 4
+      },
+      {
+        "cuerda": "p10",
+        "v_int": 135,
+        "g_num": 3.0,
+        "orden": 9
+      },
+      {
+        "cuerda": "p11",
+        "v_int": 612,
+        "g_num": 4.0,
+        "orden": 10
+      },
+      {
+        "cuerda": "p20",
+        "v_int": 805,
+        "g_num": 7.0,
+        "orden": 19
+      },
+      {
+        "cuerda": "p21",
+        "v_int": 1417,
+        "g_num": 8.0,
+        "orden": 20
+      },
+      {
+        "cuerda": "p26",
+        "v_int": 17,
+        "g_num": 10.0,
+        "orden": 25
+      }
+    ],
+    "sumas_grupos": {
+      "0": 658,
+      "2": 87,
+      "5": 612,
+      "6": 805,
+      "9": 1517,
+      "11": 17
+    },
+    "nota": "p5=658 suma g0 (izq); p11=612 suma g5 (der); p20=805 suma g6 (izq); p26=17 suma g11 (der); p21=1417=p11+p20 (jerarquía de segundo nivel)."
+  },
+  "tiempo_s": 66.7
+}

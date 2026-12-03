@@ -1,0 +1,642 @@
+{
+ "version": "P07b v1.1 — anexo post-hoc (06_anexo_posthoc_P07b.py)",
+ "fecha": "2026-12-02T23:00:49",
+ "estatus": "EXPLICATIVO_POST_HOC_NO_CONFIRMATORIO",
+ "veredicto_congelado": "SOLO_REPLICACION_EXPLORATORIA (nodo 8); este anexo no lo modifica",
+ "C1": {
+  "referencia_primaria": {
+   "T": 0.429315,
+   "p": 0.035996,
+   "null_media": 0.040358,
+   "null_sd": 0.209934,
+   "T_A": 0.216322,
+   "p_A": 0.166983,
+   "null_A": [
+    0.03678,
+    0.192109
+   ],
+   "T_B": 0.212994,
+   "p_B": 0.006199,
+   "null_B": [
+    0.003578,
+    0.081098
+   ]
+  },
+  "referencia_sin_motivadores_4_4": {
+   "T": 0.444983,
+   "p": 0.034197,
+   "null_media": 0.043304,
+   "null_sd": 0.214178,
+   "T_A": 0.236397,
+   "p_A": 0.154085,
+   "null_A": [
+    0.04114,
+    0.19615
+   ],
+   "T_B": 0.208586,
+   "p_B": 0.007299,
+   "null_B": [
+    0.002164,
+    0.08217
+   ]
+  },
+  "unidades_incahuasi": [
+   "conjunto:UR267 = museo_consecutivo:KH0503+KH0504",
+   "conjunto:UR273 = museo_consecutivo:KH0510+KH0511",
+   "conjunto:UR274 = museo_consecutivo:KH0512+KH0513",
+   "museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497",
+   "museo_consecutivo:KH0500+KH0501",
+   "museo_consecutivo:KH0502+KH0506+KH0507",
+   "procedencia:incahuasi"
+  ],
+  "n_pares_degenerados": {
+   "A": 4240,
+   "B": 2,
+   "A_intra": 175,
+   "B_intra": 0
+  },
+  "a_sin_incahuasi": {
+   "T": 0.206876,
+   "p": 0.228377,
+   "null_media": 0.046919,
+   "null_sd": 0.223723,
+   "T_A": 0.153012,
+   "p_A": 0.29597,
+   "null_A": [
+    0.050009,
+    0.205428
+   ],
+   "T_B": 0.053864,
+   "p_B": 0.248575,
+   "null_B": [
+    -0.003091,
+    0.08477
+   ],
+   "pares_intra_F1a": {
+    "A": 1810,
+    "B": 2170
+   }
+  },
+  "b_sin_z_degenerados": {
+   "T": 0.337246,
+   "p": 0.0025,
+   "null_media": 0.009229,
+   "null_sd": 0.114814,
+   "T_A": 0.124315,
+   "p_A": 0.074093,
+   "null_A": [
+    0.005563,
+    0.08221
+   ],
+   "T_B": 0.21293,
+   "p_B": 0.006199,
+   "null_B": [
+    0.003666,
+    0.08108
+   ],
+   "pares_intra_F1a": {
+    "A": 1635,
+    "B": 2170
+   }
+  },
+  "c_ambas": {
+   "T": 0.11443,
+   "p": 0.168783,
+   "null_media": -0.001664,
+   "null_sd": 0.120043,
+   "T_A": 0.060629,
+   "p_A": 0.244376,
+   "null_A": [
+    0.001322,
+    0.086152
+   ],
+   "T_B": 0.053801,
+   "p_B": 0.249075,
+   "null_B": [
+    -0.002986,
+    0.084744
+   ],
+   "pares_intra_F1a": {
+    "A": 1635,
+    "B": 2170
+   }
+  },
+  "nota": "Post-hoc explicativo, sin alfa. (a) usa use_u = 0 en las 7 unidades de Incahuasi (como §4.4 de 03_: sus pares salen del término intra y del inter). (b) elimina los pares degenerados de las matrices Z."
+ },
+ "C2": {
+  "n_unidades_no_incahuasi_con_pares_B": 61,
+  "top10": [
+   {
+    "unidad": "museo_consecutivo:KH0272+KH0273+KH0274",
+    "nivel": "LOTE",
+    "n_pares_B": 1,
+    "z_medio": 1.844537,
+    "z_max": 1.844537,
+    "n_quipus": 3,
+    "museos": [
+     "Peabody Museum, Harvard University"
+    ],
+    "inventarios": [
+     "32.30.30/53(A)",
+     "32.30.30/53a",
+     "32.30.30/54"
+    ],
+    "kfg": [
+     "UR040",
+     "UR041",
+     "UR042"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0047+KH0048",
+    "nivel": "LOTE",
+    "n_pares_B": 1,
+    "z_medio": 1.371581,
+    "z_max": 1.371581,
+    "n_quipus": 2,
+    "museos": [
+     "Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador"
+    ],
+    "inventarios": [
+     "P501A",
+     "P501B"
+    ],
+    "kfg": [
+     "AS036",
+     "AS037"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0160+KH0182",
+    "nivel": "LOTE",
+    "n_pares_B": 1,
+    "z_medio": 1.359725,
+    "z_max": 1.359725,
+    "n_quipus": 2,
+    "museos": [
+     "Museum für Völkerkunde, Berlin"
+    ],
+    "inventarios": [
+     "VA42563",
+     "VA42564"
+    ],
+    "kfg": [
+     "UR1144",
+     "UR1165"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093",
+    "nivel": "LOTE",
+    "n_pares_B": 9,
+    "z_medio": 1.044009,
+    "z_max": 3.235349,
+    "n_quipus": 7,
+    "museos": [
+     "Musee Quai Branly, Paris, France",
+     "Musee de l Homme, Paris, France"
+    ],
+    "inventarios": [
+     "64.19.1.2",
+     "64.19.1.3",
+     "64.19.1.4",
+     "64.19.1.5",
+     "64.19.1.6",
+     "64.19.1.7",
+     "64.19.1.8"
+    ],
+    "kfg": [
+     "AS074",
+     "AS075",
+     "AS076",
+     "AS077",
+     "AS078",
+     "AS079",
+     "AS080"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0463+KH0464+KH0465",
+    "nivel": "LOTE",
+    "n_pares_B": 3,
+    "z_medio": 0.913196,
+    "z_max": 1.884231,
+    "n_quipus": 3,
+    "museos": [
+     "Ethnologisches Museum, Berlin, Germany"
+    ],
+    "inventarios": [
+     "VA 44677 a(b)",
+     "VA44677a(A)",
+     "VA44677a(B)"
+    ],
+    "kfg": [
+     "UR226",
+     "UR227",
+     "UR228"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372",
+    "nivel": "LOTE",
+    "n_pares_B": 3,
+    "z_medio": 0.861172,
+    "z_max": 1.302676,
+    "n_quipus": 3,
+    "museos": [
+     "Museo Chileno de Arte Precolombino"
+    ],
+    "inventarios": [
+     "21163"
+    ],
+    "kfg": [
+     "UR131A",
+     "UR131B",
+     "UR131C"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "procedencia:rt 16905 mnaahp decomiso",
+    "nivel": "PROC",
+    "n_pares_B": 1,
+    "z_medio": 0.761657,
+    "z_max": 0.761657,
+    "n_quipus": 2,
+    "museos": [
+     "Museo Nacional de Arqueología, Antropología e Historia del Perú"
+    ],
+    "inventarios": [
+     "RT-16905"
+    ],
+    "kfg": [
+     "nan"
+    ],
+    "n_held_out": 2
+   },
+   {
+    "unidad": "conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357",
+    "nivel": "LOTE",
+    "n_pares_B": 2,
+    "z_medio": 0.542115,
+    "z_max": 1.067622,
+    "n_quipus": 4,
+    "museos": [
+     "Museum of Worldculture, Goteborg, Sweden"
+    ],
+    "inventarios": [
+     "32.7.3"
+    ],
+    "kfg": [
+     "UR117A",
+     "UR117B",
+     "UR117C",
+     "UR117D"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482",
+    "nivel": "LOTE",
+    "n_pares_B": 6,
+    "z_medio": 0.473068,
+    "z_max": 1.386985,
+    "n_quipus": 4,
+    "museos": [
+     "Ethnologisches Museum, Berlin, Germany"
+    ],
+    "inventarios": [
+     "VA 42607 d",
+     "VA42607(A)",
+     "VA42607(B)",
+     "VA42607(C)"
+    ],
+    "kfg": [
+     "UR242",
+     "UR243",
+     "UR244",
+     "UR246"
+    ],
+    "n_held_out": 0
+   },
+   {
+    "unidad": "museo_consecutivo:KH0674+KH0675",
+    "nivel": "LOTE",
+    "n_pares_B": 1,
+    "z_medio": 0.452139,
+    "z_max": 0.452139,
+    "n_quipus": 2,
+    "museos": [
+     "Dumbarton Oaks"
+    ],
+    "inventarios": [
+     "PC.WBC.2016.071",
+     "PC.WBC.2016.072"
+    ],
+    "kfg": [
+     "nan"
+    ],
+    "n_held_out": 2
+   }
+  ],
+  "held_out_total": 5,
+  "AS069": [
+   {
+    "par": "AS069~UR118",
+    "kh": "KH0082~KH0358",
+    "P07_p_B": 1e-06,
+    "P07_p_nmi": 0.690655,
+    "P07_n_grp_aln": 45,
+    "B6b_p": 1e-06,
+    "B6b_p_NMI": 0.639236,
+    "procedencias": [
+     "Lluta Valley",
+     "Paracas"
+    ]
+   },
+   {
+    "par": "AS069~UR119",
+    "kh": "KH0082~KH0359",
+    "P07_p_B": 5e-06,
+    "P07_p_nmi": 0.075962,
+    "P07_n_grp_aln": 48,
+    "B6b_p": 1.5e-05,
+    "B6b_p_NMI": 0.117288,
+    "procedencias": [
+     "Lluta Valley",
+     "Paracas"
+    ]
+   },
+   {
+    "par": "AS069~UR149",
+    "kh": "KH0082~KH0389",
+    "P07_p_B": 2e-05,
+    "P07_p_nmi": 0.949025,
+    "P07_n_grp_aln": 32,
+    "B6b_p": 2.4e-05,
+    "B6b_p_NMI": 0.879112,
+    "procedencias": [
+     "Lluta Valley",
+     "Hacienda Ullujalla y Callengo"
+    ]
+   }
+  ],
+  "nota": "z medio = media de z_pair recortado [-5, 10] de los pares B intra-unidad de F1a; descriptivo."
+ },
+ "C4": {
+  "rho_agrupada": 0.613046,
+  "por_color": {
+   "W": {
+    "n": 15,
+    "rho": 0.660721,
+    "p_spearman": 0.00733,
+    "rango_A": [
+     128,
+     2716
+    ],
+    "rango_C": [
+     16,
+     74
+    ],
+    "suma_A": 23002,
+    "suma_C": 685,
+    "cociente_sumas": 33.579562,
+    "cociente_mediana_por_cuerda": 32.09434,
+    "cociente_rango_iq": [
+     25.723616,
+     41.077877
+    ],
+    "tendencia_A": {
+     "rho": -0.575,
+     "p": 0.024936
+    },
+    "tendencia_C": {
+     "rho": -0.740809,
+     "p": 0.001581
+    },
+    "rho_parcial_dado_triada": 0.427166
+   },
+   "RL/RB": {
+    "n": 14,
+    "rho": -0.066226,
+    "p_spearman": 0.822028,
+    "rango_A": [
+     137,
+     734
+    ],
+    "rango_C": [
+     10,
+     26
+    ],
+    "suma_A": 6079,
+    "suma_C": 229,
+    "cociente_sumas": 26.545852,
+    "cociente_mediana_por_cuerda": 26.977679,
+    "cociente_rango_iq": [
+     16.307692,
+     44.806818
+    ],
+    "tendencia_A": {
+     "rho": 0.265934,
+     "p": 0.358113
+    },
+    "tendencia_C": {
+     "rho": 0.269318,
+     "p": 0.351796
+    },
+    "rho_parcial_dado_triada": -0.148482
+   },
+   "AB": {
+    "n": 14,
+    "rho": 0.115433,
+    "p_spearman": 0.694349,
+    "rango_A": [
+     72,
+     756
+    ],
+    "rango_C": [
+     2,
+     17
+    ],
+    "suma_A": 4945,
+    "suma_C": 141,
+    "cociente_sumas": 35.070922,
+    "cociente_mediana_por_cuerda": 38.75,
+    "cociente_rango_iq": [
+     23.511161,
+     54.761905
+    ],
+    "tendencia_A": {
+     "rho": 0.771429,
+     "p": 0.001233
+    },
+    "tendencia_C": {
+     "rho": 0.293022,
+     "p": 0.30929
+    },
+    "rho_parcial_dado_triada": -0.181814
+   }
+  },
+  "suma_rho_intracolor": {
+   "obs": 0.709928,
+   "p_perm": 0.064994,
+   "B": 10000,
+   "null_media": -0.013816,
+   "null_sd": 0.480174
+  },
+  "suma_r_residuos_triada": {
+   "obs": 0.09687,
+   "p_perm": 0.413059,
+   "B": 10000,
+   "nota": "Pearson de residuos de rango tras regresión lineal en el índice de tríada, permutando C dentro de cada color (no preserva la tendencia de C)."
+  },
+  "sumas_cruzadas": {
+   "por_miembro": {
+    "UR053B": {
+     "n_cuerdas_con_valor": 54,
+     "total": 1203,
+     "total_primarias": 1000,
+     "n_objetivos": 26,
+     "UR053A": {
+      "n_coincidencias": 0,
+      "coincidencias": [],
+      "total_es_suma": false,
+      "tramos_total": [],
+      "frac_nula_total_es_suma": 0.16,
+      "null_media": 0.208,
+      "p_perm": 1.0
+     },
+     "UR053C": {
+      "n_coincidencias": 12,
+      "coincidencias": [
+       16,
+       17,
+       18,
+       20,
+       24,
+       29,
+       32,
+       52,
+       53,
+       58,
+       63,
+       74
+      ],
+      "total_es_suma": false,
+      "tramos_total": [],
+      "frac_nula_total_es_suma": 0.726,
+      "null_media": 18.177,
+      "p_perm": 0.999001
+     }
+    },
+    "UR053D": {
+     "n_cuerdas_con_valor": 72,
+     "total": 4181,
+     "total_primarias": 4181,
+     "n_objetivos": 45,
+     "UR053A": {
+      "n_coincidencias": 0,
+      "coincidencias": [],
+      "total_es_suma": false,
+      "tramos_total": [],
+      "frac_nula_total_es_suma": 0.052,
+      "null_media": 0.237,
+      "p_perm": 1.0
+     },
+     "UR053C": {
+      "n_coincidencias": 35,
+      "coincidencias": [
+       16,
+       17,
+       18,
+       20,
+       24,
+       25,
+       28,
+       29,
+       30,
+       44,
+       57,
+       59,
+       61,
+       62,
+       65,
+       68,
+       69,
+       70,
+       71,
+       72
+      ],
+      "total_es_suma": false,
+      "tramos_total": [],
+      "frac_nula_total_es_suma": 0.0,
+      "null_media": 36.378,
+      "p_perm": 0.815185
+     }
+    },
+    "UR053E": {
+     "n_cuerdas_con_valor": 105,
+     "total": 1262,
+     "total_primarias": 1032,
+     "n_objetivos": 24,
+     "UR053A": {
+      "n_coincidencias": 0,
+      "coincidencias": [],
+      "total_es_suma": false,
+      "tramos_total": [],
+      "frac_nula_total_es_suma": 0.043,
+      "null_media": 0.129,
+      "p_perm": 1.0
+     },
+     "UR053C": {
+      "n_coincidencias": 13,
+      "coincidencias": [
+       16,
+       17,
+       18,
+       20,
+       24,
+       25,
+       29,
+       32,
+       36,
+       60,
+       61,
+       81,
+       1032
+      ],
+      "total_es_suma": true,
+      "tramos_total": [
+       [
+        5,
+        47
+       ],
+       [
+        14,
+        59
+       ]
+      ],
+      "frac_nula_total_es_suma": 0.671,
+      "null_media": 16.324,
+      "p_perm": 0.977023
+     }
+    }
+   },
+   "totales": {
+    "UR053A": 36816,
+    "UR053C": 1415,
+    "UR053B": 1000,
+    "UR053D": 4181,
+    "UR053E": 1032
+   },
+   "sumas_de_totales": [],
+   "nota": "Objetivos: valores >= 10 de cada miembro (primarias y subsidiarias) y sus totales (todas / solo primarias); fuente: sumas de tramos contiguos (>= 2 cuerdas) de los colgantes primarios de UR053A y UR053C; nulo: orden de la fuente permutado (1,000). Totales comparados: solo colgantes primarios."
+  }
+ },
+ "segundos": 13.1
+}

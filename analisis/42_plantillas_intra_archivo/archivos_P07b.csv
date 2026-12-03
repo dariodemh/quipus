@@ -1,0 +1,679 @@
+archivo,unidad_archivo,n_archivos_en_unidad,nivel,regla,n_miembros,kh_id,kfg_id,reg,museo,museo_canon,procedencia,n_inventario,n_colgantes,elig_A,elig_B
+conjunto:AS026,conjunto:AS026,1,LOTE,R1,2,KH0027,AS026A,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4030,54,1,1
+conjunto:AS026,conjunto:AS026,1,LOTE,R1,2,KH0028,AS026B,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4030,105,1,1
+conjunto:AS035,conjunto:AS035,1,LOTE,R1,2,KH0045,AS035C,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,8,0,0
+conjunto:AS035,conjunto:AS035,1,LOTE,R1,2,KH0046,AS035D,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,37,1,1
+conjunto:AS063,conjunto:AS063,1,LOTE,R1,2,KH0074,AS063,AS,"O. Nunez del Prado, Cuzco",o nunez del prado cuzco,Unknown,7B,9,0,0
+conjunto:AS063,conjunto:AS063,1,LOTE,R1,2,KH0075,AS063B,AS,"O. Nunez del Prado, Cuzco",o nunez del prado cuzco,Unknown,7B,24,0,0
+conjunto:AS065,conjunto:AS065,1,LOTE,R1,2,KH0077,AS065,AS,"O. Nunez del Prado, Cuzco",o nunez del prado cuzco,Unknown,11B,5,0,0
+conjunto:AS065,conjunto:AS065,1,LOTE,R1,2,KH0078,AS065B,AS,"O. Nunez del Prado, Cuzco",o nunez del prado cuzco,Unknown,10B,5,0,0
+conjunto:AS101,conjunto:AS101,1,LOTE,R1,2,AS101 - Part 1,AS101_Part_1,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,,9,0,0
+conjunto:AS101,conjunto:AS101,1,LOTE,R1,2,AS101 - Part 2,AS101_Part_2,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,,16,1,0
+conjunto:AS182,conjunto:AS182,1,LOTE,R1,2,KH0199,AS182,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Unknown,unnumbered,5,0,0
+conjunto:AS182,conjunto:AS182,1,LOTE,R1,2,KH0200,AS182B,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Unknown,unnumbered,1,0,0
+conjunto:AS207,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R1,3,KH0225,AS207A,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,211,1,1
+conjunto:AS207,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R1,3,KH0226,AS207B,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,17,1,0
+conjunto:AS207,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R1,3,KH0227,AS207C,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,14,1,0
+conjunto:AS215,conjunto:AS215 = museo_consecutivo:KH0235+KH0236,2,LOTE,R1,2,KH0235,AS215,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,28,1,1
+conjunto:AS215,conjunto:AS215 = museo_consecutivo:KH0235+KH0236,2,LOTE,R1,2,KH0236,AS215F,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,2,0,0
+conjunto:AS35,conjunto:AS35,1,LOTE,R1,2,KH0043,AS35A,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,16,1,0
+conjunto:AS35,conjunto:AS35,1,LOTE,R1,2,KH0044,AS35B,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,4,0,0
+conjunto:HP046,conjunto:HP046,1,LOTE,R1,2,KH0575,HP046_A,HP,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5720 A,54,1,1
+conjunto:HP046,conjunto:HP046,1,LOTE,R1,2,KH0576,HP046_B,HP,"Museo Nacional de Arqueologia, Antropologia e Historia Nacional del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5720 B,61,1,1
+conjunto:HP051,conjunto:HP051,1,LOTE,R1,2,KH0581,HP051_A,HP,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5726 A,32,1,1
+conjunto:HP051,conjunto:HP051,1,LOTE,R1,2,KH0582,HP051_B,HP,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5726 B,34,1,1
+conjunto:UR053,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R1,5,KH0283,UR053A,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,49,1,0
+conjunto:UR053,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R1,5,KH0284,UR053B,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,36,1,0
+conjunto:UR053,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R1,5,KH0285,UR053C,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,61,1,0
+conjunto:UR053,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R1,5,KH0286,UR053D,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,72,1,0
+conjunto:UR053,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R1,5,KH0287,UR053E,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,70,1,0
+conjunto:UR056,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R1,3,KH0290,UR056A,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,28,1,1
+conjunto:UR056,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R1,3,KH0291,UR056B,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,38,1,1
+conjunto:UR056,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R1,3,KH0292,UR056C,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,24,1,1
+conjunto:UR058,conjunto:UR058 = museo_consecutivo:KH0294+KH0295,2,LOTE,R1,2,KH0294,UR058A,UR,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",museo arqueologico san miguel de azapa masma arica chile,"Playa Miller #6, Arica, Chile",23284 (A),58,1,1
+conjunto:UR058,conjunto:UR058 = museo_consecutivo:KH0294+KH0295,2,LOTE,R1,2,KH0295,UR058B,UR,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",museo arqueologico san miguel de azapa masma arica chile,Unknown,23284 (B),48,1,1
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0035,UR1033A,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,12,1,0
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0036,UR1033B,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,18,1,0
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0037,UR1033C,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,15,1,1
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0038,UR1033D,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,25,1,1
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0039,UR1033E,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,4,0,0
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0040,UR1033F,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,21,1,0
+conjunto:UR1033,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R1,7,KH0041,UR1033G,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,9,0,0
+conjunto:UR1124,conjunto:UR1124,1,LOTE,R1,2,KH0138,UR1124,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24371,35,1,1
+conjunto:UR1124,conjunto:UR1124,1,LOTE,R1,2,UR1124 Detail 1,UR1124_Detail_1,UR,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,,23,1,0
+conjunto:UR116,conjunto:UR116 = museo_consecutivo:KH0352+KH0353,2,LOTE,R1,2,KH0352,UR116A,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,1929.26.0157a-b,80,1,1
+conjunto:UR116,conjunto:UR116 = museo_consecutivo:KH0352+KH0353,2,LOTE,R1,2,KH0353,UR116B,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,1929.26.0157a-b,22,1,0
+conjunto:UR1162,conjunto:UR1162,1,LOTE,R1,2,KH0178,UR1162A,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47106B,16,1,0
+conjunto:UR1162,conjunto:UR1162,1,LOTE,R1,2,KH0179,UR1162B,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47106B,5,0,0
+conjunto:UR117,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R1,4,KH0354,UR117A,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,13,1,1
+conjunto:UR117,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R1,4,KH0355,UR117B,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,11,1,0
+conjunto:UR117,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R1,4,KH0356,UR117C,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,9,0,1
+conjunto:UR117,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R1,4,KH0357,UR117D,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,24,1,1
+conjunto:UR131,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R1,3,KH0370,UR131A,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,56,1,1
+conjunto:UR131,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R1,3,KH0371,UR131B,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,66,1,1
+conjunto:UR131,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R1,3,KH0372,UR131C,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,59,0,1
+conjunto:UR267,conjunto:UR267 = museo_consecutivo:KH0503+KH0504,2,LOTE,R1,2,KH0503,UR267A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,79,1,1
+conjunto:UR267,conjunto:UR267 = museo_consecutivo:KH0503+KH0504,2,LOTE,R1,2,KH0504,UR267B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,103,1,1
+conjunto:UR273,conjunto:UR273 = museo_consecutivo:KH0510+KH0511,2,LOTE,R1,2,KH0510,UR273A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,78,1,1
+conjunto:UR273,conjunto:UR273 = museo_consecutivo:KH0510+KH0511,2,LOTE,R1,2,KH0511,UR273B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,109,1,1
+conjunto:UR274,conjunto:UR274 = museo_consecutivo:KH0512+KH0513,2,LOTE,R1,2,KH0512,UR274A,UR,Proyecto Inahuasi,proyecto incahuasi,Incahuasi,13832-2014,88,1,1
+conjunto:UR274,conjunto:UR274 = museo_consecutivo:KH0512+KH0513,2,LOTE,R1,2,KH0513,UR274B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13832-2014,95,1,1
+museo_consecutivo:KH0012+KH0014,museo_consecutivo:KH0012+KH0014,1,LOTE,R2,2,KH0012,AS011,AS,"Niedersächsische Landesmuseum, Hanover, West Germany",landesmuseum hannover,Unknown,10087,15,0,0
+museo_consecutivo:KH0012+KH0014,museo_consecutivo:KH0012+KH0014,1,LOTE,R2,2,KH0014,AS013,AS,"Niedersächsische Landesmuseum, Hanover, West Germany",landesmuseum hannover,Unknown,10086,90,1,1
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0016,AS015,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4035,12,1,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0017,AS016,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4032,7,0,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0018,AS017,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4029,20,0,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0019,AS018,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4034,9,0,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0020,AS019,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4033,9,0,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0021,AS020,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4034,10,1,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0025,AS024,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4036,3,0,0
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0027,AS026A,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4030,54,1,1
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0028,AS026B,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4030,105,1,1
+museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027,1,LOTE,R2,10,KH0030,AS028,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4031,49,1,1
+museo_consecutivo:KH0022+KH0024+KH0026+KH0029,museo_consecutivo:KH0022+KH0024+KH0026+KH0029,1,LOTE,R2,4,KH0022,AS021,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4040,60,1,1
+museo_consecutivo:KH0022+KH0024+KH0026+KH0029,museo_consecutivo:KH0022+KH0024+KH0026+KH0029,1,LOTE,R2,4,KH0024,AS023,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4038,7,0,0
+museo_consecutivo:KH0022+KH0024+KH0026+KH0029,museo_consecutivo:KH0022+KH0024+KH0026+KH0029,1,LOTE,R2,4,KH0026,AS025,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4041,2,0,0
+museo_consecutivo:KH0022+KH0024+KH0026+KH0029,museo_consecutivo:KH0022+KH0024+KH0026+KH0029,1,LOTE,R2,4,KH0029,AS027,AS,"University Museum, University of Pennsylvania",university museum university of pennsylvania,Unknown,SA4039,19,1,0
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0035,UR1033A,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,12,1,0
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0036,UR1033B,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,18,1,0
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0037,UR1033C,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,15,1,1
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0038,UR1033D,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,25,1,1
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0039,UR1033E,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,4,0,0
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0040,UR1033F,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,21,1,0
+museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041,2,LOTE,R2,7,KH0041,UR1033G,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,41.52.30/293B,9,0,0
+museo_consecutivo:KH0043+KH0044+KH0045+KH0046,museo_consecutivo:KH0043+KH0044+KH0045+KH0046,1,LOTE,R2,4,KH0043,AS35A,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,16,1,0
+museo_consecutivo:KH0043+KH0044+KH0045+KH0046,museo_consecutivo:KH0043+KH0044+KH0045+KH0046,1,LOTE,R2,4,KH0044,AS35B,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,4,0,0
+museo_consecutivo:KH0043+KH0044+KH0045+KH0046,museo_consecutivo:KH0043+KH0044+KH0045+KH0046,1,LOTE,R2,4,KH0045,AS035C,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,8,0,0
+museo_consecutivo:KH0043+KH0044+KH0045+KH0046,museo_consecutivo:KH0043+KH0044+KH0045+KH0046,1,LOTE,R2,4,KH0046,AS035D,AS,Brooklyn Museum,brooklyn museum,Unknown,X591a,37,1,1
+museo_consecutivo:KH0047+KH0048,museo_consecutivo:KH0047+KH0048,1,LOTE,R2,2,KH0047,AS036,AS,"Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador",museo jijon y caamano pontificia universidad catolica del ecuador quito ecuador,"Maranga, Huaca 1",P501A,74,1,1
+museo_consecutivo:KH0047+KH0048,museo_consecutivo:KH0047+KH0048,1,LOTE,R2,2,KH0048,AS037,AS,"Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador",museo jijon y caamano pontificia universidad catolica del ecuador quito ecuador,Unknown,P501B,78,1,1
+museo_consecutivo:KH0059+KH0060,museo_consecutivo:KH0059+KH0060,1,LOTE,R2,2,KH0059,AS048,AS,"Museo Amano, Lima, Peru",museo amano,Unknown,R2700,52,1,1
+museo_consecutivo:KH0059+KH0060,museo_consecutivo:KH0059+KH0060,1,LOTE,R2,2,KH0060,UR1049,AS,"Museo Amano, Lima, Peru",museo amano,Unknown,R2699,61,1,0
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0087,AS074,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.1.7,93,1,1
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0088,AS075,AS,"Musee de l Homme, Paris, France",musee du quai branly,Pachacamac,64.19.1.5,186,1,1
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0089,AS076,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.1.4,15,1,0
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0090,AS077,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.1.3,33,1,1
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0091,AS078,AS,"Musee Quai Branly, Paris, France",musee du quai branly,"Hacienda Copara, Nazca",64.19.1.2,27,1,1
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0092,AS079,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.1.6,74,1,1
+museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093,1,LOTE,R2,7,KH0093,AS080,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.1.8,16,1,0
+museo_consecutivo:KH0094+KH0095,museo_consecutivo:KH0094+KH0095,1,LOTE,R2,2,KH0094,AS081,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.2,8,0,1
+museo_consecutivo:KH0094+KH0095,museo_consecutivo:KH0094+KH0095,1,LOTE,R2,2,KH0095,AS082,AS,"Musee de l Homme, Paris, France",musee du quai branly,Unknown,64.19.3,6,0,0
+museo_consecutivo:KH0100+KH0105+KH0106+KH0107,museo_consecutivo:KH0100+KH0105+KH0106+KH0107,1,LOTE,R2,4,KH0100,UR1087,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Peru,G3304,89,1,0
+museo_consecutivo:KH0100+KH0105+KH0106+KH0107,museo_consecutivo:KH0100+KH0105+KH0106+KH0107,1,LOTE,R2,4,KH0105,AS092,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Peru,G3306,56,1,1
+museo_consecutivo:KH0100+KH0105+KH0106+KH0107,museo_consecutivo:KH0100+KH0105+KH0106+KH0107,1,LOTE,R2,4,KH0106,AS093,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Unknown,G3305A,70,1,1
+museo_consecutivo:KH0100+KH0105+KH0106+KH0107,museo_consecutivo:KH0100+KH0105+KH0106+KH0107,1,LOTE,R2,4,KH0107,AS094,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Peru,G3305B,6,0,0
+museo_consecutivo:KH0102+KH0108+KH0109,museo_consecutivo:KH0102+KH0108+KH0109,1,LOTE,R2,3,KH0102,AS089,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Peru,G3301,27,1,1
+museo_consecutivo:KH0102+KH0108+KH0109,museo_consecutivo:KH0102+KH0108+KH0109,1,LOTE,R2,3,KH0108,UR1095,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Pachacamac,G3299,146,1,1
+museo_consecutivo:KH0102+KH0108+KH0109,museo_consecutivo:KH0102+KH0108+KH0109,1,LOTE,R2,3,KH0109,UR1096,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Pachacamac,G3300,77,1,1
+museo_consecutivo:KH0110+KH0187,museo_consecutivo:KH0110+KH0187,1,LOTE,R2,2,KH0110,UR1097,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42553,64,1,1
+museo_consecutivo:KH0110+KH0187,museo_consecutivo:KH0110+KH0187,1,LOTE,R2,2,KH0187,AS170,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42554,101,1,1
+museo_consecutivo:KH0112+KH0118,museo_consecutivo:KH0112+KH0118,1,LOTE,R2,2,KH0112,UR1099,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42526,48,1,0
+museo_consecutivo:KH0112+KH0118,museo_consecutivo:KH0112+KH0118,1,LOTE,R2,2,KH0118,UR1104,AS,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42527,21,0,0
+museo_consecutivo:KH0113+KH0123,museo_consecutivo:KH0113+KH0123,1,LOTE,R2,2,KH0113,UR1100,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47070,66,1,1
+museo_consecutivo:KH0113+KH0123,museo_consecutivo:KH0113+KH0123,1,LOTE,R2,2,KH0123,UR1109,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47069,287,1,1
+museo_consecutivo:KH0117+KH0168+KH0183+KH0461,museo_consecutivo:KH0117+KH0168+KH0183+KH0461,1,LOTE,R2,4,KH0117,UR1103,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47078,43,1,1
+museo_consecutivo:KH0117+KH0168+KH0183+KH0461,museo_consecutivo:KH0117+KH0168+KH0183+KH0461,1,LOTE,R2,4,KH0168,UR1152,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47076,80,1,1
+museo_consecutivo:KH0117+KH0168+KH0183+KH0461,museo_consecutivo:KH0117+KH0168+KH0183+KH0461,1,LOTE,R2,4,KH0183,UR1166,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47079,222,1,1
+museo_consecutivo:KH0117+KH0168+KH0183+KH0461,museo_consecutivo:KH0117+KH0168+KH0183+KH0461,1,LOTE,R2,4,KH0461,UR223,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47077,80,1,1
+museo_consecutivo:KH0119+KH0141+KH0159,museo_consecutivo:KH0119+KH0141+KH0159,1,LOTE,R2,3,KH0119,UR1105,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47097,12,0,0
+museo_consecutivo:KH0119+KH0141+KH0159,museo_consecutivo:KH0119+KH0141+KH0159,1,LOTE,R2,3,KH0141,UR1126,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47095,104,1,1
+museo_consecutivo:KH0119+KH0141+KH0159,museo_consecutivo:KH0119+KH0141+KH0159,1,LOTE,R2,3,KH0159,UR1143,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47096,30,1,1
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0120,UR1106,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24370(A),49,1,1
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0121,UR1107,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24370(B),29,1,1
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0138,UR1124,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24371,35,1,1
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0139,,AS,Ethnologisches Museum,ethnologisches museum berlin,,VA24371,56,1,0
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0148,AS132,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24369 A,11,1,0
+museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149,1,LOTE,R2,6,KH0149,AS133,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24369 B,47,1,1
+museo_consecutivo:KH0124+KH0125,museo_consecutivo:KH0124+KH0125,1,LOTE,R2,2,KH0124,AS110,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42605 A,20,0,0
+museo_consecutivo:KH0124+KH0125,museo_consecutivo:KH0124+KH0125,1,LOTE,R2,2,KH0125,AS111,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42605 B,7,0,0
+museo_consecutivo:KH0127+KH0447+KH0448,museo_consecutivo:KH0127+KH0447+KH0448,1,LOTE,R2,3,KH0127,UR1113,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Between Ica and Pisco,VA16140,163,1,1
+museo_consecutivo:KH0127+KH0447+KH0448,museo_consecutivo:KH0127+KH0447+KH0448,1,LOTE,R2,3,KH0447,UR209,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA16141(A),71,1,1
+museo_consecutivo:KH0127+KH0447+KH0448,museo_consecutivo:KH0127+KH0447+KH0448,1,LOTE,R2,3,KH0448,UR210,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica/Pisco,VA16141(B),70,1,1
+museo_consecutivo:KH0130+KH0157+KH0158+KH0196,museo_consecutivo:KH0130+KH0157+KH0158+KH0196,1,LOTE,R2,4,KH0130,UR1116,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47125,13,1,0
+museo_consecutivo:KH0130+KH0157+KH0158+KH0196,museo_consecutivo:KH0130+KH0157+KH0158+KH0196,1,LOTE,R2,4,KH0157,UR1141,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47124A,20,0,0
+museo_consecutivo:KH0130+KH0157+KH0158+KH0196,museo_consecutivo:KH0130+KH0157+KH0158+KH0196,1,LOTE,R2,4,KH0158,AS142,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47124B,12,1,0
+museo_consecutivo:KH0130+KH0157+KH0158+KH0196,museo_consecutivo:KH0130+KH0157+KH0158+KH0196,1,LOTE,R2,4,KH0196,UR1179,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47123,27,1,1
+museo_consecutivo:KH0134+KH0137+KH0457,museo_consecutivo:KH0134+KH0137+KH0457,1,LOTE,R2,3,KH0134,UR1120,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47083,32,1,0
+museo_consecutivo:KH0134+KH0137+KH0457,museo_consecutivo:KH0134+KH0137+KH0457,1,LOTE,R2,3,KH0137,UR1123,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47085,70,1,0
+museo_consecutivo:KH0134+KH0137+KH0457,museo_consecutivo:KH0134+KH0137+KH0457,1,LOTE,R2,3,KH0457,UR219,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47084,65,1,0
+museo_consecutivo:KH0142+KH0143,museo_consecutivo:KH0142+KH0143,1,LOTE,R2,2,KH0142,UR1127,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA63042(A),6,0,0
+museo_consecutivo:KH0142+KH0143,museo_consecutivo:KH0142+KH0143,1,LOTE,R2,2,KH0143,AS128,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA63042(B),269,1,1
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0151,UR1135,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47115,22,1,0
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0181,AS164,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47113,22,1,0
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0441,UR203,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Unknown,VA47114c(A),113,1,1
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0442,UR204,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Unknown,VA47114c(B),30,1,1
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0443,UR205,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Unknown,VA47114c(C),21,1,1
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0458,UR220,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA47114b,9,0,0
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0460,UR222,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47114 d,44,1,1
+museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486,1,LOTE,R2,8,KH0486,UR250,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47112,19,1,0
+museo_consecutivo:KH0152+KH0156,museo_consecutivo:KH0152+KH0156,1,LOTE,R2,2,KH0152,UR1136,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA16635,181,1,1
+museo_consecutivo:KH0152+KH0156,museo_consecutivo:KH0152+KH0156,1,LOTE,R2,2,KH0156,UR1140,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA16636,180,1,0
+museo_consecutivo:KH0155+KH0174+KH0437+KH0438,museo_consecutivo:KH0155+KH0174+KH0437+KH0438,1,LOTE,R2,4,KH0155,AS139,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42598,13,1,0
+museo_consecutivo:KH0155+KH0174+KH0437+KH0438,museo_consecutivo:KH0155+KH0174+KH0437+KH0438,1,LOTE,R2,4,KH0174,AS158,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42599,18,1,0
+museo_consecutivo:KH0155+KH0174+KH0437+KH0438,museo_consecutivo:KH0155+KH0174+KH0437+KH0438,1,LOTE,R2,4,KH0437,UR199,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42597(A),126,1,1
+museo_consecutivo:KH0155+KH0174+KH0437+KH0438,museo_consecutivo:KH0155+KH0174+KH0437+KH0438,1,LOTE,R2,4,KH0438,UR200,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42597(B),86,1,1
+museo_consecutivo:KH0160+KH0182,museo_consecutivo:KH0160+KH0182,1,LOTE,R2,2,KH0160,UR1144,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42564,62,1,1
+museo_consecutivo:KH0160+KH0182,museo_consecutivo:KH0160+KH0182,1,LOTE,R2,2,KH0182,UR1165,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42563,19,1,1
+museo_consecutivo:KH0163+KH0164+KH0165,museo_consecutivo:KH0163+KH0164+KH0165,1,LOTE,R2,3,KH0163,UR1147,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866A,18,1,0
+museo_consecutivo:KH0163+KH0164+KH0165,museo_consecutivo:KH0163+KH0164+KH0165,1,LOTE,R2,3,KH0164,UR1148,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866B,20,1,0
+museo_consecutivo:KH0163+KH0164+KH0165,museo_consecutivo:KH0163+KH0164+KH0165,1,LOTE,R2,3,KH0165,UR1149,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866C,112,1,1
+museo_consecutivo:KH0175+KH0176,museo_consecutivo:KH0175+KH0176,1,LOTE,R2,2,KH0175,AS159,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Between Ica and Pisco,VA16138 A,35,1,1
+museo_consecutivo:KH0175+KH0176,museo_consecutivo:KH0175+KH0176,1,LOTE,R2,2,KH0176,AS160,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Between Ica and Pisco,VA16138 B,23,1,0
+museo_consecutivo:KH0177+KH0178+KH0179+KH0188,museo_consecutivo:KH0177+KH0178+KH0179+KH0188,1,LOTE,R2,4,KH0177,UR1161,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47106A,8,0,0
+museo_consecutivo:KH0177+KH0178+KH0179+KH0188,museo_consecutivo:KH0177+KH0178+KH0179+KH0188,1,LOTE,R2,4,KH0178,UR1162A,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47106B,16,1,0
+museo_consecutivo:KH0177+KH0178+KH0179+KH0188,museo_consecutivo:KH0177+KH0178+KH0179+KH0188,1,LOTE,R2,4,KH0179,UR1162B,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47106B,5,0,0
+museo_consecutivo:KH0177+KH0178+KH0179+KH0188,museo_consecutivo:KH0177+KH0178+KH0179+KH0188,1,LOTE,R2,4,KH0188,AS171,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA47105,23,1,1
+museo_consecutivo:KH0189+KH0190+KH0191,museo_consecutivo:KH0189+KH0190+KH0191,1,LOTE,R2,3,KH0189,AS172,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA16145(A),32,1,1
+museo_consecutivo:KH0189+KH0190+KH0191,museo_consecutivo:KH0189+KH0190+KH0191,1,LOTE,R2,3,KH0190,AS173,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Between Ica and Pisco,VA16145(B),13,1,0
+museo_consecutivo:KH0189+KH0190+KH0191,museo_consecutivo:KH0189+KH0190+KH0191,1,LOTE,R2,3,KH0191,AS174,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Between Ica and Pisco,VA16145 B,13,1,1
+museo_consecutivo:KH0193+KH0194+KH0195,museo_consecutivo:KH0193+KH0194+KH0195,1,LOTE,R2,3,KH0193,UR1176,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA37859(A),219,1,1
+museo_consecutivo:KH0193+KH0194+KH0195,museo_consecutivo:KH0193+KH0194+KH0195,1,LOTE,R2,3,KH0194,AS177,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,near Lima,VA37859(B),15,1,1
+museo_consecutivo:KH0193+KH0194+KH0195,museo_consecutivo:KH0193+KH0194+KH0195,1,LOTE,R2,3,KH0195,AS178,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,near Lima,VA37859B,29,1,1
+museo_consecutivo:KH0197+KH0198,museo_consecutivo:KH0197+KH0198,1,LOTE,R2,2,KH0197,UR1180,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ica,VA66832,27,1,0
+museo_consecutivo:KH0197+KH0198,museo_consecutivo:KH0197+KH0198,1,LOTE,R2,2,KH0198,KH0197,AS,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Unknown,VA 66832,41,1,1
+museo_consecutivo:KH0205+KH0206,museo_consecutivo:KH0205+KH0206,1,LOTE,R2,2,KH0205,AS187,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA43333A,3,0,0
+museo_consecutivo:KH0205+KH0206,museo_consecutivo:KH0205+KH0206,1,LOTE,R2,2,KH0206,AS188,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA43333B,12,1,0
+museo_consecutivo:KH0208+KH0409,museo_consecutivo:KH0208+KH0409,1,LOTE,R2,2,KH0208,,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6714,101,1,0
+museo_consecutivo:KH0208+KH0409,museo_consecutivo:KH0208+KH0409,1,LOTE,R2,2,KH0409,UR170,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6715,68,1,1
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0209,AS191,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6698,7,0,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0210,AS192,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6701,10,1,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0211,AS193,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6700,8,0,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0212,AS194,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6702,2,0,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0213,AS195,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6703,1,0,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0214,AS196,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6697,5,0,0
+museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,museo_consecutivo:KH0209+KH0210+KH0211+KH0212+KH0213+KH0214+KH0412,1,LOTE,R2,7,KH0412,UR173,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6699,7,0,0
+museo_consecutivo:KH0215+KH0408+KH0425,museo_consecutivo:KH0215+KH0408+KH0425,1,LOTE,R2,3,KH0215,AS197,AS,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.2/6997,9,0,0
+museo_consecutivo:KH0215+KH0408+KH0425,museo_consecutivo:KH0215+KH0408+KH0425,1,LOTE,R2,3,KH0408,UR169,UR,"American Museum of Natural History, NY",american museum of natural history ny,"Ica Valley, near Callango",41.2/6995,41,1,1
+museo_consecutivo:KH0215+KH0408+KH0425,museo_consecutivo:KH0215+KH0408+KH0425,1,LOTE,R2,3,KH0425,UR187,UR,"American Museum of Natural History, NY",american museum of natural history ny,"Ica Valley, near Callango",41.2/6996A,54,1,1
+museo_consecutivo:KH0216+KH0218+KH0422,museo_consecutivo:KH0216+KH0218+KH0422,1,LOTE,R2,3,KH0216,AS198,AS,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/5786,19,0,0
+museo_consecutivo:KH0216+KH0218+KH0422,museo_consecutivo:KH0216+KH0218+KH0422,1,LOTE,R2,3,KH0218,AS200,AS,"American Museum of Natural History, NY",american museum of natural history ny,probably Central Coast Late Period,41.2/5784,37,1,1
+museo_consecutivo:KH0216+KH0218+KH0422,museo_consecutivo:KH0216+KH0218+KH0422,1,LOTE,R2,3,KH0422,UR184,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/5785,21,1,1
+museo_consecutivo:KH0219+KH0220+KH0221+KH0222,museo_consecutivo:KH0219+KH0220+KH0221+KH0222,1,LOTE,R2,4,KH0219,AS201,AS,"Lowie Museum, University of California, Berkeley",phoebe hearst museum berkeley,Ica,TK 4/5419,10,1,0
+museo_consecutivo:KH0219+KH0220+KH0221+KH0222,museo_consecutivo:KH0219+KH0220+KH0221+KH0222,1,LOTE,R2,4,KH0220,AS202,AS,"Lowie Museum, University of California, Berkeley",phoebe hearst museum berkeley,Unknown,TK 4/5419,30,1,1
+museo_consecutivo:KH0219+KH0220+KH0221+KH0222,museo_consecutivo:KH0219+KH0220+KH0221+KH0222,1,LOTE,R2,4,KH0221,AS203,AS,"Lowie Museum, University of California, Berkeley",phoebe hearst museum berkeley,Unknown,TK 4/5419,37,1,1
+museo_consecutivo:KH0219+KH0220+KH0221+KH0222,museo_consecutivo:KH0219+KH0220+KH0221+KH0222,1,LOTE,R2,4,KH0222,AS204,AS,"Lowie Museum, University of California, Berkeley",phoebe hearst museum berkeley,Ica,TK 4/5418,12,1,1
+museo_consecutivo:KH0223+KH0265,museo_consecutivo:KH0223+KH0265,1,LOTE,R2,2,KH0223,AS205,AS,"Lowie Museum, University of California, Berkeley",phoebe hearst museum berkeley,Unknown,TM 4/5446,10,0,0
+museo_consecutivo:KH0223+KH0265,museo_consecutivo:KH0223+KH0265,1,LOTE,R2,2,KH0265,UR032,UR,Phoebe Hearst Museum of Anthropology,phoebe hearst museum berkeley,Unknown,TM 4/5446,38,1,1
+museo_consecutivo:KH0225+KH0226+KH0227,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R2,3,KH0225,AS207A,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,211,1,1
+museo_consecutivo:KH0225+KH0226+KH0227,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R2,3,KH0226,AS207B,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,17,1,0
+museo_consecutivo:KH0225+KH0226+KH0227,conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227,2,LOTE,R2,3,KH0227,AS207C,AS,"Museum of Science, Buffalo, New York",museum of science buffalo new york,Unknown,C14459,14,1,0
+museo_consecutivo:KH0235+KH0236,conjunto:AS215 = museo_consecutivo:KH0235+KH0236,2,LOTE,R2,2,KH0235,AS215,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,28,1,1
+museo_consecutivo:KH0235+KH0236,conjunto:AS215 = museo_consecutivo:KH0235+KH0236,2,LOTE,R2,2,KH0236,AS215F,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,2,0,0
+museo_consecutivo:KH0241+KH0243+KH0253,museo_consecutivo:KH0241+KH0243+KH0253,1,LOTE,R2,3,KH0241,UR005,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109.2,49,1,0
+museo_consecutivo:KH0241+KH0243+KH0253,museo_consecutivo:KH0241+KH0243+KH0253,1,LOTE,R2,3,KH0243,UR007,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109.4,45,1,1
+museo_consecutivo:KH0241+KH0243+KH0253,museo_consecutivo:KH0241+KH0243+KH0253,1,LOTE,R2,3,KH0253,UR017,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109A,97,1,1
+museo_consecutivo:KH0272+KH0273+KH0274,museo_consecutivo:KH0272+KH0273+KH0274,1,LOTE,R2,3,KH0272,UR040,UR,"Peabody Museum, Harvard University",peabody museum harvard university,Nazca,32.30.30/54,33,1,0
+museo_consecutivo:KH0272+KH0273+KH0274,museo_consecutivo:KH0272+KH0273+KH0274,1,LOTE,R2,3,KH0273,UR041,UR,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,32.30.30/53(A),43,1,1
+museo_consecutivo:KH0272+KH0273+KH0274,museo_consecutivo:KH0272+KH0273+KH0274,1,LOTE,R2,3,KH0274,UR042,UR,"Peabody Museum, Harvard University",peabody museum harvard university,Unknown,32.30.30/53a,25,1,1
+museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R2,5,KH0283,UR053A,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,49,1,0
+museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R2,5,KH0284,UR053B,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,36,1,0
+museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R2,5,KH0285,UR053C,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,61,1,0
+museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R2,5,KH0286,UR053D,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,72,1,0
+museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287,2,LOTE,R2,5,KH0287,UR053E,UR,Banco Central de la Reserva,banco central de reserva del peru,Unknown,ATE 3517,70,1,0
+museo_consecutivo:KH0290+KH0291+KH0292,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R2,3,KH0290,UR056A,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,28,1,1
+museo_consecutivo:KH0290+KH0291+KH0292,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R2,3,KH0291,UR056B,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,38,1,1
+museo_consecutivo:KH0290+KH0291+KH0292,conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292,2,LOTE,R2,3,KH0292,UR056C,UR,"Rijksmuseum fur Volkerkunde, Leiden, Holland",rijksmuseum fur volkerkunde leiden holland,Unknown,3344-1,24,1,1
+museo_consecutivo:KH0294+KH0295,conjunto:UR058 = museo_consecutivo:KH0294+KH0295,2,LOTE,R2,2,KH0294,UR058A,UR,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",museo arqueologico san miguel de azapa masma arica chile,"Playa Miller #6, Arica, Chile",23284 (A),58,1,1
+museo_consecutivo:KH0294+KH0295,conjunto:UR058 = museo_consecutivo:KH0294+KH0295,2,LOTE,R2,2,KH0295,UR058B,UR,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",museo arqueologico san miguel de azapa masma arica chile,Unknown,23284 (B),48,1,1
+museo_consecutivo:KH0351+KH0363+KH0364,museo_consecutivo:KH0351+KH0363+KH0364,1,LOTE,R2,3,KH0351,KH0350,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.57,28,1,0
+museo_consecutivo:KH0351+KH0363+KH0364,museo_consecutivo:KH0351+KH0363+KH0364,1,LOTE,R2,3,KH0363,UR123,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.56,61,1,1
+museo_consecutivo:KH0351+KH0363+KH0364,museo_consecutivo:KH0351+KH0363+KH0364,1,LOTE,R2,3,KH0364,UR124,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.58,43,1,1
+museo_consecutivo:KH0352+KH0353,conjunto:UR116 = museo_consecutivo:KH0352+KH0353,2,LOTE,R2,2,KH0352,UR116A,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,1929.26.0157a-b,80,1,1
+museo_consecutivo:KH0352+KH0353,conjunto:UR116 = museo_consecutivo:KH0352+KH0353,2,LOTE,R2,2,KH0353,UR116B,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,1929.26.0157a-b,22,1,0
+museo_consecutivo:KH0354+KH0355+KH0356+KH0357,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R2,4,KH0354,UR117A,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,13,1,1
+museo_consecutivo:KH0354+KH0355+KH0356+KH0357,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R2,4,KH0355,UR117B,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,11,1,0
+museo_consecutivo:KH0354+KH0355+KH0356+KH0357,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R2,4,KH0356,UR117C,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,9,0,1
+museo_consecutivo:KH0354+KH0355+KH0356+KH0357,conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357,2,LOTE,R2,4,KH0357,UR117D,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,24,1,1
+museo_consecutivo:KH0358+KH0359+KH0365,museo_consecutivo:KH0358+KH0359+KH0365,1,LOTE,R2,3,KH0358,UR118,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.b,167,1,1
+museo_consecutivo:KH0358+KH0359+KH0365,museo_consecutivo:KH0358+KH0359+KH0365,1,LOTE,R2,3,KH0359,UR119,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.a,173,1,1
+museo_consecutivo:KH0358+KH0359+KH0365,museo_consecutivo:KH0358+KH0359+KH0365,1,LOTE,R2,3,KH0365,UR125,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.c,8,0,0
+museo_consecutivo:KH0360+KH0362,museo_consecutivo:KH0360+KH0362,1,LOTE,R2,2,KH0360,UR120,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Huacho,1938.45.0229,69,1,1
+museo_consecutivo:KH0360+KH0362,museo_consecutivo:KH0360+KH0362,1,LOTE,R2,2,KH0362,UR122,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Nazca,1938.45.0228,72,1,0
+museo_consecutivo:KH0366+KH0367+KH0368,museo_consecutivo:KH0366+KH0367+KH0368,1,LOTE,R2,3,KH0366,UR127,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,30.2.16.a,22,1,0
+museo_consecutivo:KH0366+KH0367+KH0368,museo_consecutivo:KH0366+KH0367+KH0368,1,LOTE,R2,3,KH0367,UR128,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,30.2.16c,41,1,1
+museo_consecutivo:KH0366+KH0367+KH0368,museo_consecutivo:KH0366+KH0367+KH0368,1,LOTE,R2,3,KH0368,UR129,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Unknown,30.2.16e,14,1,0
+museo_consecutivo:KH0370+KH0371+KH0372,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R2,3,KH0370,UR131A,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,56,1,1
+museo_consecutivo:KH0370+KH0371+KH0372,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R2,3,KH0371,UR131B,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,66,1,1
+museo_consecutivo:KH0370+KH0371+KH0372,conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372,2,LOTE,R2,3,KH0372,UR131C,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,59,0,1
+museo_consecutivo:KH0405+KH0406+KH0407,museo_consecutivo:KH0405+KH0406+KH0407,1,LOTE,R2,3,KH0405,UR166,UR,"American Museum of Natural History, NY",american museum of natural history ny,"Huando, Chancay, Peru (Gaffron Collection)","41.0/1550, B/3453A",30,1,1
+museo_consecutivo:KH0405+KH0406+KH0407,museo_consecutivo:KH0405+KH0406+KH0407,1,LOTE,R2,3,KH0406,UR167,UR,"American Museum of Natural History, NY",american museum of natural history ny,Ica or Cajamarquilla,41.0/1550,37,1,0
+museo_consecutivo:KH0405+KH0406+KH0407,museo_consecutivo:KH0405+KH0406+KH0407,1,LOTE,R2,3,KH0407,UR168,UR,"American Museum of Natural History, NY",american museum of natural history ny,Ica,41.0/1551,17,1,1
+museo_consecutivo:KH0410+KH0411+KH0413+KH0414,museo_consecutivo:KH0410+KH0411+KH0413+KH0414,1,LOTE,R2,4,KH0410,UR171,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6712,40,0,1
+museo_consecutivo:KH0410+KH0411+KH0413+KH0414,museo_consecutivo:KH0410+KH0411+KH0413+KH0414,1,LOTE,R2,4,KH0411,UR172,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6711,28,1,0
+museo_consecutivo:KH0410+KH0411+KH0413+KH0414,museo_consecutivo:KH0410+KH0411+KH0413+KH0414,1,LOTE,R2,4,KH0413,UR174,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6709,8,0,0
+museo_consecutivo:KH0410+KH0411+KH0413+KH0414,museo_consecutivo:KH0410+KH0411+KH0413+KH0414,1,LOTE,R2,4,KH0414,UR175,UR,"American Museum of Natural History, NY",american museum of natural history ny,Unknown,41.2/6710,6,0,0
+museo_consecutivo:KH0428+KH0429+KH0430,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,LOTE,R2,3,KH0428,UR190,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.14,395,1,1
+museo_consecutivo:KH0428+KH0429+KH0430,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,LOTE,R2,3,KH0429,UR191,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.16,23,1,0
+museo_consecutivo:KH0428+KH0429+KH0430,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,LOTE,R2,3,KH0430,UR192,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.15,59,1,1
+museo_consecutivo:KH0433+KH0436,museo_consecutivo:KH0433+KH0436,1,LOTE,R2,2,KH0433,UR195,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,63040,134,1,1
+museo_consecutivo:KH0433+KH0436,museo_consecutivo:KH0433+KH0436,1,LOTE,R2,2,KH0436,UR198,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,"Santa Clara, Nazca",63039,257,1,1
+museo_consecutivo:KH0450+KH0451+KH0452,museo_consecutivo:KH0450+KH0451+KH0452,1,LOTE,R2,3,KH0450,UR212,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508(A),195,1,1
+museo_consecutivo:KH0450+KH0451+KH0452,museo_consecutivo:KH0450+KH0451+KH0452,1,LOTE,R2,3,KH0451,UR213,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508(B),102,1,1
+museo_consecutivo:KH0450+KH0451+KH0452,museo_consecutivo:KH0450+KH0451+KH0452,1,LOTE,R2,3,KH0452,UR214,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508 b*,17,1,1
+museo_consecutivo:KH0463+KH0464+KH0465,museo_consecutivo:KH0463+KH0464+KH0465,1,LOTE,R2,3,KH0463,UR226,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA44677a(A),36,1,1
+museo_consecutivo:KH0463+KH0464+KH0465,museo_consecutivo:KH0463+KH0464+KH0465,1,LOTE,R2,3,KH0464,UR227,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA44677a(B),24,1,1
+museo_consecutivo:KH0463+KH0464+KH0465,museo_consecutivo:KH0463+KH0464+KH0465,1,LOTE,R2,3,KH0465,UR228,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA 44677 a(b),75,1,1
+museo_consecutivo:KH0466+KH0474,museo_consecutivo:KH0466+KH0474,1,LOTE,R2,2,KH0466,UR229,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47092,189,1,1
+museo_consecutivo:KH0466+KH0474,museo_consecutivo:KH0466+KH0474,1,LOTE,R2,2,KH0474,UR238,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA 47093,38,1,1
+museo_consecutivo:KH0468+KH0469+KH0470,museo_consecutivo:KH0468+KH0469+KH0470,1,LOTE,R2,3,KH0468,UR231,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica/Pisco,VA63038(A),864,1,1
+museo_consecutivo:KH0468+KH0469+KH0470,museo_consecutivo:KH0468+KH0469+KH0470,1,LOTE,R2,3,KH0469,UR232,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,VA63038(B),125,1,1
+museo_consecutivo:KH0468+KH0469+KH0470,museo_consecutivo:KH0468+KH0469+KH0470,1,LOTE,R2,3,KH0470,UR233,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,VA 63038 b,126,1,1
+museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,1,LOTE,R2,5,KH0478,UR242,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ica,VA42607(A),206,1,1
+museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,1,LOTE,R2,5,KH0479,UR243,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(B),28,1,1
+museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,1,LOTE,R2,5,KH0480,UR244,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(C),72,1,1
+museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,1,LOTE,R2,5,KH0481,UR245,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(D),7,0,0
+museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482,1,LOTE,R2,5,KH0482,UR246,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42607 d,34,1,1
+museo_consecutivo:KH0484+KH0485,museo_consecutivo:KH0484+KH0485,1,LOTE,R2,2,KH0484,UR248,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42578i28,21,1,1
+museo_consecutivo:KH0484+KH0485,museo_consecutivo:KH0484+KH0485,1,LOTE,R2,2,KH0485,UR249,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42578,14,1,0
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0491,UR255,UR,Projecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,85,1,1
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0492,UR256,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,118,1,1
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0493,UR257,UR,Projecto Arqueologico Incahuasi,proyecto incahuasi,Incahuasi,9228-13,10,1,0
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0494,UR258,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,41,1,1
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0495,UR259,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13A,13,1,0
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0496,UR260,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13B,24,1,0
+museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497,1,LOTE,R2,7,KH0497,UR261,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13C,12,1,0
+museo_consecutivo:KH0500+KH0501,museo_consecutivo:KH0500+KH0501,1,LOTE,R2,2,KH0500,UR264,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12703-2014,210,1,1
+museo_consecutivo:KH0500+KH0501,museo_consecutivo:KH0500+KH0501,1,LOTE,R2,2,KH0501,UR265,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12703-2014,14,1,1
+museo_consecutivo:KH0502+KH0506+KH0507,museo_consecutivo:KH0502+KH0506+KH0507,1,LOTE,R2,3,KH0502,UR266,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13829,129,1,1
+museo_consecutivo:KH0502+KH0506+KH0507,museo_consecutivo:KH0502+KH0506+KH0507,1,LOTE,R2,3,KH0506,UR269,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13828,273,1,1
+museo_consecutivo:KH0502+KH0506+KH0507,museo_consecutivo:KH0502+KH0506+KH0507,1,LOTE,R2,3,KH0507,UR270,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13830,158,1,1
+museo_consecutivo:KH0503+KH0504,conjunto:UR267 = museo_consecutivo:KH0503+KH0504,2,LOTE,R2,2,KH0503,UR267A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,79,1,1
+museo_consecutivo:KH0503+KH0504,conjunto:UR267 = museo_consecutivo:KH0503+KH0504,2,LOTE,R2,2,KH0504,UR267B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,103,1,1
+museo_consecutivo:KH0510+KH0511,conjunto:UR273 = museo_consecutivo:KH0510+KH0511,2,LOTE,R2,2,KH0510,UR273A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,78,1,1
+museo_consecutivo:KH0510+KH0511,conjunto:UR273 = museo_consecutivo:KH0510+KH0511,2,LOTE,R2,2,KH0511,UR273B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,109,1,1
+museo_consecutivo:KH0512+KH0513,conjunto:UR274 = museo_consecutivo:KH0512+KH0513,2,LOTE,R2,2,KH0512,UR274A,UR,Proyecto Inahuasi,proyecto incahuasi,Incahuasi,13832-2014,88,1,1
+museo_consecutivo:KH0512+KH0513,conjunto:UR274 = museo_consecutivo:KH0512+KH0513,2,LOTE,R2,2,KH0513,UR274B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13832-2014,95,1,1
+museo_consecutivo:KH0520+KH0521+KH0522,museo_consecutivo:KH0520+KH0521+KH0522,1,LOTE,R2,3,KH0520,UR282,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Huaca San Pedro, Armatambo",35268A,32,1,1
+museo_consecutivo:KH0520+KH0521+KH0522,museo_consecutivo:KH0520+KH0521+KH0522,1,LOTE,R2,3,KH0521,UR283,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Huaca San Pedro, Armatambo",35268B,183,1,1
+museo_consecutivo:KH0520+KH0521+KH0522,museo_consecutivo:KH0520+KH0521+KH0522,1,LOTE,R2,3,KH0522,UR284,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",35269,22,1,1
+museo_consecutivo:KH0523+KH0524,museo_consecutivo:KH0523+KH0524,1,LOTE,R2,2,KH0523,UR285,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36212,14,1,0
+museo_consecutivo:KH0523+KH0524,museo_consecutivo:KH0523+KH0524,1,LOTE,R2,2,KH0524,UR286,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36213,6,0,0
+museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,1,LOTE,R2,5,KH0525,UR287,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36223A,55,1,1
+museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,1,LOTE,R2,5,KH0526,UR288,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36223B,29,1,0
+museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,1,LOTE,R2,5,KH0527,UR289,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36225,35,1,1
+museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,1,LOTE,R2,5,KH0528,UR290,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36224,8,0,0
+museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530,1,LOTE,R2,5,KH0530,UR292A,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36226,53,1,1
+museo_consecutivo:KH0531+KH0532,museo_consecutivo:KH0531+KH0532,1,LOTE,R2,2,KH0531,UR293,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36216,4,0,0
+museo_consecutivo:KH0531+KH0532,museo_consecutivo:KH0531+KH0532,1,LOTE,R2,2,KH0532,UR294,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36217,5,0,0
+museo_consecutivo:KH0533+KH0534,museo_consecutivo:KH0533+KH0534,1,LOTE,R2,2,KH0533,HP001,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1385A/RN 43366,14,0,1
+museo_consecutivo:KH0533+KH0534,museo_consecutivo:KH0533+KH0534,1,LOTE,R2,2,KH0534,HP002,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1385B/RN 43366,30,1,0
+museo_consecutivo:KH0535+KH0536,museo_consecutivo:KH0535+KH0536,1,LOTE,R2,2,KH0535,HP003,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1389/RN 43370,80,1,1
+museo_consecutivo:KH0535+KH0536,museo_consecutivo:KH0535+KH0536,1,LOTE,R2,2,KH0536,HP004,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1389/RN 43367,13,0,1
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0537,HP005,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1391/RN 43372,21,1,1
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0538,HP006,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1392/RN 43373,8,0,0
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0539,HP007,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1393/RN 43374,24,1,1
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0540,HP008,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1394/RN 43375,12,1,0
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0541,HP009,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1395/RN 43376,5,0,0
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0542,HP010,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1396/RN 43377,27,1,0
+museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543,1,LOTE,R2,7,KH0543,HP011,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1397/RN 43378,28,1,0
+museo_consecutivo:KH0545+KH0546+KH0547+KH0548,museo_consecutivo:KH0545+KH0546+KH0547+KH0548,1,LOTE,R2,4,KH0545,HP013,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1403/RN 43384,12,1,0
+museo_consecutivo:KH0545+KH0546+KH0547+KH0548,museo_consecutivo:KH0545+KH0546+KH0547+KH0548,1,LOTE,R2,4,KH0546,HP014,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1404/RN 43385,59,1,1
+museo_consecutivo:KH0545+KH0546+KH0547+KH0548,museo_consecutivo:KH0545+KH0546+KH0547+KH0548,1,LOTE,R2,4,KH0547,HP015,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,"Cieneguilla, Valle de Lurin",MSP 1405/RN 43386,9,0,0
+museo_consecutivo:KH0545+KH0546+KH0547+KH0548,museo_consecutivo:KH0545+KH0546+KH0547+KH0548,1,LOTE,R2,4,KH0548,HP016,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,"Cieneguilla, Valle de Lurin",MSP 1406/RN 43387,4,0,0
+museo_consecutivo:KH0549+KH0550,museo_consecutivo:KH0549+KH0550,1,LOTE,R2,2,KH0549,HP017,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1409/RN 43390,100,1,1
+museo_consecutivo:KH0549+KH0550,museo_consecutivo:KH0549+KH0550,1,LOTE,R2,2,KH0550,HP018,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1410/RN 43391,28,1,1
+museo_consecutivo:KH0551+KH0552+KH0553,museo_consecutivo:KH0551+KH0552+KH0553,1,LOTE,R2,3,KH0551,HP019,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1412/RN 43393,22,1,0
+museo_consecutivo:KH0551+KH0552+KH0553,museo_consecutivo:KH0551+KH0552+KH0553,1,LOTE,R2,3,KH0552,HP020,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1413/RN 43394,26,1,1
+museo_consecutivo:KH0551+KH0552+KH0553,museo_consecutivo:KH0551+KH0552+KH0553,1,LOTE,R2,3,KH0553,HP021,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1414/RN 43395,8,0,0
+museo_consecutivo:KH0554+KH0555+KH0556+KH0557,museo_consecutivo:KH0554+KH0555+KH0556+KH0557,1,LOTE,R2,4,KH0554,HP022,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1417/RN 43398,18,1,0
+museo_consecutivo:KH0554+KH0555+KH0556+KH0557,museo_consecutivo:KH0554+KH0555+KH0556+KH0557,1,LOTE,R2,4,KH0555,HP023,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1418/RN 43399,20,1,0
+museo_consecutivo:KH0554+KH0555+KH0556+KH0557,museo_consecutivo:KH0554+KH0555+KH0556+KH0557,1,LOTE,R2,4,KH0556,HP024,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1419/RN 43400,4,0,0
+museo_consecutivo:KH0554+KH0555+KH0556+KH0557,museo_consecutivo:KH0554+KH0555+KH0556+KH0557,1,LOTE,R2,4,KH0557,HP025,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1420/RN 43401,55,1,1
+museo_consecutivo:KH0558+KH0559+KH0560,museo_consecutivo:KH0558+KH0559+KH0560,1,LOTE,R2,3,KH0558,HP026,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1422/RN 43403,17,1,0
+museo_consecutivo:KH0558+KH0559+KH0560,museo_consecutivo:KH0558+KH0559+KH0560,1,LOTE,R2,3,KH0559,HP027,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1422/RN 43404,53,1,1
+museo_consecutivo:KH0558+KH0559+KH0560,museo_consecutivo:KH0558+KH0559+KH0560,1,LOTE,R2,3,KH0560,HP028,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1423/RN 43404,10,1,0
+museo_consecutivo:KH0561+KH0562+KH0563,museo_consecutivo:KH0561+KH0562+KH0563,1,LOTE,R2,3,KH0561,HP029,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1425A/RN 43406,63,1,1
+museo_consecutivo:KH0561+KH0562+KH0563,museo_consecutivo:KH0561+KH0562+KH0563,1,LOTE,R2,3,KH0562,HP030,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1425B/RN 43406,107,1,1
+museo_consecutivo:KH0561+KH0562+KH0563,museo_consecutivo:KH0561+KH0562+KH0563,1,LOTE,R2,3,KH0563,HP031,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1426/RN 43407,43,1,1
+museo_consecutivo:KH0567+KH0569,museo_consecutivo:KH0567+KH0569,1,LOTE,R2,2,KH0567,HP037,HP,"Museo Nacional de Historia, Archaeología y Antropología de Perú",mnaahp pueblo libre,"Costa Central, Huacho",MNAAHP 4202,26,1,1
+museo_consecutivo:KH0567+KH0569,museo_consecutivo:KH0567+KH0569,1,LOTE,R2,2,KH0569,HP039,HP,"Museo Nacional de Arqueologia, Anthropologia e Histora del Peru",mnaahp pueblo libre,Costa Sur,MNAAHP 4203,100,1,1
+museo_consecutivo:KH0574+KH0575+KH0576,museo_consecutivo:KH0574+KH0575+KH0576,1,LOTE,R2,3,KH0574,HP045,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Región Sur, Quillagua, Valle de Loa",MNAAHP 5719,48,1,1
+museo_consecutivo:KH0574+KH0575+KH0576,museo_consecutivo:KH0574+KH0575+KH0576,1,LOTE,R2,3,KH0575,HP046_A,HP,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5720 A,54,1,1
+museo_consecutivo:KH0574+KH0575+KH0576,museo_consecutivo:KH0574+KH0575+KH0576,1,LOTE,R2,3,KH0576,HP046_B,HP,"Museo Nacional de Arqueologia, Antropologia e Historia Nacional del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5720 B,61,1,1
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0577,HP047,HP,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",mnaahp pueblo libre,"Armatambo, Lima, Central Coast",MNAAHP 5722,32,1,1
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0578,HP048,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Región Sur, Quillagua, Valle de Loa",MNAAHP 5723,9,0,0
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0579,HP049,HP,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5724,7,0,0
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0580,HP050,HP,"Museo Nacional de Arqueologia, Antropologia e Historia del Peru",mnaahp pueblo libre,foothills of Cerro Solar,MNAAHP 5725,20,1,0
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0581,HP051_A,HP,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5726 A,32,1,1
+museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582,1,LOTE,R2,6,KH0582,HP051_B,HP,"Museo Nacional de Arqueologia, Anthropologia e Historia del Peru",mnaahp pueblo libre,Unknown,MNAAHP 5726 B,34,1,1
+museo_consecutivo:KH0633+KH0634+KH0635,museo_consecutivo:KH0633+KH0634+KH0635,1,LOTE,R2,3,KH0633,,UNK,The British Museum,british museum,,"Am1937,0213.84",35,0,0
+museo_consecutivo:KH0633+KH0634+KH0635,museo_consecutivo:KH0633+KH0634+KH0635,1,LOTE,R2,3,KH0634,,UNK,The British Museum,british museum,,"Am1937,0213.84",23,0,0
+museo_consecutivo:KH0633+KH0634+KH0635,museo_consecutivo:KH0633+KH0634+KH0635,1,LOTE,R2,3,KH0635,,UNK,The British Museum,british museum,,"Am1937,0213.84",80,0,1
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0653,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",789,8,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0654,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",788,4,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0655,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",792,2,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0656,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",785,12,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0657,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",787,8,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0658,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",791,6,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0659,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",783,5,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0660,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",790,9,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0661,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",786,6,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0662,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",784,8,0,0
+museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,LOTE,R2,11,KH0663,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",782,4,0,0
+museo_consecutivo:KH0674+KH0675,museo_consecutivo:KH0674+KH0675,1,LOTE,R2,2,KH0674,,UNK,Dumbarton Oaks,dumbarton oaks,,PC.WBC.2016.072,438,0,1
+museo_consecutivo:KH0674+KH0675,museo_consecutivo:KH0674+KH0675,1,LOTE,R2,2,KH0675,,UNK,Dumbarton Oaks,dumbarton oaks,,PC.WBC.2016.071,203,0,1
+procedencia:arica | playa miller #6,procedencia:arica | playa miller #6,1,PROC,R3,5,KH0268,KH0267,KH,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,"Playa Miller #6, Arica, Chile",CMBE 0901,7,0,1
+procedencia:arica | playa miller #6,procedencia:arica | playa miller #6,1,PROC,R3,5,KH0294,UR058A,UR,"Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile",museo arqueologico san miguel de azapa masma arica chile,"Playa Miller #6, Arica, Chile",23284 (A),58,1,1
+procedencia:arica | playa miller #6,procedencia:arica | playa miller #6,1,PROC,R3,5,KH0320,UR084,UR,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,"Playa Miller #6, Arica, Chile",CMBE 0904,6,0,0
+procedencia:arica | playa miller #6,procedencia:arica | playa miller #6,1,PROC,R3,5,KH0369,UR130,UR,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,"Playa Miller #6, Arica, Chile",916,59,1,1
+procedencia:arica | playa miller #6,procedencia:arica | playa miller #6,1,PROC,R3,5,KH0373,UR132,UR,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,"Playa Miller #6, Arica, Chile",CMBE 0910,9,0,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0520,UR282,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Huaca San Pedro, Armatambo",35268A,32,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0521,UR283,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Huaca San Pedro, Armatambo",35268B,183,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0522,UR284,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",35269,22,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0523,UR285,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36212,14,1,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0524,UR286,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36213,6,0,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0525,UR287,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36223A,55,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0526,UR288,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36223B,29,1,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0527,UR289,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36225,35,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0528,UR290,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36224,8,0,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0529,UR291A,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36268,166,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0530,UR292A,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36226,53,1,1
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0531,UR293,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36216,4,0,0
+procedencia:armatambo | huaca san pedro,procedencia:armatambo | huaca san pedro,1,PROC,R3,13,KH0532,UR294,UR,"Museo Nac., Pueblo Libre",mnaahp pueblo libre,"Armatambo, Huaca San Pedro",36217,5,0,0
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0259,UR023,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,s/n F,10,0,0
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0260,UR024,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,s/n E,10,0,0
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0262,UR027,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,s/n B,14,1,0
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0263,UR028,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,s/n C,76,1,1
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0264,UR029,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,TM 4/5446,35,0,0
+procedencia:atarco,procedencia:atarco,1,PROC,R3,6,KH0293,UR057,UR,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Atarco,s/n G,21,0,0
+procedencia:cajamarquilla,procedencia:cajamarquilla,1,PROC,R3,4,KH0416,UR178,UR,"American Museum of Natural History, NY",american museum of natural history ny,Cajamarquilla,B/3453A,14,0,0
+procedencia:cajamarquilla,procedencia:cajamarquilla,1,PROC,R3,4,KH0417,UR179,UR,"American Museum of Natural History, NY",american museum of natural history ny,Cajamarquilla,B/3453B,18,1,0
+procedencia:cajamarquilla,procedencia:cajamarquilla,1,PROC,R3,4,KH0418,UR180,UR,"American Museum of Natural History, NY",american museum of natural history ny,Cajamarquilla,B/3453C,12,1,0
+procedencia:cajamarquilla,procedencia:cajamarquilla,1,PROC,R3,4,KH0419,,UNK,"American Museum of Natural History, NY",american museum of natural history ny,Cajamarquilla,B/3453D,8,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0653,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",789,8,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0654,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",788,4,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0655,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",792,2,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0656,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",785,12,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0657,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",787,8,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0658,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",791,6,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0659,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",783,5,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0660,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",790,9,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0661,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",786,6,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0662,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",784,8,0,0
+procedencia:canete | huacones vilcahuasi,museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660 = procedencia:canete | huacones vilcahuasi,2,PROC,R3,11,KH0663,,UNK,Sitio arqueológico Huacones-Vilcahuasi,sitio arqueologico huacones vilcahuasi,"Huacones-Vilcahuasi, Cañete",782,4,0,0
+procedencia:chancay,procedencia:chancay,1,PROC,R3,5,KH0374,UR134,UR,"Lowe Art Museum, University of Miami",lowe art museum university of miami,"Chancay, Central Coast",94.0064.04,12,1,0
+procedencia:chancay,procedencia:chancay,1,PROC,R3,5,KH0375,UR135,UR,"Lowe Art Museum, University of Miami",lowe art museum university of miami,"Chancay, Central Coast",94.0064.36,5,0,0
+procedencia:chancay,procedencia:chancay,1,PROC,R3,5,KH0376,UR136,UR,"Lowe Art Museum, University of Miami",lowe art museum university of miami,"Chancay, Central Coast",94.0064.173,2,0,0
+procedencia:chancay,procedencia:chancay,1,PROC,R3,5,KH0377,UR137,UR,"Lowe Art Museum, University of Miami",lowe art museum university of miami,"Chancay, Central Coast",57.172.002,21,1,0
+procedencia:chancay,procedencia:chancay,1,PROC,R3,5,KH0421,UR183,UR,"American Museum of Natural History, NY",american museum of natural history ny,"Chancay, Central Coast",B/8709,33,1,0
+procedencia:chuquitanta,procedencia:chuquitanta,1,PROC,R3,4,KH0001,KH0001,KH,"American Museum of Natural History, NY",american museum of natural history ny,Chuquitanta,B/8705,96,1,0
+procedencia:chuquitanta,procedencia:chuquitanta,1,PROC,R3,4,KH0153,AS137,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Chuquitanta,VA24939,4,0,0
+procedencia:chuquitanta,procedencia:chuquitanta,1,PROC,R3,4,KH0415,UR177,UR,"American Museum of Natural History, NY",american museum of natural history ny,Chuquitanta,B/8704,31,1,0
+procedencia:chuquitanta,procedencia:chuquitanta,1,PROC,R3,4,KH0420,UR182,UR,"American Museum of Natural History, NY",american museum of natural history ny,Chuquitanta,B/8714A,30,1,1
+procedencia:cieneguilla | valle de lurin,procedencia:cieneguilla | valle de lurin,1,PROC,R3,2,KH0547,HP015,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,"Cieneguilla, Valle de Lurin",MSP 1405/RN 43386,9,0,0
+procedencia:cieneguilla | valle de lurin,procedencia:cieneguilla | valle de lurin,1,PROC,R3,2,KH0548,HP016,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,"Cieneguilla, Valle de Lurin",MSP 1406/RN 43387,4,0,0
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0062,UR1051,AS,"Museo Nacional, Lima, Peru",museo nacional lima peru,Hacienda Ullujalla y Callengo,5,35,1,1
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0063,UR1052,AS,"Museo de Ica, Ica, Peru",museo de ica ica peru,Hacienda Ullujalla y Callengo,6,20,1,0
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0064,UR1053,AS,"Museo de Ica, Ica, Peru",museo de ica ica peru,Hacienda Ullujalla y Callengo,2,20,1,0
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0065,AS054,AS,"Museo de Ica, Ica, Peru",museo de ica ica peru,Hacienda Ullujalla y Callengo,3,21,1,0
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0066,AS055,AS,"Museo de Ica, Ica, Peru",museo de ica ica peru,Hacienda Ullujalla y Callengo,4A,3,0,0
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0389,UR149,UR,Museo Regional de Ica,museo regional de ica,Hacienda Ullujalla y Callengo,00253-02,138,1,1
+procedencia:hacienda ullujalla y callengo,procedencia:hacienda ullujalla y callengo,1,PROC,R3,7,KH0392,UR152,UR,Museo Regional de Ica,museo regional de ica,Hacienda Ullujalla y Callengo,04075-02,24,1,1
+procedencia:huaca perez | lima a k a hda infantas and tambo inca,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,PROC,R3,3,KH0428,UR190,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.14,395,1,1
+procedencia:huaca perez | lima a k a hda infantas and tambo inca,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,PROC,R3,3,KH0429,UR191,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.16,23,1,0
+procedencia:huaca perez | lima a k a hda infantas and tambo inca,museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca,2,PROC,R3,3,KH0430,UR192,UR,"Musee Quai Branly, Paris, France",musee du quai branly,"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",71.1887.9.15,59,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0101,UR1088,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Huacho,G3297,87,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0360,UR120,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Huacho,1938.45.0229,69,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0433,UR195,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,63040,134,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0469,UR232,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,VA63038(B),125,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0470,UR233,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Huacho,VA 63038 b,126,1,1
+procedencia:huacho,procedencia:huacho,1,PROC,R3,6,KH0567,HP037,HP,"Museo Nacional de Historia, Archaeología y Antropología de Perú",mnaahp pueblo libre,"Costa Central, Huacho",MNAAHP 4202,26,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0297,UR060,UR,Puruchuco Museum,puruchuco museum,Huaquerones,1 Tex 641 Rt 639,112,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0298,UR061,UR,Puruchuco Museum,puruchuco museum,Huaquerones,1c Tex 641 Rt 639,41,0,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0299,UR062,UR,Puruchuco Museum,puruchuco museum,Huaquerones,20,22,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0301,UR064,UR,Puruchuco Museum,puruchuco museum,Huaquerones,#3 Tex 641 Rt 639,71,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0302,UR065,UR,Puruchuco Museum,puruchuco museum,Huaquerones,3c Tex 639 Rt 637,6,0,0
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0303,UR066,UR,Puruchuco Museum,puruchuco museum,Huaquerones,4a,32,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0304,UR067,UR,Unknown,unknown,Huaquerones,s/n,32,1,0
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0306,UR069,UR,Puruchuco Museum,puruchuco museum,Huaquerones,s/n,32,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0307,UR070,UR,Puruchuco Museum,puruchuco museum,Huaquerones,6 Tex 641 Rt 639,26,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0308,UR071,UR,Puruchuco Museum,puruchuco museum,Huaquerones,7 Tex 641 Rt 639,26,1,0
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0309,UR072,UR,Puruchuco Museum,puruchuco museum,Huaquerones,18 Tex 641 Rt 639,61,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0311,UR074,UR,Puruchuco Museum,puruchuco museum,Huaquerones,10 Tex 641 Rt 639,66,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0312,UR075,UR,Puruchuco Museum,puruchuco museum,Huaquerones,19,13,0,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0313,UR076,UR,Puruchuco Museum,puruchuco museum,Huaquerones,21,24,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0315,UR078,UR,Puruchuco Museum,puruchuco museum,Huaquerones,25,11,1,0
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0316,UR079,UR,Puruchuco Museum,puruchuco museum,Huaquerones,22,30,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0317,UR080,UR,Puruchuco Museum,puruchuco museum,Huaquerones,23,14,1,1
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0318,UR081,UR,Puruchuco Museum,puruchuco museum,Huaquerones,26,6,0,0
+procedencia:huaquerones,procedencia:huaquerones,1,PROC,R3,19,KH0319,UR082,UR,Puruchuco Museum,puruchuco museum,Huaquerones,17,44,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0491,UR255,UR,Projecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,85,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0492,UR256,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,118,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0493,UR257,UR,Projecto Arqueologico Incahuasi,proyecto incahuasi,Incahuasi,9228-13,10,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0494,UR258,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13,41,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0495,UR259,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13A,13,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0496,UR260,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13B,24,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0497,UR261,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,9228-13C,12,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0498,UR262,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12009-13,138,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0499,UR263,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12704-2014,236,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0500,UR264,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12703-2014,210,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0501,UR265,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,12703-2014,14,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0502,UR266,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13829,129,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0503,UR267A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,79,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0504,UR267B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13092,103,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0505,UR268,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13835,128,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0506,UR269,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13828,273,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0507,UR270,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13830,158,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0508,UR271,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13842,32,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0509,UR272,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13839,173,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0510,UR273A,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,78,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0511,UR273B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13831-2014,109,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0512,UR274A,UR,Proyecto Inahuasi,proyecto incahuasi,Incahuasi,13832-2014,88,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0513,UR274B,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13832-2014,95,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0514,UR275,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13836-2014,112,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0515,UR276,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13837-2014,5,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0516,UR277,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13834-2014,150,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0517,UR278,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13833-2014,297,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0518,UR279,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,13838-2014,12,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0519,UR280,UR,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,16474-2014,37,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0608,JC001,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-001-2016,36,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0609,JC002,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-003-2016,4,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0610,JC003,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-003-2016,8,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0611,JC004,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-005-2016,18,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0612,JC005,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-005-2016,149,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0613,JC006,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-002-2016,12,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0614,JC007,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-004-2016,3,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0615,JC008,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1156-2016,6,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0616,JC009,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-007-2016,76,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0617,JC010,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-009-2016,160,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0618,JC011,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-008-2016,87,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0619,JC012,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-008-2016,30,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0620,JC013,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-008-2016,59,1,1
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0621,JC014,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1444-2016,10,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0622,JC015,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1441-2016,10,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0623,JC016,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1459-2016,9,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0624,JC017,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1456-2016,5,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0625,JC018,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1453-2016,10,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0626,JC019,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1455-2016,3,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0627,JC020,JC,Proyecto Incahausi,proyecto incahuasi,Incahuasi,PAI-1454-2016,3,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0628,JC021,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1440-2016,4,0,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0629,JC022,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1443-2016,12,1,0
+procedencia:incahuasi,procedencia:incahuasi,1,PROC,R3,52,KH0630,JC023,JC,Proyecto Incahuasi,proyecto incahuasi,Incahuasi,PAI-1436-2016,33,1,0
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0237,UR001,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,"INC/LDC 108, LC1947.TEQ",407,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0238,UR002,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1 257B TEQ,72,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0239,UR003,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-419/LC1-048 TEQ,281,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0240,UR004,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 847-LC1.476 TEQ,482,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0241,UR005,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109.2,49,1,0
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0242,UR006,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA.625/LC1-254,571,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0243,UR007,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109.4,45,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0244,UR008,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-480/LC1-109.5,6,0,0
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0245,UR009,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 850/LC1-479,149,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0246,UR010,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-480/LC1-109.1,159,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0247,UR011,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1-257A,176,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0248,UR012,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1-257C,50,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0249,UR013,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1-257D,24,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0250,UR014,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1-257E,23,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0251,UR015,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-628/LC1-257F,65,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0252,UR016,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-373/LC2-002,222,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0253,UR017,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA 480/LC1-109A,97,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0254,UR018,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-480/LC1-109B,31,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0255,UR019,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-480/LC1-109.3,13,1,0
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0256,UR020,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,CMA-480/LC1-109.6,24,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0257,UR021,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,INC-498,136,1,1
+procedencia:leymebamba,procedencia:leymebamba,1,PROC,R3,22,KH0258,UR022,UR,"Centro Mallqui, Leymebamba, Amazonas",centro mallqui leymebamba amazonas,Leymebamba,INC-109,266,1,1
+procedencia:lluta valley,procedencia:lluta valley,1,PROC,R3,4,KH0082,AS069,AS,"owner Percy Dauelsberg, Arica, Chile",owner percy dauelsberg arica chile,Lluta Valley,4,1650,1,1
+procedencia:lluta valley,procedencia:lluta valley,1,PROC,R3,4,KH0370,UR131A,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,56,1,1
+procedencia:lluta valley,procedencia:lluta valley,1,PROC,R3,4,KH0371,UR131B,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,66,1,1
+procedencia:lluta valley,procedencia:lluta valley,1,PROC,R3,4,KH0372,UR131C,AS,Museo Chileno de Arte Precolombino,museo chileno de arte precolombino,Lluta Valley,21163,59,0,1
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,KH0120,UR1106,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24370(A),49,1,1
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,KH0121,UR1107,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24370(B),29,1,1
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,KH0138,UR1124,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24371,35,1,1
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,KH0148,AS132,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24369 A,11,1,0
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,KH0149,AS133,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,VA24369 B,47,1,1
+procedencia:marquez,procedencia:marquez,1,PROC,R3,6,UR1124 Detail 1,UR1124_Detail_1,UR,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Marquez,,23,1,0
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0034,UR1032,AS,"Peabody Museum, Harvard University",peabody museum harvard university,Nazca,42.28.30/4532,415,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0142,UR1127,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA63042(A),6,0,0
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0143,AS128,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA63042(B),269,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0152,UR1136,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA16635,181,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0156,UR1140,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA16636,180,1,0
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0193,UR1176,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Nazca,VA37859(A),219,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0235,AS215,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,28,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0236,AS215F,AS,"Hood Museum of Art, Dartmouth College, Hanover, New Hampshire",hood museum of art dartmouth college hanover new hampshire,Nazca,55-32-13302,2,0,0
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0272,UR040,UR,"Peabody Museum, Harvard University",peabody museum harvard university,Nazca,32.30.30/54,33,1,0
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0349,UR113,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Nazca,1931.37.0001,332,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0350,UR114,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Nazca,37.31.1,219,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0361,UR121,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Nazca,1938.45.231,23,1,1
+procedencia:nazca,procedencia:nazca,1,PROC,R3,13,KH0362,UR122,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Nazca,1938.45.0228,72,1,0
+procedencia:ocucaje,procedencia:ocucaje,1,PROC,R3,4,KH0163,UR1147,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866A,18,1,0
+procedencia:ocucaje,procedencia:ocucaje,1,PROC,R3,4,KH0164,UR1148,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866B,20,1,0
+procedencia:ocucaje,procedencia:ocucaje,1,PROC,R3,4,KH0165,UR1149,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Ocucaje,VA44866C,112,1,1
+procedencia:ocucaje,procedencia:ocucaje,1,PROC,R3,4,KH0455,UR217,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Ocucaje,44864 a,87,1,1
+procedencia:ocucaje | ullujaya,procedencia:ocucaje | ullujaya,1,PROC,R3,2,KH0565,HP033,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Ullujaya, Ocucaje, Ica",MNAAHP543,24,1,0
+procedencia:ocucaje | ullujaya,procedencia:ocucaje | ullujaya,1,PROC,R3,2,KH0566,HP034,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Ullujaya, Ocucaje, Ica",MNAAHP1721,82,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,AS101 - Part 1,AS101_Part_1,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,,9,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,AS101 - Part 2,AS101_Part_2,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,,16,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0042,UR1034,AS,"National Museum, Smithsonian, Washington, D.C.",national museum smithsonian washington d c,Pachacamac,365240,108,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0088,AS075,AS,"Musee de l Homme, Paris, France",musee du quai branly,Pachacamac,64.19.1.5,186,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0108,UR1095,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Pachacamac,G3299,146,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0109,UR1096,AS,"Museum Fur Volkerkunde, Munich, W. Germany",museum fur volkerkunde munich w germany,Pachacamac,G3300,77,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0110,UR1097,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42553,64,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0112,UR1099,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42526,48,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0116,UR1102,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42613,18,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0118,UR1104,AS,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42527,21,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0124,AS110,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42605 A,20,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0125,AS111,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42605 B,7,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0126,AS112,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA39385,42,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0132,UR1118,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42601,15,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0133,UR1119,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42545,7,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0135,UR1121,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42538,280,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0140,AS125,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42670,16,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0147,UR1131,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42510,146,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0150,AS134,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42581,13,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0155,AS139,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42598,13,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0160,UR1144,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42564,62,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0161,UR1145,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42533,88,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0167,UR1151,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42514,23,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0172,AS156,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42535,65,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0174,AS158,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42599,18,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0180,UR1163,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42587,26,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0182,UR1165,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42563,19,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0184,UR1167,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42584,9,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0187,AS170,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42554,101,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0189,AS172,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA16145(A),32,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0192,UR1175,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA42518,224,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0205,AS187,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA43333A,3,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0206,AS188,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA43333B,12,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0207,AS189,AS,"Museum für Völkerkunde, Berlin",ethnologisches museum berlin,Pachacamac,VA4334,23,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0351,KH0350,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.57,28,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0363,UR123,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.56,61,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0364,UR124,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Pachacamac,16.9.58,43,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0431,UR193,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,"Peru, Fundort: Pachacmac",42593,99,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0434,UR196,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42521,86,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0435,UR197,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42523,216,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0437,UR199,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42597(A),126,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0438,UR200,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42597(B),86,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0439,UR201,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42597 B,110,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0440,UR202,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42543,77,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0446,UR208,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42549,148,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0450,UR212,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508(A),195,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0451,UR213,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508(B),102,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0452,UR214,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42508 b*,17,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0454,UR216,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,42586,32,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0456,UR218,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42559,62,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0463,UR226,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA44677a(A),36,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0467,UR230,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42576,36,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0479,UR243,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(B),28,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0480,UR244,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(C),72,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0481,UR245,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42607(D),7,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0482,UR246,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42607 d,34,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0483,UR247,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42610,15,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0484,UR248,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA42578i28,21,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0485,UR249,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pachacamac,VA 42578,14,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0489,UR253,UR,"Museum fur Volkerkunde, Leipzig",museum fur volkerkunde leipzig,Pachacamac,SAM 12405,59,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0490,UR254,UR,"Museum fur Volkerkunde, Leipzig",museum fur volkerkunde leipzig,Pachacamac,SAM 12408,16,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0533,HP001,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1385A/RN 43366,14,0,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0534,HP002,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1385B/RN 43366,30,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0535,HP003,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1389/RN 43370,80,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0536,HP004,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1389/RN 43367,13,0,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0537,HP005,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1391/RN 43372,21,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0538,HP006,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1392/RN 43373,8,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0539,HP007,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1393/RN 43374,24,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0540,HP008,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1394/RN 43375,12,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0541,HP009,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1395/RN 43376,5,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0542,HP010,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1396/RN 43377,27,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0543,HP011,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1397/RN 43378,28,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0544,HP012,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1400/RN 43381,51,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0545,HP013,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1403/RN 43384,12,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0546,HP014,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1404/RN 43385,59,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0549,HP017,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1409/RN 43390,100,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0550,HP018,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1410/RN 43391,28,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0551,HP019,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1412/RN 43393,22,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0552,HP020,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1413/RN 43394,26,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0553,HP021,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1414/RN 43395,8,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0554,HP022,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1417/RN 43398,18,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0555,HP023,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1418/RN 43399,20,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0556,HP024,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1419/RN 43400,4,0,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0557,HP025,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1420/RN 43401,55,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0558,HP026,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1422/RN 43403,17,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0559,HP027,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1422/RN 43404,53,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0560,HP028,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1423/RN 43404,10,1,0
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0561,HP029,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1425A/RN 43406,63,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0562,HP030,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1425B/RN 43406,107,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0563,HP031,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1426/RN 43407,43,1,1
+procedencia:pachacamac,procedencia:pachacamac,1,PROC,R3,91,KH0564,HP032,HP,Museo de Sitio de Pachacamac,museo de sitio de pachacamac,Pachacamac,MSP 1429/RN 43405,15,0,0
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0354,UR117A,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,13,1,1
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0355,UR117B,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,11,1,0
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0356,UR117C,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,9,0,1
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0357,UR117D,AS,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,32.7.3,24,1,1
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0358,UR118,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.b,167,1,1
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0359,UR119,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.a,173,1,1
+procedencia:paracas,procedencia:paracas,1,PROC,R3,7,KH0365,UR125,UR,"Museum of Worldculture, Goteborg, Sweden",museum of worldculture goteborg sweden,Paracas,31.37.2.c,8,0,0
+procedencia:pisco,procedencia:pisco,1,PROC,R3,3,KH0447,UR209,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA16141(A),71,1,1
+procedencia:pisco,procedencia:pisco,1,PROC,R3,3,KH0464,UR227,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA44677a(B),24,1,1
+procedencia:pisco,procedencia:pisco,1,PROC,R3,3,KH0465,UR228,UR,"Ethnologisches Museum, Berlin, Germany",ethnologisches museum berlin,Pisco,VA 44677 a(b),75,1,1
+procedencia:quillagua | valle de loa,procedencia:quillagua | valle de loa,1,PROC,R3,2,KH0574,HP045,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Región Sur, Quillagua, Valle de Loa",MNAAHP 5719,48,1,1
+procedencia:quillagua | valle de loa,procedencia:quillagua | valle de loa,1,PROC,R3,2,KH0578,HP048,HP,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,"Región Sur, Quillagua, Valle de Loa",MNAAHP 5723,9,0,0
+procedencia:rancho san juan,procedencia:rancho san juan,1,PROC,R3,2,KH0085,AS072,AS,Unknown,unknown,"Rancho San Juan, Ica Valley",,36,0,1
+procedencia:rancho san juan,procedencia:rancho san juan,1,PROC,R3,2,KH0086,AS073,AS,Unknown,unknown,"Rancho San Juan, Ica Valley",,25,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0638,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,16,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0639,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,12,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0640,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,8,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0641,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,8,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0642,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,15,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0643,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,5,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0644,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,8,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0645,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,2,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0646,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,5,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0647,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,26,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0648,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,56,0,1
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0649,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,30,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0650,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,25,0,0
+procedencia:rt 16905 mnaahp decomiso,procedencia:rt 16905 mnaahp decomiso,1,PROC,R3,14,KH0651,,UNK,"Museo Nacional de Arqueología, Antropología e Historia del Perú",mnaahp pueblo libre,RT-16905 MNAAHP (decomiso),RT-16905,86,0,1
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0323,UR087,UR,Museo Temple Radicati,museo temple radicati,Santa,6,306,1,1
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0324,UR088,UR,Museo Temple Radicati,museo temple radicati,Santa,1,54,1,0
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0325,UR089,UR,Museo Temple Radicati,museo temple radicati,Santa,5,206,1,1
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0326,UR090,UR,Museo Temple Radicati,museo temple radicati,Santa,3,108,1,0
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0327,UR091,UR,Museo Temple Radicati,museo temple radicati,Santa,2,90,1,0
+procedencia:santa,procedencia:santa,1,PROC,R3,6,KH0328,UR092,UR,Museo Temple Radicati,museo temple radicati,Santa,4,60,1,0
+procedencia:tambo colorado,procedencia:tambo colorado,1,PROC,R3,4,KH0396,UR156,UR,Museo Regional de Ica,museo regional de ica,Tambo Colorado,TC-0142-02,5,0,0
+procedencia:tambo colorado,procedencia:tambo colorado,1,PROC,R3,4,KH0397,UR157,UR,Museo Regional de Ica,museo regional de ica,Tambo Colorado,TC-0143-02,10,1,0
+procedencia:tambo colorado,procedencia:tambo colorado,1,PROC,R3,4,KH0398,UR158,UR,Museo Regional de Ica,museo regional de ica,Tambo Colorado,TC-0141-02,24,0,1
+procedencia:tambo colorado,procedencia:tambo colorado,1,PROC,R3,4,KH0399,UR159,UR,Museo Regional de Ica,museo regional de ica,Tambo Colorado,TC-0024-02,5,0,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0379,UR139,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,00250-02,102,1,1
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0380,UR140,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,00270-02,38,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0382,UR142,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,0249-02,21,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0383,UR143,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,00252-02,22,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0391,UR151,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,01530-02,12,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0394,UR154,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,03987-02,20,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0395,UR155,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,03989-02,30,1,0
+procedencia:valle de ica hacienda callango ocucaje,procedencia:valle de ica hacienda callango ocucaje,1,PROC,R3,8,KH0402,UR162,UR,Museo Regional de Ica,museo regional de ica,Valle de Ica Hacienda Callango Ocucaje,03992-02,17,1,0

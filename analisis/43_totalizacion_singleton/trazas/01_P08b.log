@@ -1,0 +1,30 @@
+P08b v1.1 — 01_ejecutar_P08b.py 
+Python 3.13.14, numpy 2.3.5, pandas 2.3.3, numba 0.68.0; semilla 20261204; B = 10000
+§0.1 insumos:
+  maestro_quipus.csv: 39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0 OK
+  maestro_cuerdas.csv: 52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f OK
+  KH0696.xlsx: 2b051eb4ef2a7c1c918a200c94314ed3b42166ca5d5430fb5166f5ae1dbee81f OK
+  P08b_totalizacion_singleton_y_grupos.md: 19e5ee133f0ec880b7eeee2aeb30aab4424eb871c3a0b8145b54c89ce4e9598d OK
+  compuerta_P08b.json: 091495cf3fb5efb5b7d1d8edc8f93dc8e345a0b2f6cf2688f44a04256ab9313d OK
+  quipus_expuestos_P08b.csv: 286f438dd8404738c8812366f908d301ae1a8d44ff1a03aa18a5ffd9886804d2 OK
+§0.3 recompuerta: OK (todos los recuentos coinciden)
+  nulo M2: B = 10000 en 2.2 s
+  nulo M_grp: B = 10000 en 0.3 s
+  nulo M_sing: B = 10000 en 0.2 s
+  nulo M_sing_corpus: B = 10000 en 0.1 s
+  nulo M_grp_estr: B = 10000 en 0.3 s
+P08b.1 ...
+P08b.3 ...
+P08b.2 ...
+P08b.4 ...
+P08b.5 ...
+Holm m = 5:
+  P08b.1: p = 9.999e-05  p_Holm = 0.00049995  RECHAZA
+  P08b.2: p = 0.0847915  p_Holm = 0.169583  -
+  P08b.3: p = 0.0291971  p_Holm = 0.0875912  -
+  P08b.4: p = 0.256474  p_Holm = 0.256474  -
+  P08b.5: p = 0.00119988  p_Holm = 0.00479952  RECHAZA
+VEREDICTO §6: CONVENCION_DE_TOTALIZACION_SINGLETON_CONFIRMADA
+  etiquetas: {'P08b.1': 'TOTALIZACION_SINGLETON_REAL', 'P08b.3': 'SIN_EXCESO_MULTIGRUPO', 'P08b.2': 'SIN_DIRECCION_PREFERENTE', 'P08b.4': 'SIN_MARCAJE_DIFERENCIAL', 'P08b.5': 'QUIPUS_TOTALIZADORES_IDENTIFICADOS'}
+§5 mapa de convenciones ...
+Tiempo total: 7.2 s

@@ -1,0 +1,161 @@
+{
+  "protocolo": "P09 v1.1 — Anexo Post-Hoc Auditable",
+  "veredicto_congelado_script": "SIN_EVIDENCIA_MICROCODIFICACION_ADICIONAL",
+  "hallazgo_desviacion_P09_4_literal": {
+    "K": 54,
+    "T_literal": 0.10467,
+    "E_mc": 0.00055,
+    "p_literal": 0.0044,
+    "loro_min_cb": "gurton",
+    "loro_min_T": 0.0708,
+    "loro_todos_positivos": true,
+    "holm_con_P09_4_literal": {
+      "P09.4": 0.022,
+      "P09.2": 0.053596,
+      "P09.5": 0.31287,
+      "P09.3": 0.634736,
+      "P09.1": 0.634736
+    },
+    "nota": "El texto congelado de P09 §1 especifica promediar primero sobre estratos de dígitos dentro de cada quipu; el script hasheado promedió rangos globales por quipu (E=-0.0163, p=0.0307, Holm=0.1228). Con el estadístico literal, P09.4 alcanza p=0.0051, p_Holm=0.0255 y es estable bajo LORO."
+  },
+  "centrado_y_residuos": {
+    "tests": {
+      "P09.2": {
+        "K": 101,
+        "T_obs": -0.05704,
+        "E_mc": 0.0154,
+        "E_analit": 0.01535,
+        "T_minus_E": -0.07239,
+        "p_congelada": 0.013399,
+        "p_centrada": 0.0002,
+        "T_res_intra_estrato": -0.09206,
+        "p_res_intra_estrato": 0.0006
+      },
+      "P09.3": {
+        "K": 98,
+        "T_obs": 0.01965,
+        "E_mc": 0.00053,
+        "E_analit": 0.00061,
+        "T_minus_E": 0.01904,
+        "p_congelada": 0.233377,
+        "p_centrada": 0.250375,
+        "T_res_intra_estrato": 0.03018,
+        "p_res_intra_estrato": 0.238676
+      },
+      "P09.4": {
+        "K": 54,
+        "T_obs": 0.0828,
+        "E_mc": -0.01634,
+        "E_analit": -0.0159,
+        "T_minus_E": 0.0987,
+        "p_congelada": 0.030697,
+        "p_centrada": 0.005799,
+        "T_res_intra_estrato": 0.10398,
+        "p_res_intra_estrato": 0.0029
+      },
+      "P09.5": {
+        "K": 76,
+        "T_obs": 0.06334,
+        "E_mc": 0.0357,
+        "E_analit": 0.03565,
+        "T_minus_E": 0.0277,
+        "p_congelada": 0.10429,
+        "p_centrada": 0.205679,
+        "T_res_intra_estrato": 0.03487,
+        "p_res_intra_estrato": 0.286471
+      }
+    },
+    "holm_centrado": {
+      "P09.2": 0.001,
+      "P09.4": 0.023196,
+      "P09.5": 0.617037,
+      "P09.3": 0.617037,
+      "P09.1": 0.617037
+    }
+  },
+  "P09_2_descomposicion_mecanica_SL": {
+    "mas_firma_tipos": {
+      "K": 125,
+      "T_obs": -0.04471,
+      "E_mc": -0.04301,
+      "E_analit": -0.04307,
+      "T_minus_E": -0.00163,
+      "p_congelada": 0.421289,
+      "p_centrada": 0.853573,
+      "T_res_intra_estrato": 0.00192,
+      "p_res_intra_estrato": 0.933033
+    },
+    "composicion_exacta_SLE": {
+      "K": 109,
+      "T_obs": -0.04445,
+      "E_mc": -0.04915,
+      "E_analit": -0.04934,
+      "T_minus_E": 0.00489,
+      "p_congelada": 0.731134,
+      "p_centrada": 0.525237,
+      "T_res_intra_estrato": 0.01014,
+      "p_res_intra_estrato": 0.708146
+    },
+    "solo_cuerdas_tipo_unico": {
+      "K": 81,
+      "T_obs": -0.05346,
+      "E_mc": -0.05796,
+      "E_analit": -0.05817,
+      "T_minus_E": 0.00472,
+      "p_congelada": 0.668166,
+      "p_centrada": 0.658671,
+      "T_res_intra_estrato": -0.00636,
+      "p_res_intra_estrato": 0.845577
+    },
+    "desviacion_ntot_cuerdas": 114,
+    "desviacion_ntot_cambian_bin": 71
+  },
+  "P09_4_forense_intra_padre": {
+    "n_quipus": 27,
+    "n_padres": 79,
+    "n_subs": 289,
+    "n_arriba": 162,
+    "n_abajo": 127,
+    "mediana_valor_arriba": 9.5,
+    "mediana_valor_abajo": 4.0,
+    "delta_logv_medio_por_padre": 0.9449,
+    "frac_padres_positivos": 0.6709,
+    "frac_quipus_positivos": 0.7778,
+    "wilcoxon_padres_p": 1.3e-06,
+    "longitud_med_arriba_cm": 33.0,
+    "longitud_med_abajo_cm": 21.0,
+    "fe_padre_beta_sin_long": 0.9506,
+    "fe_padre_beta_control_long": 0.9504,
+    "pares_long_20pct_n_padres": 31,
+    "pares_long_20pct_delta_medio": 0.4964,
+    "pares_long_20pct_frac_pos": 0.6452,
+    "pares_long_20pct_wilcoxon_p": 0.04947,
+    "solo_positivos_n_padres": 75,
+    "solo_positivos_delta_medio": 0.9986,
+    "solo_positivos_frac_pos": 0.7067,
+    "sin_KH0382_KH0383_delta_medio": 0.7977,
+    "sin_KH0382_KH0383_wilcoxon_p": 0.000454,
+    "n_registradores": 9,
+    "n_museos": 13,
+    "mismo_color_padre_arriba": 0.2593,
+    "mismo_color_padre_abajo": 0.2598,
+    "abajo_entre_nudos_padre": 100
+  },
+  "D09_8_diccionario_fibras_okr": {
+    "fiber_dc": {
+      "A": "alpaca",
+      "L": "llama",
+      "CN": "cotton",
+      "W": "wool",
+      "V": "vegetal",
+      "CL": "camelid: llama or alpaca",
+      "CC": "cotton & camelid",
+      "CW": "cotton & wool",
+      "X": "indeterminable",
+      "H": "human hair",
+      "AH": "animal hair"
+    },
+    "nota": "En OKR fiber_dc, V = vegetal (no camélido), W = lana de oveja, H = pelo humano, CL = camélido, A = alpaca, L = llama, CC = algodón+camélido. Las 43 cuerdas sin nudos de KH0468 son fibra vegetal (V), no camélido."
+  },
+  "tiempo_s": 11.2
+}

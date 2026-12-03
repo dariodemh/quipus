@@ -1,0 +1,445 @@
+{
+  "version": "P07b v1.1 post-equipo-rojo",
+  "n_quipus": 689,
+  "n_elig_A": 513,
+  "n_elig_B": 367,
+  "n_arch_R1": 23,
+  "n_arch_R2": 88,
+  "n_arch_R3": 28,
+  "n_arch_LOTE": 111,
+  "n_arch_PROC": 28,
+  "n_arch_ALL": 139,
+  "n_unidades_archivo": 125,
+  "n_unidades_fusionadas": 14,
+  "n_pares_unidades_anidadas": 44,
+  "e1_khipudb_compared": 599,
+  "e1_khipudb_diff_inv": 4,
+  "e1_diferencias": [
+    {
+      "kh_id": "KH0015",
+      "kfg_id": "AS014",
+      "museo": "British Museum",
+      "n_inventario": "Am1907,0319.286",
+      "MUSEUM_NUM": ""
+    },
+    {
+      "kh_id": "KH0224",
+      "kfg_id": "AS206",
+      "museo": "Museum of Culture History, University of California, Los Angeles",
+      "n_inventario": null,
+      "MUSEUM_NUM": "None"
+    },
+    {
+      "kh_id": "KH0237",
+      "kfg_id": "UR001",
+      "museo": "Centro Mallqui, Leymebamba, Amazonas",
+      "n_inventario": "INC/LDC 108, LC1947.TEQ",
+      "MUSEUM_NUM": "\"INC/LDC 108, LC1947.TEQ\""
+    },
+    {
+      "kh_id": "KH0444",
+      "kfg_id": "UR206",
+      "museo": "Ethnologisches Museum, Berlin, Germany",
+      "n_inventario": "47114 C, c",
+      "MUSEUM_NUM": "\"47114 C, c\""
+    }
+  ],
+  "e5_museos": {
+    "museo de ica ica peru": {
+      "n_M": 6,
+      "n_ordinal": 6,
+      "frac": 1.0,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": [
+        "museo_consecutivo:KH0063+KH0068",
+        "museo_consecutivo:KH0064+KH0065+KH0066+KH0069"
+      ]
+    },
+    "museo larco": {
+      "n_M": 5,
+      "n_ordinal": 5,
+      "frac": 1.0,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": [
+        "museo_consecutivo:KH0275+KH0276+KH0277+KH0278+KH0279"
+      ]
+    },
+    "museo temple radicati": {
+      "n_M": 25,
+      "n_ordinal": 24,
+      "frac": 0.96,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": [
+        "museo_consecutivo:KH0322+KH0323+KH0324+KH0325+KH0326+KH0327+KH0328+KH0330"
+      ]
+    },
+    "o nunez del prado cuzco": {
+      "n_M": 11,
+      "n_ordinal": 11,
+      "frac": 1.0,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": [
+        "museo_consecutivo:KH0070+KH0071+KH0072+KH0073+KH0074+KH0075+KH0076+KH0079",
+        "museo_consecutivo:KH0077+KH0078"
+      ]
+    },
+    "owner percy dauelsberg arica chile": {
+      "n_M": 2,
+      "n_ordinal": 2,
+      "frac": 1.0,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": []
+    },
+    "puruchuco museum": {
+      "n_M": 21,
+      "n_ordinal": 19,
+      "frac": 0.9047619047619048,
+      "tope": 50,
+      "activa": true,
+      "lotes_R2_disueltos": [
+        "museo_consecutivo:KH0297+KH0298+KH0302+KH0303+KH0305+KH0314",
+        "museo_consecutivo:KH0299+KH0309+KH0312+KH0313+KH0316+KH0317+KH0319",
+        "museo_consecutivo:KH0307+KH0308",
+        "museo_consecutivo:KH0315+KH0318"
+      ]
+    }
+  },
+  "e5_pares_cambian_nivel": {
+    "A->INTER": 111,
+    "A->PROC": 33,
+    "B->INTER": 48,
+    "B->PROC": 25
+  },
+  "mA_LOTE": 233,
+  "mA_PROC": 1658,
+  "mA": 1891,
+  "mB_LOTE": 117,
+  "mB_PROC": 2120,
+  "mB": 2237,
+  "m_LOTE": 350,
+  "m_PROC": 3778,
+  "m_F2": 4128,
+  "inter_A": 44121,
+  "inter_B": 64923,
+  "w_LOTE": 5.0,
+  "w_PROC": 0.629433562731604,
+  "frac_alfa_LOTE": 0.42393410852713176,
+  "frac_nominal_LOTE_w5": 0.42393410852713176,
+  "thresholds": {
+    "0.0167": {
+      "alpha_F2": 0.016666666666666666,
+      "LOTE_rank1": 2.0187338501291987e-05,
+      "PROC_rank1": 2.5413176789874194e-06
+    },
+    "0.0250": {
+      "alpha_F2": 0.025,
+      "LOTE_rank1": 3.0281007751937984e-05,
+      "PROC_rank1": 3.811976518481129e-06
+    },
+    "0.0500": {
+      "alpha_F2": 0.05,
+      "LOTE_rank1": 6.056201550387597e-05,
+      "PROC_rank1": 7.623953036962258e-06
+    }
+  },
+  "B8_no_rechazables_N2": 4,
+  "B8_iteraciones": [
+    {
+      "iter": 1,
+      "m_F2": 4132,
+      "m_LOTE": 354,
+      "m_PROC": 3778,
+      "w_LOTE": 5.0,
+      "w_PROC": 0.625198517734251,
+      "n_no_rechazables": 4
+    },
+    {
+      "iter": 2,
+      "m_F2": 4128,
+      "m_LOTE": 350,
+      "m_PROC": 3778,
+      "w_LOTE": 5.0,
+      "w_PROC": 0.629433562731604,
+      "n_no_rechazables": 4
+    }
+  ],
+  "B8_no_rechazables_por_nivel": {
+    "LOTE": 4
+  },
+  "n_dup_filas": 8,
+  "n_dup_pares_unicos": 8,
+  "n_dup_por_regla": {
+    "D2_RAIZ_AS_SIN_SUFIJO": 6,
+    "D1_MISMO_AS_ID": 1,
+    "D5_DOBLE_REGISTRO_CONOCIDO": 1
+  },
+  "autoprueba_B2": [
+    {
+      "par": "KH0040~AS033",
+      "esperado": "MARCADO",
+      "regla": "D2_RAIZ_AS_SIN_SUFIJO"
+    },
+    {
+      "par": "KH0138~KH0139",
+      "esperado": "MARCADO",
+      "regla": "D1_MISMO_AS_ID"
+    },
+    {
+      "par": "UR053D~UR053E",
+      "esperado": "NO_MARCADO",
+      "regla": "—",
+      "proteccion": "UR_ID_DISTINTOS"
+    },
+    {
+      "par": "UR117A~UR117B",
+      "esperado": "NO_MARCADO",
+      "regla": "—",
+      "proteccion": "UR_ID_DISTINTOS"
+    },
+    {
+      "par": "AS063~AS063B",
+      "esperado": "NO_MARCADO",
+      "regla": "—",
+      "proteccion": "AS_ID_DISTINTOS"
+    }
+  ],
+  "n_visto_in_F2": 10,
+  "n_expuesto_in_F2": 13,
+  "n_ctrl_in_F2": 6,
+  "n_known_val_in_F2": 14,
+  "n_p_forzado_1": 24,
+  "R4_procedencias_grandes": {
+    "procedencia:pachacamac": {
+      "n_hipotesis_PROC": 2241,
+      "frac_m_PROC": 0.5931709899417681,
+      "n_miembros": 91
+    },
+    "procedencia:incahuasi": {
+      "n_hipotesis_PROC": 769,
+      "frac_m_PROC": 0.2035468501852832,
+      "n_miembros": 52
+    }
+  },
+  "alarmas_E3_gt8": [
+    {
+      "archivo": "museo_consecutivo:KH0653+KH0654+KH0655+KH0656+KH0657+KH0658+KH0659+KH0660",
+      "n": 11,
+      "museos": [
+        "Sitio arqueológico Huacones-Vilcahuasi"
+      ],
+      "inventarios": [
+        "KH0653:789",
+        "KH0654:788",
+        "KH0655:792",
+        "KH0656:785",
+        "KH0657:787",
+        "KH0658:791",
+        "KH0659:783",
+        "KH0660:790",
+        "KH0661:786",
+        "KH0662:784",
+        "KH0663:782"
+      ]
+    },
+    {
+      "archivo": "museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027",
+      "n": 10,
+      "museos": [
+        "University Museum, University of Pennsylvania"
+      ],
+      "inventarios": [
+        "KH0016:SA4035",
+        "KH0017:SA4032",
+        "KH0018:SA4029",
+        "KH0019:SA4034",
+        "KH0020:SA4033",
+        "KH0021:SA4034",
+        "KH0025:SA4036",
+        "KH0027:SA4030",
+        "KH0028:SA4030",
+        "KH0030:SA4031"
+      ]
+    }
+  ],
+  "controles_positivos": [
+    {
+      "pair": "UR118~UR119",
+      "kh_pair": "KH0358~KH0359",
+      "in_A": true,
+      "in_B": true,
+      "nr_N2_A": false,
+      "nivel": "LOTE",
+      "archivos": "museo_consecutivo:KH0358+KH0359+KH0365|procedencia:paracas"
+    },
+    {
+      "pair": "UR064~UR068",
+      "kh_pair": "KH0301~KH0305",
+      "in_A": false,
+      "in_B": false,
+      "nr_N2_A": false,
+      "nivel": "INTER_ARCHIVO",
+      "archivos": ""
+    },
+    {
+      "pair": "UR066~UR067",
+      "kh_pair": "KH0303~KH0304",
+      "in_A": true,
+      "in_B": false,
+      "nr_N2_A": false,
+      "nivel": "PROC",
+      "archivos": "procedencia:huaquerones"
+    },
+    {
+      "pair": "UR053B~UR053C",
+      "kh_pair": "KH0284~KH0285",
+      "in_A": true,
+      "in_B": false,
+      "nr_N2_A": false,
+      "nivel": "LOTE",
+      "archivos": "conjunto:UR053|museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287"
+    },
+    {
+      "pair": "UR006~UR009",
+      "kh_pair": "KH0242~KH0245",
+      "in_A": true,
+      "in_B": true,
+      "nr_N2_A": false,
+      "nivel": "PROC",
+      "archivos": "procedencia:leymebamba"
+    }
+  ],
+  "ablacion_B5": [
+    {
+      "mA_LOTE": 468,
+      "mA_PROC": 1971,
+      "mB_LOTE": 293,
+      "mB_PROC": 2153,
+      "mA": 2439,
+      "mB": 2446,
+      "m_F2": 4885,
+      "paso": "0 `archivos.py` (sin [E2], sin [E4], sin dedup.)",
+      "n_R2": 89,
+      "n_R3": 40
+    },
+    {
+      "mA_LOTE": 343,
+      "mA_PROC": 2027,
+      "mB_LOTE": 172,
+      "mB_PROC": 2212,
+      "mA": 2370,
+      "mB": 2384,
+      "m_F2": 4754,
+      "paso": "1 + [E2] números compuestos",
+      "n_R2": 93,
+      "n_R3": 40
+    },
+    {
+      "mA_LOTE": 343,
+      "mA_PROC": 1638,
+      "mB_LOTE": 172,
+      "mB_PROC": 2043,
+      "mA": 1981,
+      "mB": 2215,
+      "m_F2": 4196,
+      "paso": "2 + [E4] exclusiones R3 de v1.0",
+      "n_R2": 93,
+      "n_R3": 37
+    },
+    {
+      "mA_LOTE": 341,
+      "mA_PROC": 1638,
+      "mB_LOTE": 172,
+      "mB_PROC": 2043,
+      "mA": 1979,
+      "mB": 2215,
+      "m_F2": 4194,
+      "paso": "3 + deduplicación v1.0 (= E0 v1.0)",
+      "n_R2": 93,
+      "n_R3": 37
+    },
+    {
+      "mA_LOTE": 379,
+      "mA_PROC": 1627,
+      "mB_LOTE": 190,
+      "mB_PROC": 2041,
+      "mA": 2006,
+      "mB": 2231,
+      "m_F2": 4237,
+      "paso": "4 + R2 museo canónico (R2 rec.)",
+      "n_R2": 98,
+      "n_R3": 37
+    },
+    {
+      "mA_LOTE": 235,
+      "mA_PROC": 1663,
+      "mB_LOTE": 117,
+      "mB_PROC": 2069,
+      "mA": 1898,
+      "mB": 2186,
+      "m_F2": 4084,
+      "paso": "5 + [E5] inventario ordinal (B1)",
+      "n_R2": 88,
+      "n_R3": 37
+    },
+    {
+      "mA_LOTE": 235,
+      "mA_PROC": 1658,
+      "mB_LOTE": 117,
+      "mB_PROC": 2120,
+      "mA": 1893,
+      "mB": 2237,
+      "m_F2": 4130,
+      "paso": "6 + R3 v1.1 (B3: R3.6–R3.9, clave por componentes)",
+      "n_R2": 88,
+      "n_R3": 28
+    },
+    {
+      "mA_LOTE": 237,
+      "mA_PROC": 1658,
+      "mB_LOTE": 117,
+      "mB_PROC": 2120,
+      "mA": 1895,
+      "mB": 2237,
+      "m_F2": 4132,
+      "paso": "7 + deduplicación v1.1 (B2)",
+      "n_R2": 88,
+      "n_R3": 28
+    },
+    {
+      "paso": "8 + filtro de Tarone N2 (B8) = vinculante v1.1",
+      "mA_LOTE": 233,
+      "mA_PROC": 1658,
+      "mA": 1891,
+      "mB_LOTE": 117,
+      "mB_PROC": 2120,
+      "mB": 2237,
+      "m_F2": 4128,
+      "n_R2": 88,
+      "n_R3": 28
+    }
+  ],
+  "input_hashes": {
+    "analisis/36_corpus_maestro/maestro_quipus.csv": "39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0",
+    "analisis/36_corpus_maestro/maestro_cuerdas.csv": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+    "analisis/04_concordancias/resultados/pares_significativos.csv": "c293329951ba15861a9f53e72ddc578fe0ff04133fae0223905dee42f57fed6d",
+    "analisis/40_copias_plantilla/insumos/issue2_tabla_compartida_20261202.json": "0a711570bea3f05f0da36a5754a1169921e1da286122b3f5e9bf25c84b56a407",
+    "analisis/14_copias/pares_resumen.csv": "25c6ccafd3339a72f69c726940e20f786d64a598729445e004a5c7db5d0459e8",
+    "analisis/22_formularios/archivos.py": "cf6a6664111de8180d0b8a2789a423f4a06ad0b4abbc1e61e296af62e66f725a",
+    "analisis/22_formularios/formularios.csv": "73fcde2f63e8c74bac0e26c4c0e322071bdde2b90e44060d348cda9398cfb6e0",
+    "analisis/40_copias_plantilla/cohorte_A_resultados.csv": "132d6ab7b59beff3bc7a67796817549954b2133c92ff2ec1cef6d81d20a6debb",
+    "analisis/40_copias_plantilla/cohorte_B_resultados.csv": "f29732ab12237d5d55d9f236e480fe33b4f18a11de692a42d5c7f6d517a8fc9d",
+    "analisis/35_preregistros/P07_copias_plantilla.md": "ac13f52d8806e85bcc710839004f5c02a4601b8a5517d1b2eb36de8e9b9fa9a0",
+    "data/external/open-khipu-repository/data/khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
+  },
+  "output_hashes": {
+    "archivos_P07b.csv": "dff878347a06df755ca028d9feb4576519d8767f2352424b542170275345edc6",
+    "pares_P07b.csv": "29d4c10581eb93ccdf6056ff829d60fa4be71213446a3eecb824ba74fc57792d",
+    "duplicados_excluidos_P07b.csv": "ded5ea2815a09de9b3ea994ede771cc1370e01bb9c6b3f78443c26d9d75ac8e4",
+    "pares_no_rechazables_N2_P07b.csv": "5fc6a03af94b5157319d31e0abfe2854b2ff09d889fa8547680fc331818daf35"
+  }
+}

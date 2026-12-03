@@ -1,0 +1,6365 @@
+{
+  "preregistro": "P08b v1.1",
+  "semilla": 20261204,
+  "B": 10000,
+  "entorno": {
+    "python": "3.13.14",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "numba": "0.68.0"
+  },
+  "insumos": {
+    "36_corpus_maestro/maestro_quipus.csv": {
+      "sha256": "39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0",
+      "coincide": true
+    },
+    "36_corpus_maestro/maestro_cuerdas.csv": {
+      "sha256": "52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f",
+      "coincide": true
+    },
+    "41_auditoria_equal_sums/insumos/KH0696.xlsx": {
+      "sha256": "2b051eb4ef2a7c1c918a200c94314ed3b42166ca5d5430fb5166f5ae1dbee81f",
+      "coincide": true
+    },
+    "35_preregistros/P08b_totalizacion_singleton_y_grupos.md": {
+      "sha256": "19e5ee133f0ec880b7eeee2aeb30aab4424eb871c3a0b8145b54c89ce4e9598d",
+      "coincide": true
+    },
+    "43_totalizacion_singleton/compuerta_P08b.json": {
+      "sha256": "091495cf3fb5efb5b7d1d8edc8f93dc8e345a0b2f6cf2688f44a04256ab9313d",
+      "coincide": true
+    },
+    "43_totalizacion_singleton/quipus_expuestos_P08b.csv": {
+      "sha256": "286f438dd8404738c8812366f908d301ae1a8d44ff1a03aa18a5ffd9886804d2",
+      "coincide": true
+    }
+  },
+  "recompuerta": {
+    "diferencias": [],
+    "recuentos": {
+      "B7_duplicados_kh_orden_primarios": 0,
+      "B7_grupo": {
+        "quipus_con_colgantes_primarios": 689,
+        "quipus_sin_colgantes_primarios": 0,
+        "solo_0": 88,
+        "solo_ge1": 1,
+        "mezcla_0_y_ge1": 596,
+        "todo_nulo": 4,
+        "quipus_con_algun_grupo_nulo": 6,
+        "cuerdas_primarias_grupo_nulo": 247,
+        "cuerdas_primarias_grupo_no_entero": 0
+      },
+      "recuentos": {
+        "rachas_singleton_total": 5686,
+        "quipus_con_rachas_singleton": 348,
+        "singletons_valor_no_entero_o_nulo_R8": 0,
+        "elegibles_corpus": 379,
+        "quipus_con_elegibles_corpus": 141,
+        "elegibles_motivadores": {
+          "AS006": 6,
+          "KH0277": 4,
+          "KH0482": 4,
+          "KH0696": 0
+        },
+        "N_conf": 365,
+        "Q_conf": 138,
+        "N_conf_por_J_v_B2c": {
+          "J_v<=1": 27,
+          "J_v==2": 13,
+          "J_v==3": 14,
+          "J_v>=4": 311
+        },
+        "fraccion_N_conf_informativa_M_grp_R2": 0.926,
+        "N_conf_informativos_M_grp_J_v_ge2": 338,
+        "N_conf_solo_izquierda": 83,
+        "N_conf_solo_derecha": 78,
+        "N_both_P08b2": 204,
+        "Q_both_P08b2": 61,
+        "N_ge20_P08b3": 305,
+        "Q_ge20_P08b3": 118,
+        "quipus_con_ge2_elegibles": 58,
+        "quipus_con_ge2_elegibles_y_J_v_ge4_K_P08b5": 48,
+        "elegibles_en_K_P08b5": 263,
+        "elegibles_sin_color_base": 3,
+        "elegibles_held_out": 1,
+        "quipus_held_out_con_elegibles": 1,
+        "KH0696_en_maestro": false,
+        "quipus_rachas_ge90pct_singleton_R10": 58
+      },
+      "cobertura_columnas_primarios": {
+        "color_base": 0.9707,
+        "union": 0.9673,
+        "largo": 0.9851,
+        "region": 0.9594,
+        "museo": 0.9971,
+        "created_by": 0.9202
+      },
+      "B9_expuestos": {
+        "n_quipus": 17,
+        "elegibles_conf_en_expuestos": 30,
+        "quipus_expuestos_con_elegibles": 9
+      }
+    }
+  },
+  "holm": [
+    {
+      "test": "P08b.1",
+      "p": 9.999000099990002e-05,
+      "p_holm": 0.0004999500049995,
+      "rechaza": true
+    },
+    {
+      "test": "P08b.2",
+      "p": 0.0847915208479152,
+      "p_holm": 0.1695830416958304,
+      "rechaza": false
+    },
+    {
+      "test": "P08b.3",
+      "p": 0.029197080291970802,
+      "p_holm": 0.08759124087591241,
+      "rechaza": false
+    },
+    {
+      "test": "P08b.4",
+      "p": 0.25647435256474355,
+      "p_holm": 0.25647435256474355,
+      "rechaza": false
+    },
+    {
+      "test": "P08b.5",
+      "p": 0.0011998800119988001,
+      "p_holm": 0.0047995200479952005,
+      "rechaza": true
+    }
+  ],
+  "etiquetas": {
+    "P08b.1": "TOTALIZACION_SINGLETON_REAL",
+    "P08b.3": "SIN_EXCESO_MULTIGRUPO",
+    "P08b.2": "SIN_DIRECCION_PREFERENTE",
+    "P08b.4": "SIN_MARCAJE_DIFERENCIAL",
+    "P08b.5": "QUIPUS_TOTALIZADORES_IDENTIFICADOS"
+  },
+  "nodos": {
+    "P08b.1": "2a",
+    "P08b.3": "3c"
+  },
+  "veredicto_global": "CONVENCION_DE_TOTALIZACION_SINGLETON_CONFIRMADA",
+  "held_out_4_1": [
+    {
+      "kh_id": "KH0648",
+      "cuerda": "p1",
+      "orden": 0,
+      "valor": 56,
+      "S_izq": null,
+      "S_der": 47,
+      "H_izq": false,
+      "H_der": false,
+      "H": false,
+      "H3": false,
+      "km": 0
+    }
+  ],
+  "motivadores_4_3": {
+    "AS006": {
+      "N_elegibles": 6,
+      "T1": 4,
+      "H3": 0,
+      "p_M2": 9.999000099990002e-05,
+      "p_M_grp": 0.025,
+      "n_ord": 720,
+      "singletons": [
+        {
+          "kh_id": "AS006",
+          "cuerda": "p7",
+          "orden": 6,
+          "valor": 105,
+          "S_izq": 105,
+          "S_der": 120,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "AS006",
+          "cuerda": "p14",
+          "orden": 17,
+          "valor": 120,
+          "S_izq": 120,
+          "S_der": 118,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "AS006",
+          "cuerda": "p21",
+          "orden": 35,
+          "valor": 127,
+          "S_izq": 118,
+          "S_der": 138,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        },
+        {
+          "kh_id": "AS006",
+          "cuerda": "p28",
+          "orden": 53,
+          "valor": 138,
+          "S_izq": 138,
+          "S_der": 140,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "AS006",
+          "cuerda": "p35",
+          "orden": 72,
+          "valor": 140,
+          "S_izq": 140,
+          "S_der": 102,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "AS006",
+          "cuerda": "p42",
+          "orden": 88,
+          "valor": 93,
+          "S_izq": 102,
+          "S_der": null,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        }
+      ]
+    },
+    "KH0277": {
+      "N_elegibles": 4,
+      "T1": 2,
+      "H3": 0,
+      "p_M2": 0.011898810118988102,
+      "p_M_grp": 0.2,
+      "n_ord": 20,
+      "singletons": [
+        {
+          "kh_id": "KH0277",
+          "cuerda": "p7",
+          "orden": 6,
+          "valor": 60,
+          "S_izq": 60,
+          "S_der": null,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "KH0277",
+          "cuerda": "p19",
+          "orden": 18,
+          "valor": 13,
+          "S_izq": 100,
+          "S_der": 100,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        },
+        {
+          "kh_id": "KH0277",
+          "cuerda": "p30",
+          "orden": 29,
+          "valor": 100,
+          "S_izq": 100,
+          "S_der": 100,
+          "H_izq": true,
+          "H_der": true,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "KH0277",
+          "cuerda": "p41",
+          "orden": 40,
+          "valor": 120,
+          "S_izq": 100,
+          "S_der": 112,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        }
+      ]
+    },
+    "KH0482": {
+      "N_elegibles": 4,
+      "T1": 1,
+      "H3": 0,
+      "p_M2": 0.0168983101689831,
+      "p_M_grp": 0.5,
+      "n_ord": 24,
+      "singletons": [
+        {
+          "kh_id": "KH0482",
+          "cuerda": "p1",
+          "orden": 0,
+          "valor": 283,
+          "S_izq": null,
+          "S_der": 211,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        },
+        {
+          "kh_id": "KH0482",
+          "cuerda": "p8",
+          "orden": 7,
+          "valor": 290,
+          "S_izq": 211,
+          "S_der": 299,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        },
+        {
+          "kh_id": "KH0482",
+          "cuerda": "p25",
+          "orden": 24,
+          "valor": 288,
+          "S_izq": 288,
+          "S_der": 306,
+          "H_izq": true,
+          "H_der": false,
+          "H": true,
+          "H3": false,
+          "km": 1
+        },
+        {
+          "kh_id": "KH0482",
+          "cuerda": "p34",
+          "orden": 33,
+          "valor": 316,
+          "S_izq": 306,
+          "S_der": null,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": false,
+          "km": 0
+        }
+      ]
+    },
+    "KH0696": {
+      "N_elegibles": 1,
+      "T1": 0,
+      "H3": 1,
+      "p_M2": 1.0,
+      "p_M_grp": 1.0,
+      "n_ord": 24,
+      "singletons": [
+        {
+          "kh_id": "KH0696",
+          "cuerda": "p32",
+          "orden": 32,
+          "valor": 149,
+          "S_izq": 44,
+          "S_der": 230,
+          "H_izq": false,
+          "H_der": false,
+          "H": false,
+          "H3": true,
+          "km": 4
+        }
+      ]
+    }
+  },
+  "mapa_5": {
+    "global": {
+      "quipus": 689,
+      "T": {
+        "candidatos": 174,
+        "instancias": 53,
+        "quipus": 15,
+        "E_M2": 4.308,
+        "razon": 12.303
+      },
+      "singleton": {
+        "candidatos": 379,
+        "instancias": 74,
+        "quipus": 30,
+        "E_M2": 5.669,
+        "razon": 13.054
+      },
+      "singleton_H3": {
+        "candidatos": 379,
+        "instancias": 8,
+        "quipus": 7,
+        "E_M2": 1.734,
+        "razon": 4.614
+      },
+      "borde": {
+        "candidatos": 4521,
+        "instancias": 45,
+        "quipus": 39,
+        "E_M2": 48.151,
+        "razon": 0.935,
+        "cabecera": 24,
+        "pie": 21
+      }
+    },
+    "sin_R10": {
+      "quipus": 631,
+      "T": {
+        "candidatos": 174,
+        "instancias": 53,
+        "quipus": 15,
+        "E_M2": 4.308,
+        "razon": 12.303
+      },
+      "singleton": {
+        "candidatos": 372,
+        "instancias": 74,
+        "quipus": 30,
+        "E_M2": 5.668,
+        "razon": 13.056
+      },
+      "singleton_H3": {
+        "candidatos": 372,
+        "instancias": 8,
+        "quipus": 7,
+        "E_M2": 1.734,
+        "razon": 4.614
+      },
+      "borde": {
+        "candidatos": 4510,
+        "instancias": 45,
+        "quipus": 39,
+        "E_M2": 48.151,
+        "razon": 0.935,
+        "cabecera": 24,
+        "pie": 21
+      }
+    },
+    "solo_R10": {
+      "quipus": 58,
+      "T": {
+        "candidatos": 0,
+        "instancias": 0,
+        "quipus": 0,
+        "E_M2": 0.0,
+        "razon": null
+      },
+      "singleton": {
+        "candidatos": 7,
+        "instancias": 0,
+        "quipus": 0,
+        "E_M2": 0.001,
+        "razon": 0.0
+      },
+      "singleton_H3": {
+        "candidatos": 7,
+        "instancias": 0,
+        "quipus": 0,
+        "E_M2": 0.0,
+        "razon": null
+      },
+      "borde": {
+        "candidatos": 11,
+        "instancias": 0,
+        "quipus": 0,
+        "E_M2": 0.0,
+        "razon": null,
+        "cabecera": 0,
+        "pie": 0
+      }
+    },
+    "sin_motivadores_ni_expuestos": {
+      "quipus": 669,
+      "T": {
+        "candidatos": 156,
+        "instancias": 48,
+        "quipus": 12,
+        "E_M2": 2.564,
+        "razon": 18.721
+      },
+      "singleton": {
+        "candidatos": 335,
+        "instancias": 58,
+        "quipus": 21,
+        "E_M2": 3.22,
+        "razon": 18.011
+      },
+      "singleton_H3": {
+        "candidatos": 335,
+        "instancias": 8,
+        "quipus": 7,
+        "E_M2": 1.552,
+        "razon": 5.156
+      },
+      "borde": {
+        "candidatos": 4219,
+        "instancias": 41,
+        "quipus": 37,
+        "E_M2": 40.894,
+        "razon": 1.003,
+        "cabecera": 23,
+        "pie": 18
+      }
+    },
+    "por_region": {
+      "Central Coast, Peru": {
+        "quipus": 27,
+        "T": {
+          "candidatos": 15,
+          "instancias": 3,
+          "quipus": 2,
+          "E_M2": 0.256,
+          "razon": 11.719
+        },
+        "singleton": {
+          "candidatos": 22,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.064,
+          "razon": 15.674
+        },
+        "singleton_H3": {
+          "candidatos": 22,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.055,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 240,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 1.208,
+          "razon": 1.656,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "Chachapoyas": {
+        "quipus": 22,
+        "T": {
+          "candidatos": 12,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.171,
+          "razon": 5.848
+        },
+        "singleton": {
+          "candidatos": 10,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.095,
+          "razon": 10.482
+        },
+        "singleton_H3": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.038,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 271,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 2.774,
+          "razon": 0.36,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Huacho": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 21,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.489,
+          "razon": 2.045,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Inka, Late Horizon": {
+        "quipus": 19,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 39,
+          "instancias": 8,
+          "quipus": 5,
+          "E_M2": 0.134,
+          "razon": 59.791
+        },
+        "singleton_H3": {
+          "candidatos": 39,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.108,
+          "razon": 9.259
+        },
+        "borde": {
+          "candidatos": 203,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 3.813,
+          "razon": 0.525,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "Inka, Playa Miller": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Nazca": {
+        "quipus": 6,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.007,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 23,
+          "instancias": 3,
+          "quipus": 2,
+          "E_M2": 1.441,
+          "razon": 2.082,
+          "cabecera": 2,
+          "pie": 1
+        }
+      },
+      "North-Central Coast, Peru": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.002,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 42,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Puruchuco": {
+        "quipus": 24,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.004,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 141,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.652,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "SIN_DATO": {
+        "quipus": 28,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.006,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 131,
+          "instancias": 3,
+          "quipus": 2,
+          "E_M2": 3.822,
+          "razon": 0.785,
+          "cabecera": 1,
+          "pie": 2
+        }
+      },
+      "South Coast": {
+        "quipus": 11,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "South Coast, Peru": {
+        "quipus": 19,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 3,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.07,
+          "razon": 14.368
+        },
+        "singleton_H3": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.005,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 229,
+          "instancias": 4,
+          "quipus": 2,
+          "E_M2": 3.007,
+          "razon": 1.33,
+          "cabecera": 0,
+          "pie": 4
+        }
+      },
+      "Unknown": {
+        "quipus": 526,
+        "T": {
+          "candidatos": 147,
+          "instancias": 49,
+          "quipus": 12,
+          "E_M2": 3.881,
+          "razon": 12.626
+        },
+        "singleton": {
+          "candidatos": 293,
+          "instancias": 63,
+          "quipus": 22,
+          "E_M2": 5.293,
+          "razon": 11.904
+        },
+        "singleton_H3": {
+          "candidatos": 293,
+          "instancias": 7,
+          "quipus": 6,
+          "E_M2": 1.519,
+          "razon": 4.609
+        },
+        "borde": {
+          "candidatos": 3199,
+          "instancias": 29,
+          "quipus": 27,
+          "E_M2": 30.945,
+          "razon": 0.937,
+          "cabecera": 17,
+          "pie": 12
+        }
+      },
+      "near Lima": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "unknown": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      }
+    },
+    "por_museo": {
+      "American Museum of Natural History, NY": {
+        "quipus": 33,
+        "T": {
+          "candidatos": 25,
+          "instancias": 10,
+          "quipus": 3,
+          "E_M2": 0.218,
+          "razon": 45.872
+        },
+        "singleton": {
+          "candidatos": 26,
+          "instancias": 13,
+          "quipus": 3,
+          "E_M2": 0.202,
+          "razon": 64.229
+        },
+        "singleton_H3": {
+          "candidatos": 26,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.049,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 94,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "Banco Central de la Reserva": {
+        "quipus": 5,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Banco Central de la Reserva del Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "British Museum": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Brooklyn Museum": {
+        "quipus": 5,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Centro Mallqui, Leymebamba, Amazonas": {
+        "quipus": 22,
+        "T": {
+          "candidatos": 12,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.171,
+          "razon": 5.848
+        },
+        "singleton": {
+          "candidatos": 10,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.095,
+          "razon": 10.482
+        },
+        "singleton_H3": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.038,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 271,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 2.774,
+          "razon": 0.36,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Dallas Museum of Art": {
+        "quipus": 19,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 39,
+          "instancias": 8,
+          "quipus": 5,
+          "E_M2": 0.134,
+          "razon": 59.791
+        },
+        "singleton_H3": {
+          "candidatos": 39,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.108,
+          "razon": 9.259
+        },
+        "borde": {
+          "candidatos": 203,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 3.813,
+          "razon": 0.525,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "Dumbarton Oaks": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 51,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 3.152,
+          "razon": 0.635,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "Ethnologisches Museum": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Ethnologisches Museum, Berlin, Germany": {
+        "quipus": 58,
+        "T": {
+          "candidatos": 19,
+          "instancias": 4,
+          "quipus": 3,
+          "E_M2": 0.484,
+          "razon": 8.264
+        },
+        "singleton": {
+          "candidatos": 36,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 0.297,
+          "razon": 6.739
+        },
+        "singleton_H3": {
+          "candidatos": 36,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.173,
+          "razon": 5.764
+        },
+        "borde": {
+          "candidatos": 555,
+          "instancias": 6,
+          "quipus": 4,
+          "E_M2": 4.493,
+          "razon": 1.335,
+          "cabecera": 2,
+          "pie": 4
+        }
+      },
+      "Field Museum of Natural History, Chicago, IL": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Hood Museum of Art, Dartmouth College, Hanover, New Hampshire": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 1,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 0.037,
+          "razon": 54.645
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.026,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 7,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Joslyn Art Museum, Omaha, Nebraska": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 13,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Landesmuseum Hannover": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 21,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.489,
+          "razon": 2.045,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Linden Museum, Stuttgart, Germany": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 42,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.484,
+          "razon": 2.066,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Lippisches Landesmuseum Detmold": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.007,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 22,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Logan Museum, Beloit College, Beloit, Wisconsin, USA": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 21,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Lowe Art Museum, University of Miami": {
+        "quipus": 6,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Lowie Museum, University of California, Berkeley": {
+        "quipus": 5,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 20,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Musee Quai Branly": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Musee Quai Branly, Paris, France": {
+        "quipus": 6,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.026,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 65,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.383,
+          "razon": 2.611,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "Musee d Ethnographie, Geneva, Switzerland": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Musee de l Homme, Paris, France": {
+        "quipus": 9,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 82,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 1.489,
+          "razon": 1.343,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "Museo Amano": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 16,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Amano, Lima, Peru": {
+        "quipus": 4,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 41,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.481,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Arqueologico San Miguel de Azapa (MASMA), Arica, Chile": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 12,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Central - Banco Central de Reserva": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 24,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Chileno de Arte Precolombino": {
+        "quipus": 8,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 31,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador, Quito, Ecuador": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Larco": {
+        "quipus": 5,
+        "T": {
+          "candidatos": 5,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 1.13,
+          "razon": 1.77
+        },
+        "singleton": {
+          "candidatos": 9,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 0.71,
+          "razon": 2.817
+        },
+        "singleton_H3": {
+          "candidatos": 9,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.033,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 71,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 2.171,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nac., Pueblo Libre": {
+        "quipus": 14,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.125,
+          "razon": 8.0
+        },
+        "borde": {
+          "candidatos": 99,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.651,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacion de Arqueologia, Anthropologia e Historia del Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Arqueologia, Anthropologia e Histora del Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 13,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Arqueologia, Anthropologia e Historia del Peru": {
+        "quipus": 6,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 15,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.032,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 15,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 51,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Arqueologia, Antropologia e Historia Nacional del Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 9,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Arqueologia, Antropologia e Historia del Peru": {
+        "quipus": 5,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 7,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.168,
+          "razon": 5.952
+        },
+        "singleton_H3": {
+          "candidatos": 7,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.013,
+          "razon": 77.519
+        },
+        "borde": {
+          "candidatos": 16,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "Museo Nacional de Arqueología, Antropología e Historia de Perú": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 17,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.353,
+          "razon": 2.833,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Arqueología, Antropología e Historia del Perú": {
+        "quipus": 21,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.04,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 65,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.67,
+          "razon": 1.493,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "Museo Nacional de Arqueología, Antropología, e Historia del Perú": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.057,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.128,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 23,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional de Historia, Archaeología y Antropología de Perú": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Nacional, Lima, Peru": {
+        "quipus": 8,
+        "T": {
+          "candidatos": 16,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.175,
+          "razon": 34.286
+        },
+        "singleton": {
+          "candidatos": 19,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.208,
+          "razon": 28.818
+        },
+        "singleton_H3": {
+          "candidatos": 19,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.151,
+          "razon": 6.605
+        },
+        "borde": {
+          "candidatos": 52,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Oro, Fundaci195179n Miguel Mujica Gallo": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Regional de Ica": {
+        "quipus": 23,
+        "T": {
+          "candidatos": 18,
+          "instancias": 15,
+          "quipus": 1,
+          "E_M2": 0.911,
+          "razon": 16.465
+        },
+        "singleton": {
+          "candidatos": 30,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.086,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 30,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.052,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 86,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.497,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo Temple Radicati": {
+        "quipus": 28,
+        "T": {
+          "candidatos": 9,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.453,
+          "razon": 2.208
+        },
+        "singleton": {
+          "candidatos": 14,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.285,
+          "razon": 3.514
+        },
+        "singleton_H3": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.124,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 145,
+          "instancias": 4,
+          "quipus": 4,
+          "E_M2": 3.742,
+          "razon": 1.069,
+          "cabecera": 2,
+          "pie": 2
+        }
+      },
+      "Museo de América, Madrid, Spain": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 8,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museo de Ica, Ica, Peru": {
+        "quipus": 6,
+        "T": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 69,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.668,
+          "razon": 1.497,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Museo de Sitio de Pachacamac": {
+        "quipus": 32,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 153,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.315,
+          "razon": 0.76,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Museo de la Nacion, Lima, Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.052,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.074,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 11,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "Museum Fur Volkerkunde, Hamburg, Germany": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum Fur Volkerkunde, Munich, W. Germany": {
+        "quipus": 17,
+        "T": {
+          "candidatos": 8,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.29,
+          "razon": 20.69
+        },
+        "singleton": {
+          "candidatos": 13,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.287,
+          "razon": 20.884
+        },
+        "singleton_H3": {
+          "candidatos": 13,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.096,
+          "razon": 10.438
+        },
+        "borde": {
+          "candidatos": 124,
+          "instancias": 4,
+          "quipus": 3,
+          "E_M2": 2.107,
+          "razon": 1.898,
+          "cabecera": 2,
+          "pie": 2
+        }
+      },
+      "Museum Voor Land-en Volkenkunde, Rotterdam, Holland": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 12,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum am Rothenbaum, Kulturen und Kunste der Welt (MARKK), Hamburg. Formerly Museum fur Volkerkunde": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum der Kulturen (Basel)": {
+        "quipus": 11,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum fur Volkerkunde, Leipzig": {
+        "quipus": 4,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.012,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 20,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum fur Volkerkunde, Vienna": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum für Völkerkunde, Berlin": {
+        "quipus": 96,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 22,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 1.021,
+          "razon": 1.958
+        },
+        "singleton_H3": {
+          "candidatos": 22,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.02,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 660,
+          "instancias": 5,
+          "quipus": 4,
+          "E_M2": 4.472,
+          "razon": 1.118,
+          "cabecera": 4,
+          "pie": 1
+        }
+      },
+      "Museum of Culture History, University of California, Los Angeles": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum of Science, Buffalo, New York": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 32,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Museum of Worldculture, Goteborg, Sweden": {
+        "quipus": 20,
+        "T": {
+          "candidatos": 25,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.182,
+          "razon": 0.0
+        },
+        "singleton": {
+          "candidatos": 27,
+          "instancias": 10,
+          "quipus": 2,
+          "E_M2": 0.048,
+          "razon": 206.612
+        },
+        "singleton_H3": {
+          "candidatos": 27,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.02,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 144,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 2.173,
+          "razon": 0.92,
+          "cabecera": 2,
+          "pie": 0
+        }
+      },
+      "Museum of the American Indian, Heye Foundation": {
+        "quipus": 7,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 21,
+          "instancias": 12,
+          "quipus": 6,
+          "E_M2": 1.471,
+          "razon": 8.157
+        },
+        "singleton_H3": {
+          "candidatos": 21,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.134,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 47,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 1.463,
+          "razon": 1.367,
+          "cabecera": 0,
+          "pie": 2
+        }
+      },
+      "N195161prstkovo Museum, Prague": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "National Museum, Smithsonian, Washington, D.C.": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 18,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Niedersächsische Landesmuseum, Hanover, West Germany": {
+        "quipus": 4,
+        "T": {
+          "candidatos": 3,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.109,
+          "razon": 9.174
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.009,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.06,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 23,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "O. Nunez del Prado, Cuzco": {
+        "quipus": 11,
+        "T": {
+          "candidatos": 23,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.185,
+          "razon": 32.432
+        },
+        "singleton": {
+          "candidatos": 23,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.22,
+          "razon": 27.273
+        },
+        "singleton_H3": {
+          "candidatos": 23,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 0.241,
+          "razon": 8.295
+        },
+        "borde": {
+          "candidatos": 57,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.646,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "On loan to Ica Museum": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Peabody Museum, Harvard University": {
+        "quipus": 13,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 138,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 2.536,
+          "razon": 0.789,
+          "cabecera": 0,
+          "pie": 2
+        }
+      },
+      "Phoebe Hearst Museum of Anthropology": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 7,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Pitt Rivers Museum, University of Oxford": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 46,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "Private Collection: Anna Maria Soldi": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Projecto Arqueologico Incahuasi": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Projecto Incahuasi": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Proyecto Inahuasi": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Proyecto Incahausi": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Proyecto Incahuasi": {
+        "quipus": 48,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.031,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 80,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.477,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Puruchuco Museum": {
+        "quipus": 23,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.004,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.001,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 137,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.652,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Rijksmuseum fur Volkerkunde, Leiden, Holland": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Royal Ontario Museum, Toronto": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 6,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "SIN_DATO": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Sitio arqueológico Huacones-Vilcahuasi": {
+        "quipus": 11,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "The British Museum": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 16,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Universidad de San Martin de Porres": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "University Museum, University of Pennsylvania": {
+        "quipus": 14,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.005,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.01,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 44,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.0,
+          "razon": 1.0,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "University of St Andrews": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Unknown": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 5,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.045,
+          "razon": 22.422
+        },
+        "singleton_H3": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.026,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 15,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Valle de Ica Hacienda Callango Ocucaje": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 3,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "Weltkulturenmuseum, Frankfurt, Germany": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.004,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 2,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 14,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "owner Ana Maria Soldi, Lima, Peru": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 17,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "owner Leo J. Harris, St. Paul, Minnesota": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "owner Percy Dauelsberg, Arica, Chile": {
+        "quipus": 2,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 4,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.074,
+          "razon": 13.441
+        },
+        "singleton_H3": {
+          "candidatos": 4,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.029,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 241,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      }
+    },
+    "por_created_by": {
+      "Chandra": {
+        "quipus": 1,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 7,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.328,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "SIN_DATO": {
+        "quipus": 55,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 69,
+          "instancias": 20,
+          "quipus": 11,
+          "E_M2": 1.617,
+          "razon": 12.371
+        },
+        "singleton_H3": {
+          "candidatos": 69,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.242,
+          "razon": 4.125
+        },
+        "borde": {
+          "candidatos": 443,
+          "instancias": 7,
+          "quipus": 6,
+          "E_M2": 7.249,
+          "razon": 0.966,
+          "cabecera": 3,
+          "pie": 4
+        }
+      },
+      "ascher_databook": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "cbrezine": {
+        "quipus": 61,
+        "T": {
+          "candidatos": 9,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.453,
+          "razon": 2.208
+        },
+        "singleton": {
+          "candidatos": 26,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 0.313,
+          "razon": 6.392
+        },
+        "singleton_H3": {
+          "candidatos": 26,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.04,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 350,
+          "instancias": 4,
+          "quipus": 3,
+          "E_M2": 4.27,
+          "razon": 0.937,
+          "cabecera": 3,
+          "pie": 1
+        }
+      },
+      "chandra": {
+        "quipus": 13,
+        "T": {
+          "candidatos": 17,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.164,
+          "razon": 0.0
+        },
+        "singleton": {
+          "candidatos": 19,
+          "instancias": 6,
+          "quipus": 1,
+          "E_M2": 0.038,
+          "razon": 157.48
+        },
+        "singleton_H3": {
+          "candidatos": 19,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.018,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 101,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 1.324,
+          "razon": 0.755,
+          "cabecera": 1,
+          "pie": 0
+        }
+      },
+      "eric": {
+        "quipus": 47,
+        "T": {
+          "candidatos": 45,
+          "instancias": 21,
+          "quipus": 2,
+          "E_M2": 1.096,
+          "razon": 19.161
+        },
+        "singleton": {
+          "candidatos": 61,
+          "instancias": 7,
+          "quipus": 2,
+          "E_M2": 0.403,
+          "razon": 17.383
+        },
+        "singleton_H3": {
+          "candidatos": 61,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 0.393,
+          "razon": 5.09
+        },
+        "borde": {
+          "candidatos": 249,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 2.018,
+          "razon": 0.991,
+          "cabecera": 2,
+          "pie": 0
+        }
+      },
+      "gurton": {
+        "quipus": 118,
+        "T": {
+          "candidatos": 32,
+          "instancias": 8,
+          "quipus": 5,
+          "E_M2": 0.623,
+          "razon": 12.841
+        },
+        "singleton": {
+          "candidatos": 58,
+          "instancias": 8,
+          "quipus": 4,
+          "E_M2": 0.487,
+          "razon": 16.43
+        },
+        "singleton_H3": {
+          "candidatos": 58,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.206,
+          "razon": 4.854
+        },
+        "borde": {
+          "candidatos": 825,
+          "instancias": 10,
+          "quipus": 8,
+          "E_M2": 8.191,
+          "razon": 1.221,
+          "cabecera": 4,
+          "pie": 6
+        }
+      },
+      "huacones_jpg": {
+        "quipus": 11,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 10,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "jclindaniel": {
+        "quipus": 37,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 5,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.03,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 5,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.125,
+          "razon": 8.0
+        },
+        "borde": {
+          "candidatos": 171,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 1.128,
+          "razon": 0.0,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "julia": {
+        "quipus": 59,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 30,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.303,
+          "razon": 3.299
+        },
+        "singleton_H3": {
+          "candidatos": 30,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.141,
+          "razon": 7.092
+        },
+        "borde": {
+          "candidatos": 187,
+          "instancias": 2,
+          "quipus": 2,
+          "E_M2": 1.353,
+          "razon": 1.478,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "katie": {
+        "quipus": 147,
+        "T": {
+          "candidatos": 30,
+          "instancias": 9,
+          "quipus": 4,
+          "E_M2": 0.359,
+          "razon": 25.07
+        },
+        "singleton": {
+          "candidatos": 49,
+          "instancias": 12,
+          "quipus": 5,
+          "E_M2": 1.217,
+          "razon": 9.857
+        },
+        "singleton_H3": {
+          "candidatos": 49,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.175,
+          "razon": 0.0
+        },
+        "borde": {
+          "candidatos": 1311,
+          "instancias": 7,
+          "quipus": 6,
+          "E_M2": 8.076,
+          "razon": 0.867,
+          "cabecera": 4,
+          "pie": 3
+        }
+      },
+      "leah": {
+        "quipus": 66,
+        "T": {
+          "candidatos": 14,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 1.16,
+          "razon": 1.724
+        },
+        "singleton": {
+          "candidatos": 23,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 0.81,
+          "razon": 2.47
+        },
+        "singleton_H3": {
+          "candidatos": 23,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.152,
+          "razon": 6.566
+        },
+        "borde": {
+          "candidatos": 341,
+          "instancias": 3,
+          "quipus": 3,
+          "E_M2": 3.302,
+          "razon": 0.909,
+          "cabecera": 2,
+          "pie": 1
+        }
+      },
+      "luca": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 13,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null,
+          "cabecera": 0,
+          "pie": 0
+        }
+      },
+      "okr_extra_xlsx": {
+        "quipus": 19,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.006,
+          "razon": 0.0
+        },
+        "singleton_H3": {
+          "candidatos": 1,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 78,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.67,
+          "razon": 1.493,
+          "cabecera": 0,
+          "pie": 1
+        }
+      },
+      "okr_transcritos_pdf": {
+        "quipus": 3,
+        "T": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "singleton_H3": {
+          "candidatos": 0,
+          "instancias": 0,
+          "quipus": 0,
+          "E_M2": 0.0,
+          "razon": null
+        },
+        "borde": {
+          "candidatos": 51,
+          "instancias": 2,
+          "quipus": 1,
+          "E_M2": 3.152,
+          "razon": 0.635,
+          "cabecera": 1,
+          "pie": 1
+        }
+      },
+      "tania": {
+        "quipus": 46,
+        "T": {
+          "candidatos": 27,
+          "instancias": 12,
+          "quipus": 2,
+          "E_M2": 0.453,
+          "razon": 26.49
+        },
+        "singleton": {
+          "candidatos": 38,
+          "instancias": 16,
+          "quipus": 3,
+          "E_M2": 0.445,
+          "razon": 35.939
+        },
+        "singleton_H3": {
+          "candidatos": 38,
+          "instancias": 1,
+          "quipus": 1,
+          "E_M2": 0.241,
+          "razon": 4.146
+        },
+        "borde": {
+          "candidatos": 384,
+          "instancias": 6,
+          "quipus": 6,
+          "E_M2": 7.09,
+          "razon": 0.846,
+          "cabecera": 3,
+          "pie": 3
+        }
+      }
+    },
+    "coocurrencia_quipus_T_singleton_borde": {
+      "T=0,sing=0,borde=0": 616,
+      "T=0,sing=0,borde=1": 38,
+      "T=0,sing=1,borde=0": 19,
+      "T=0,sing=1,borde=1": 1,
+      "T=1,sing=0,borde=0": 5,
+      "T=1,sing=1,borde=0": 10
+    },
+    "T_instancias_lista": [
+      {
+        "kh_id": "KH0011",
+        "cuerda": "t1",
+        "valor": 33,
+        "grupo_obj": 0,
+        "S_obj": 33,
+        "acierto": 1,
+        "E": 0.109
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t2",
+        "valor": 40,
+        "grupo_obj": 2,
+        "S_obj": 40,
+        "acierto": 1,
+        "E": 0.025
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t5",
+        "valor": 33,
+        "grupo_obj": 8,
+        "S_obj": 33,
+        "acierto": 1,
+        "E": 0.004
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t8",
+        "valor": 49,
+        "grupo_obj": 18,
+        "S_obj": 49,
+        "acierto": 1,
+        "E": 0.012
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t9",
+        "valor": 40,
+        "grupo_obj": 20,
+        "S_obj": 40,
+        "acierto": 1,
+        "E": 0.009
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t10",
+        "valor": 32,
+        "grupo_obj": 22,
+        "S_obj": 32,
+        "acierto": 1,
+        "E": 0.027
+      },
+      {
+        "kh_id": "KH0055",
+        "cuerda": "t11",
+        "valor": 76,
+        "grupo_obj": 24,
+        "S_obj": 76,
+        "acierto": 1,
+        "E": 0.015
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t18",
+        "valor": 32,
+        "grupo_obj": 46,
+        "S_obj": 32,
+        "acierto": 1,
+        "E": 0.0
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t19",
+        "valor": 237,
+        "grupo_obj": 48,
+        "S_obj": 237,
+        "acierto": 1,
+        "E": 0.001
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t21",
+        "valor": 40,
+        "grupo_obj": 53,
+        "S_obj": 40,
+        "acierto": 1,
+        "E": 0.068
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t22",
+        "valor": 200,
+        "grupo_obj": 55,
+        "S_obj": 200,
+        "acierto": 1,
+        "E": 0.008
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t23",
+        "valor": 50,
+        "grupo_obj": 57,
+        "S_obj": 50,
+        "acierto": 1,
+        "E": 0.04
+      },
+      {
+        "kh_id": "KH0079",
+        "cuerda": "t24",
+        "valor": 32,
+        "grupo_obj": 59,
+        "S_obj": 32,
+        "acierto": 1,
+        "E": 0.001
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t3",
+        "valor": 60,
+        "grupo_obj": 4,
+        "S_obj": 60,
+        "acierto": 1,
+        "E": 0.002
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t4",
+        "valor": 15,
+        "grupo_obj": 6,
+        "S_obj": 15,
+        "acierto": 1,
+        "E": 0.035
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t5",
+        "valor": 12,
+        "grupo_obj": 8,
+        "S_obj": 12,
+        "acierto": 1,
+        "E": 0.065
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t6",
+        "valor": 17,
+        "grupo_obj": 10,
+        "S_obj": 17,
+        "acierto": 1,
+        "E": 0.079
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t7",
+        "valor": 45,
+        "grupo_obj": 12,
+        "S_obj": 45,
+        "acierto": 1,
+        "E": 0.003
+      },
+      {
+        "kh_id": "KH0109",
+        "cuerda": "t8",
+        "valor": 26,
+        "grupo_obj": 14,
+        "S_obj": 26,
+        "acierto": 1,
+        "E": 0.051
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t2",
+        "valor": 50,
+        "grupo_obj": 2,
+        "S_obj": 50,
+        "acierto": 1,
+        "E": 0.002
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t5",
+        "valor": 513,
+        "grupo_obj": 8,
+        "S_obj": 513,
+        "acierto": 1,
+        "E": 0.001
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t6",
+        "valor": 463,
+        "grupo_obj": 10,
+        "S_obj": 463,
+        "acierto": 1,
+        "E": 0.003
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t8",
+        "valor": 489,
+        "grupo_obj": 14,
+        "S_obj": 489,
+        "acierto": 1,
+        "E": 0.004
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t9",
+        "valor": 587,
+        "grupo_obj": 16,
+        "S_obj": 587,
+        "acierto": 1,
+        "E": 0.0
+      },
+      {
+        "kh_id": "KH0217",
+        "cuerda": "t12",
+        "valor": 127,
+        "grupo_obj": 22,
+        "S_obj": 127,
+        "acierto": 1,
+        "E": 0.002
+      },
+      {
+        "kh_id": "KH0235",
+        "cuerda": "t1",
+        "valor": 76,
+        "grupo_obj": 4,
+        "S_obj": 76,
+        "acierto": 1,
+        "E": 0.0
+      },
+      {
+        "kh_id": "KH0237",
+        "cuerda": "t1",
+        "valor": 400,
+        "grupo_obj": 45,
+        "S_obj": 400,
+        "acierto": 1,
+        "E": 0.029
+      },
+      {
+        "kh_id": "KH0277",
+        "cuerda": "t1",
+        "valor": 60,
+        "grupo_obj": 0,
+        "S_obj": 60,
+        "acierto": 1,
+        "E": 0.635
+      },
+      {
+        "kh_id": "KH0277",
+        "cuerda": "t3",
+        "valor": 100,
+        "grupo_obj": 5,
+        "S_obj": 100,
+        "acierto": 1,
+        "E": 0.444
+      },
+      {
+        "kh_id": "KH0323",
+        "cuerda": "t1",
+        "valor": 15,
+        "grupo_obj": 0,
+        "S_obj": 15,
+        "acierto": 1,
+        "E": 0.03
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t1",
+        "valor": 20,
+        "grupo_obj": 0,
+        "S_obj": 20,
+        "acierto": 1,
+        "E": 0.104
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t2",
+        "valor": 50,
+        "grupo_obj": 2,
+        "S_obj": 50,
+        "acierto": 1,
+        "E": 0.027
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t3",
+        "valor": 20,
+        "grupo_obj": 4,
+        "S_obj": 20,
+        "acierto": 1,
+        "E": 0.103
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t5",
+        "valor": 480,
+        "grupo_obj": 8,
+        "S_obj": 480,
+        "acierto": 1,
+        "E": 0.043
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t6",
+        "valor": 241,
+        "grupo_obj": 10,
+        "S_obj": 241,
+        "acierto": 1,
+        "E": 0.051
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t7",
+        "valor": 20,
+        "grupo_obj": 12,
+        "S_obj": 20,
+        "acierto": 1,
+        "E": 0.112
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t8",
+        "valor": 525,
+        "grupo_obj": 14,
+        "S_obj": 525,
+        "acierto": 1,
+        "E": 0.049
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t10",
+        "valor": 20,
+        "grupo_obj": 18,
+        "S_obj": 20,
+        "acierto": 1,
+        "E": 0.105
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t11",
+        "valor": 50,
+        "grupo_obj": 20,
+        "S_obj": 50,
+        "acierto": 1,
+        "E": 0.031
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t12",
+        "valor": 303,
+        "grupo_obj": 22,
+        "S_obj": 303,
+        "acierto": 1,
+        "E": 0.054
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t13",
+        "valor": 269,
+        "grupo_obj": 24,
+        "S_obj": 269,
+        "acierto": 1,
+        "E": 0.051
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t14",
+        "valor": 601,
+        "grupo_obj": 26,
+        "S_obj": 601,
+        "acierto": 1,
+        "E": 0.045
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t15",
+        "valor": 324,
+        "grupo_obj": 28,
+        "S_obj": 324,
+        "acierto": 1,
+        "E": 0.048
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t16",
+        "valor": 277,
+        "grupo_obj": 30,
+        "S_obj": 277,
+        "acierto": 1,
+        "E": 0.057
+      },
+      {
+        "kh_id": "KH0389",
+        "cuerda": "t17",
+        "valor": 57,
+        "grupo_obj": 32,
+        "S_obj": 57,
+        "acierto": 1,
+        "E": 0.019
+      },
+      {
+        "kh_id": "KH0405",
+        "cuerda": "t1",
+        "valor": 658,
+        "grupo_obj": 0,
+        "S_obj": 658,
+        "acierto": 1,
+        "E": 0.003
+      },
+      {
+        "kh_id": "KH0405",
+        "cuerda": "t4",
+        "valor": 805,
+        "grupo_obj": 6,
+        "S_obj": 805,
+        "acierto": 1,
+        "E": 0.0
+      },
+      {
+        "kh_id": "KH0424",
+        "cuerda": "t3",
+        "valor": 75,
+        "grupo_obj": 6,
+        "S_obj": 75,
+        "acierto": 1,
+        "E": 0.012
+      },
+      {
+        "kh_id": "KH0424",
+        "cuerda": "t7",
+        "valor": 596,
+        "grupo_obj": 15,
+        "S_obj": 596,
+        "acierto": 1,
+        "E": 0.0
+      },
+      {
+        "kh_id": "KH0439",
+        "cuerda": "t1",
+        "valor": 6678,
+        "grupo_obj": 0,
+        "S_obj": 6678,
+        "acierto": 1,
+        "E": 0.093
+      },
+      {
+        "kh_id": "KH0477",
+        "cuerda": "t1",
+        "valor": 40,
+        "grupo_obj": 0,
+        "S_obj": 40,
+        "acierto": 1,
+        "E": 0.182
+      },
+      {
+        "kh_id": "KH0482",
+        "cuerda": "t1",
+        "valor": 283,
+        "grupo_obj": 0,
+        "S_obj": 283,
+        "acierto": 1,
+        "E": 0.142
+      },
+      {
+        "kh_id": "KH0482",
+        "cuerda": "t3",
+        "valor": 288,
+        "grupo_obj": 4,
+        "S_obj": 288,
+        "acierto": 1,
+        "E": 0.004
+      }
+    ],
+    "T_n_cuerdas_P01_3b": 174,
+    "borde_instancias_lista": [
+      {
+        "kh_id": "AS007",
+        "orden_primera": 39,
+        "orden_ultima": 42,
+        "v_primera": 1,
+        "v_ultima": 7,
+        "S": 14,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "AS007",
+        "orden_primera": 162,
+        "orden_ultima": 165,
+        "v_primera": 5,
+        "v_ultima": 11,
+        "S": 22,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "AS008",
+        "orden_primera": 123,
+        "orden_ultima": 125,
+        "v_primera": 1311,
+        "v_ultima": 1346,
+        "S": 2692,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0017",
+        "orden_primera": 0,
+        "orden_ultima": 10,
+        "v_primera": 12,
+        "v_ultima": 3,
+        "S": 24,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0034",
+        "orden_primera": 327,
+        "orden_ultima": 331,
+        "v_primera": 1,
+        "v_ultima": 2,
+        "S": 4,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0038",
+        "orden_primera": 2,
+        "orden_ultima": 4,
+        "v_primera": 36,
+        "v_ultima": 60,
+        "S": 120,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0058",
+        "orden_primera": 163,
+        "orden_ultima": 177,
+        "v_primera": 87,
+        "v_ultima": 12,
+        "S": 174,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0069",
+        "orden_primera": 26,
+        "orden_ultima": 30,
+        "v_primera": 2,
+        "v_ultima": 1,
+        "S": 4,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0090",
+        "orden_primera": 0,
+        "orden_ultima": 3,
+        "v_primera": 1,
+        "v_ultima": 6,
+        "S": 12,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0092",
+        "orden_primera": 36,
+        "orden_ultima": 41,
+        "v_primera": 2,
+        "v_ultima": 0,
+        "S": 4,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0101",
+        "orden_primera": 69,
+        "orden_ultima": 71,
+        "v_primera": 2,
+        "v_ultima": 4,
+        "S": 8,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0168",
+        "orden_primera": 52,
+        "orden_ultima": 58,
+        "v_primera": 822,
+        "v_ultima": 245,
+        "S": 1644,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0168",
+        "orden_primera": 102,
+        "orden_ultima": 111,
+        "v_primera": 369,
+        "v_ultima": 82,
+        "S": 738,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0175",
+        "orden_primera": 24,
+        "orden_ultima": 36,
+        "v_primera": 25,
+        "v_ultima": 5,
+        "S": 50,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0189",
+        "orden_primera": 36,
+        "orden_ultima": 38,
+        "v_primera": 20,
+        "v_ultima": 10,
+        "S": 40,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0204",
+        "orden_primera": 54,
+        "orden_ultima": 59,
+        "v_primera": 1,
+        "v_ultima": 2,
+        "S": 4,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0248",
+        "orden_primera": 37,
+        "orden_ultima": 46,
+        "v_primera": 41,
+        "v_ultima": 7,
+        "S": 82,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0262",
+        "orden_primera": 12,
+        "orden_ultima": 15,
+        "v_primera": 1,
+        "v_ultima": 2,
+        "S": 4,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0264",
+        "orden_primera": 21,
+        "orden_ultima": 29,
+        "v_primera": 5,
+        "v_ultima": 2,
+        "S": 10,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0264",
+        "orden_primera": 31,
+        "orden_ultima": 39,
+        "v_primera": 4,
+        "v_ultima": 1,
+        "S": 8,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0267",
+        "orden_primera": 38,
+        "orden_ultima": 42,
+        "v_primera": 20,
+        "v_ultima": 15,
+        "S": 40,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0322",
+        "orden_primera": 11,
+        "orden_ultima": 19,
+        "v_primera": 897,
+        "v_ultima": 190,
+        "S": 1794,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0329",
+        "orden_primera": 980,
+        "orden_ultima": 1095,
+        "v_primera": 24,
+        "v_ultima": 1,
+        "S": 48,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0333",
+        "orden_primera": 217,
+        "orden_ultima": 219,
+        "v_primera": 1,
+        "v_ultima": 3,
+        "S": 6,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0343",
+        "orden_primera": 23,
+        "orden_ultima": 25,
+        "v_primera": 1,
+        "v_ultima": 5,
+        "S": 10,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0357",
+        "orden_primera": 1,
+        "orden_ultima": 3,
+        "v_primera": 4,
+        "v_ultima": 1,
+        "S": 8,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0367",
+        "orden_primera": 0,
+        "orden_ultima": 2,
+        "v_primera": 23,
+        "v_ultima": 8,
+        "S": 46,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0420",
+        "orden_primera": 21,
+        "orden_ultima": 29,
+        "v_primera": 10,
+        "v_ultima": 118,
+        "S": 236,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0426",
+        "orden_primera": 75,
+        "orden_ultima": 77,
+        "v_primera": 24072,
+        "v_ultima": 23204,
+        "S": 48144,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0428",
+        "orden_primera": 0,
+        "orden_ultima": 4,
+        "v_primera": 2,
+        "v_ultima": 6,
+        "S": 12,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0433",
+        "orden_primera": 149,
+        "orden_ultima": 154,
+        "v_primera": 4,
+        "v_ultima": 0,
+        "S": 8,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0443",
+        "orden_primera": 9,
+        "orden_ultima": 12,
+        "v_primera": 4,
+        "v_ultima": 1,
+        "S": 8,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0447",
+        "orden_primera": 30,
+        "orden_ultima": 33,
+        "v_primera": 1,
+        "v_ultima": 4,
+        "S": 8,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0447",
+        "orden_primera": 69,
+        "orden_ultima": 79,
+        "v_primera": 1,
+        "v_ultima": 4,
+        "S": 8,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0486",
+        "orden_primera": 13,
+        "orden_ultima": 15,
+        "v_primera": 5,
+        "v_ultima": 10,
+        "S": 20,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0486",
+        "orden_primera": 16,
+        "orden_ultima": 18,
+        "v_primera": 5,
+        "v_ultima": 10,
+        "S": 20,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0552",
+        "orden_primera": 1,
+        "orden_ultima": 4,
+        "v_primera": 5,
+        "v_ultima": 3,
+        "S": 10,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0575",
+        "orden_primera": 7,
+        "orden_ultima": 15,
+        "v_primera": 3,
+        "v_ultima": 14,
+        "S": 28,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0647",
+        "orden_primera": 8,
+        "orden_ultima": 12,
+        "v_primera": 18,
+        "v_ultima": 32,
+        "S": 64,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "KH0674",
+        "orden_primera": 517,
+        "orden_ultima": 528,
+        "v_primera": 157,
+        "v_ultima": 20,
+        "S": 314,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "KH0674",
+        "orden_primera": 541,
+        "orden_ultima": 551,
+        "v_primera": 0,
+        "v_ultima": 237,
+        "S": 474,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "MM001",
+        "orden_primera": 7,
+        "orden_ultima": 13,
+        "v_primera": 180,
+        "v_ultima": 20,
+        "S": 360,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "MM019",
+        "orden_primera": 224,
+        "orden_ultima": 228,
+        "v_primera": 6,
+        "v_ultima": 2,
+        "S": 12,
+        "cabecera": 1,
+        "pie": 0
+      },
+      {
+        "kh_id": "QU013",
+        "orden_primera": 175,
+        "orden_ultima": 178,
+        "v_primera": 1,
+        "v_ultima": 102,
+        "S": 204,
+        "cabecera": 0,
+        "pie": 1
+      },
+      {
+        "kh_id": "QU018",
+        "orden_primera": 31,
+        "orden_ultima": 36,
+        "v_primera": 17,
+        "v_ultima": 0,
+        "S": 34,
+        "cabecera": 1,
+        "pie": 0
+      }
+    ]
+  },
+  "P08b.1": {
+    "T_obs": 67,
+    "M2": {
+      "T_obs": 67,
+      "E": 4.9406,
+      "q025": 2.0,
+      "q975": 9.0,
+      "p": 9.999000099990002e-05
+    },
+    "M_grp": {
+      "T_obs": 67,
+      "E": 18.0816,
+      "q025": 12.0,
+      "q975": 25.0,
+      "p": 9.999000099990002e-05
+    },
+    "M_sing": {
+      "T_obs": 67,
+      "E": 25.3898,
+      "q025": 19.0,
+      "q975": 32.0,
+      "p": 9.999000099990002e-05
+    },
+    "M_sing_corpus": {
+      "T_obs": 67,
+      "E": 5.3556,
+      "q025": 1.9750000000000227,
+      "q975": 10.0,
+      "p": 9.999000099990002e-05
+    },
+    "M_grp_estr": {
+      "T_obs": 67,
+      "E": 21.3485,
+      "q025": 15.0,
+      "q975": 28.0,
+      "p": 9.999000099990002e-05
+    },
+    "p_prim": 9.999000099990002e-05,
+    "N": 365,
+    "R1_tamano": {
+      "max_E": 18.0816,
+      "razon": 3.7054,
+      "diferencia": 48.9184,
+      "cumple": true
+    },
+    "secundarios": {
+      "S_TOL": {
+        "T_obs": 82,
+        "M2": {
+          "T_obs": 82,
+          "E": 9.6161,
+          "q025": 5.0,
+          "q975": 15.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 82,
+          "E": 25.1185,
+          "q025": 18.0,
+          "q975": 33.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05
+      },
+      "S_IDENT": {
+        "T_obs": 63,
+        "M2": {
+          "T_obs": 63,
+          "E": 4.7938,
+          "q025": 2.0,
+          "q975": 8.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 63,
+          "E": 17.0688,
+          "q025": 11.0,
+          "q975": 24.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05
+      },
+      "muestra_completa_con_motivadores": {
+        "T_obs": 74,
+        "M2": {
+          "T_obs": 74,
+          "E": 5.6689,
+          "q025": 3.0,
+          "q975": 10.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 74,
+          "E": 21.0035,
+          "q025": 14.0,
+          "q975": 28.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_sing": {
+          "T_obs": 74,
+          "E": 28.5319,
+          "q025": 21.0,
+          "q975": 36.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_sing_corpus": {
+          "T_obs": 74,
+          "E": 12.3556,
+          "q025": 8.975000000000023,
+          "q975": 17.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp_estr": {
+          "T_obs": 74,
+          "E": 24.2707,
+          "q025": 17.0,
+          "q975": 31.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05
+      },
+      "S_EXP": {
+        "T_obs": 58,
+        "M2": {
+          "T_obs": 58,
+          "E": 3.2203,
+          "q025": 1.0,
+          "q975": 7.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 58,
+          "E": 12.7511,
+          "q025": 7.0,
+          "q975": 19.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_sing": {
+          "T_obs": 58,
+          "E": 20.5214,
+          "q025": 15.0,
+          "q975": 27.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_sing_corpus": {
+          "T_obs": 58,
+          "E": 4.6774,
+          "q025": 1.0,
+          "q975": 9.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp_estr": {
+          "T_obs": 58,
+          "E": 16.0004,
+          "q025": 10.0,
+          "q975": 22.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05,
+        "N": 335
+      },
+      "sin_R10": {
+        "T_obs": 67,
+        "M2": {
+          "T_obs": 67,
+          "E": 4.9395,
+          "q025": 2.0,
+          "q975": 9.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 67,
+          "E": 18.0816,
+          "q025": 12.0,
+          "q975": 25.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05,
+        "N": 358
+      },
+      "solo_izquierda": {
+        "T_obs": 48,
+        "M2": {
+          "T_obs": 48,
+          "E": 2.6457,
+          "q025": 1.0,
+          "q975": 5.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 48,
+          "E": 9.3659,
+          "q025": 5.0,
+          "q975": 15.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05
+      },
+      "solo_derecha": {
+        "T_obs": 20,
+        "M2": {
+          "T_obs": 20,
+          "E": 2.3104,
+          "q025": 1.0,
+          "q975": 5.0,
+          "p": 9.999000099990002e-05
+        },
+        "M_grp": {
+          "T_obs": 20,
+          "E": 8.8422,
+          "q025": 4.0,
+          "q975": 14.0,
+          "p": 9.999000099990002e-05
+        },
+        "p_prim": 9.999000099990002e-05
+      },
+      "por_valor": {
+        "10-49": {
+          "T_obs": 20,
+          "M2": {
+            "T_obs": 20,
+            "E": 1.6241,
+            "q025": 0.0,
+            "q975": 4.0,
+            "p": 9.999000099990002e-05
+          },
+          "M_grp": {
+            "T_obs": 20,
+            "E": 5.7968,
+            "q025": 2.0,
+            "q975": 10.0,
+            "p": 9.999000099990002e-05
+          },
+          "p_prim": 9.999000099990002e-05,
+          "N": 136
+        },
+        "50-99": {
+          "T_obs": 12,
+          "M2": {
+            "T_obs": 12,
+            "E": 0.8576,
+            "q025": 0.0,
+            "q975": 3.0,
+            "p": 9.999000099990002e-05
+          },
+          "M_grp": {
+            "T_obs": 12,
+            "E": 4.3762,
+            "q025": 2.0,
+            "q975": 8.0,
+            "p": 9.999000099990002e-05
+          },
+          "p_prim": 9.999000099990002e-05,
+          "N": 50
+        },
+        ">=100": {
+          "T_obs": 35,
+          "M2": {
+            "T_obs": 35,
+            "E": 2.4589,
+            "q025": 2.0,
+            "q975": 4.0,
+            "p": 9.999000099990002e-05
+          },
+          "M_grp": {
+            "T_obs": 35,
+            "E": 7.9086,
+            "q025": 5.0,
+            "q975": 12.0,
+            "p": 9.999000099990002e-05
+          },
+          "p_prim": 9.999000099990002e-05,
+          "N": 179
+        }
+      }
+    },
+    "aciertos_ambos_lados": 1
+  },
+  "P08b.2": {
+    "N_both": 204,
+    "Q_both": 61,
+    "T2": 27,
+    "aciertos_solo_izq": 40,
+    "aciertos_solo_der": 13,
+    "aciertos_ambos_lados": 1,
+    "Q2": 19,
+    "p": 0.0847915208479152,
+    "exacto": false,
+    "d_q": {
+      "AS001": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "AS004": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "AS007": {
+        "n_L": 4,
+        "n_D": 0,
+        "d": 4
+      },
+      "KH0055": {
+        "n_L": 6,
+        "n_D": 0,
+        "d": 6
+      },
+      "KH0079": {
+        "n_L": 5,
+        "n_D": 0,
+        "d": 5
+      },
+      "KH0082": {
+        "n_L": 0,
+        "n_D": 1,
+        "d": -1
+      },
+      "KH0085": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "KH0109": {
+        "n_L": 6,
+        "n_D": 0,
+        "d": 6
+      },
+      "KH0217": {
+        "n_L": 6,
+        "n_D": 0,
+        "d": 6
+      },
+      "KH0246": {
+        "n_L": 0,
+        "n_D": 1,
+        "d": -1
+      },
+      "KH0323": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "KH0358": {
+        "n_L": 0,
+        "n_D": 6,
+        "d": -6
+      },
+      "KH0359": {
+        "n_L": 0,
+        "n_D": 4,
+        "d": -4
+      },
+      "KH0405": {
+        "n_L": 1,
+        "n_D": 1,
+        "d": 0
+      },
+      "KH0424": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "QU009": {
+        "n_L": 3,
+        "n_D": 0,
+        "d": 3
+      },
+      "QU014": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "QU015": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "QU016": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      },
+      "QU019": {
+        "n_L": 1,
+        "n_D": 0,
+        "d": 1
+      }
+    },
+    "binomial_bilateral": {
+      "n_pos": 15,
+      "n": 19,
+      "p": 0.0192108154296875
+    },
+    "sin_quipu_max_abs_d": {
+      "excluido": "KH0055",
+      "T2": 21,
+      "Q2": 18,
+      "p": 0.1513848615138486,
+      "exacto": false
+    },
+    "R6_control_escala_M_grp": {
+      "E": -0.0214,
+      "p_unilateral": 9.999000099990002e-05
+    },
+    "desglose": {
+      "region": {
+        "Central Coast, Peru": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 6
+        },
+        "Chachapoyas": {
+          "n_L": 0,
+          "n_D": 1,
+          "d": -1,
+          "quipus": 2
+        },
+        "Inka, Late Horizon": {
+          "n_L": 7,
+          "n_D": 0,
+          "d": 7,
+          "quipus": 7
+        },
+        "Inka, Playa Miller": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "North-Central Coast, Peru": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Puruchuco": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "South Coast, Peru": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Unknown": {
+          "n_L": 33,
+          "n_D": 12,
+          "d": 21,
+          "quipus": 41
+        },
+        "near Lima": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        }
+      },
+      "museo": {
+        "American Museum of Natural History, NY": {
+          "n_L": 8,
+          "n_D": 1,
+          "d": 7,
+          "quipus": 4
+        },
+        "Centro Mallqui, Leymebamba, Amazonas": {
+          "n_L": 0,
+          "n_D": 1,
+          "d": -1,
+          "quipus": 2
+        },
+        "Dallas Museum of Art": {
+          "n_L": 7,
+          "n_D": 0,
+          "d": 7,
+          "quipus": 7
+        },
+        "Ethnologisches Museum, Berlin, Germany": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 10
+        },
+        "Lippisches Landesmuseum Detmold": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Musee Quai Branly, Paris, France": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museo Chileno de Arte Precolombino": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 2
+        },
+        "Museo Larco": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museo Nac., Pueblo Libre": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museo Nacional de Arqueologia, Anthropologia e Historia del Peru": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 2
+        },
+        "Museo Nacional de Arqueologia, Antropologia e Historia del Peru": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museo Nacional de Arqueología, Antropología, e Historia del Perú": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museo Nacional, Lima, Peru": {
+          "n_L": 6,
+          "n_D": 0,
+          "d": 6,
+          "quipus": 2
+        },
+        "Museo Regional de Ica": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 4
+        },
+        "Museo Temple Radicati": {
+          "n_L": 1,
+          "n_D": 0,
+          "d": 1,
+          "quipus": 2
+        },
+        "Museo de Sitio de Pachacamac": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museum Fur Volkerkunde, Munich, W. Germany": {
+          "n_L": 6,
+          "n_D": 0,
+          "d": 6,
+          "quipus": 2
+        },
+        "Museum fur Volkerkunde, Leipzig": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Museum für Völkerkunde, Berlin": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 2
+        },
+        "Museum of Worldculture, Goteborg, Sweden": {
+          "n_L": 0,
+          "n_D": 10,
+          "d": -10,
+          "quipus": 2
+        },
+        "Museum of the American Indian, Heye Foundation": {
+          "n_L": 6,
+          "n_D": 0,
+          "d": 6,
+          "quipus": 3
+        },
+        "O. Nunez del Prado, Cuzco": {
+          "n_L": 5,
+          "n_D": 0,
+          "d": 5,
+          "quipus": 3
+        },
+        "Puruchuco Museum": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Royal Ontario Museum, Toronto": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "University Museum, University of Pennsylvania": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "Unknown": {
+          "n_L": 1,
+          "n_D": 0,
+          "d": 1,
+          "quipus": 1
+        },
+        "Weltkulturenmuseum, Frankfurt, Germany": {
+          "n_L": 0,
+          "n_D": 0,
+          "d": 0,
+          "quipus": 1
+        },
+        "owner Percy Dauelsberg, Arica, Chile": {
+          "n_L": 0,
+          "n_D": 1,
+          "d": -1,
+          "quipus": 1
+        }
+      }
+    }
+  },
+  "P08b.3": {
+    "T_obs": 8,
+    "M2": {
+      "T_obs": 8,
+      "E": 1.7246,
+      "q025": 0.0,
+      "q975": 5.0,
+      "p": 0.0004999500049995
+    },
+    "M_grp": {
+      "T_obs": 8,
+      "E": 3.8164,
+      "q025": 1.0,
+      "q975": 8.0,
+      "p": 0.029197080291970802
+    },
+    "M_sing": {
+      "T_obs": 8,
+      "E": 5.187,
+      "q025": 3.0,
+      "q975": 8.0,
+      "p": 0.0451954804519548
+    },
+    "M_sing_corpus": {
+      "T_obs": 8,
+      "E": 2.0517,
+      "q025": 0.0,
+      "q975": 5.0,
+      "p": 0.0005999400059994001
+    },
+    "M_grp_estr": {
+      "T_obs": 8,
+      "E": 4.9033,
+      "q025": 2.0,
+      "q975": 9.0,
+      "p": 0.0791920807919208
+    },
+    "p_prim": 0.029197080291970802,
+    "N": 305,
+    "R1_tamano": {
+      "max_E": 3.8164,
+      "razon": 2.0962,
+      "diferencia": 4.1836,
+      "cumple": true
+    },
+    "desglose": {
+      "solo_k1": 59,
+      "solo_k_ge2": 8,
+      "ambos": 0
+    },
+    "desglose_k_min_entre_H3": {
+      "2": 6,
+      "3": 1,
+      "4-6": 1
+    },
+    "secundarios": {
+      "S_IDENT": {
+        "T_obs": 7,
+        "M2": {
+          "T_obs": 7,
+          "E": 1.6014,
+          "q025": 0.0,
+          "q975": 4.0,
+          "p": 0.0012998700129987
+        },
+        "M_grp": {
+          "T_obs": 7,
+          "E": 3.3255,
+          "q025": 0.0,
+          "q975": 7.0,
+          "p": 0.04129587041295871
+        },
+        "p_prim": 0.04129587041295871
+      },
+      "S_EXP": {
+        "T_obs": 8,
+        "M2": {
+          "T_obs": 8,
+          "E": 1.5516,
+          "q025": 0.0,
+          "q975": 4.0,
+          "p": 0.00019998000199980003
+        },
+        "M_grp": {
+          "T_obs": 8,
+          "E": 3.5407,
+          "q025": 1.0,
+          "q975": 7.0,
+          "p": 0.016698330166983303
+        },
+        "M_sing": {
+          "T_obs": 8,
+          "E": 5.1366,
+          "q025": 3.0,
+          "q975": 8.0,
+          "p": 0.0403959604039596
+        },
+        "M_sing_corpus": {
+          "T_obs": 8,
+          "E": 1.8203,
+          "q025": 0.0,
+          "q975": 5.0,
+          "p": 0.00029997000299970003
+        },
+        "M_grp_estr": {
+          "T_obs": 8,
+          "E": 4.4835,
+          "q025": 2.0,
+          "q975": 8.0,
+          "p": 0.0456954304569543
+        },
+        "p_prim": 0.016698330166983303,
+        "N": 282
+      },
+      "muestra_completa_con_motivadores": {
+        "T_obs": 8,
+        "M2": {
+          "T_obs": 8,
+          "E": 1.7337,
+          "q025": 0.0,
+          "q975": 5.0,
+          "p": 0.0004999500049995
+        },
+        "M_grp": {
+          "T_obs": 8,
+          "E": 3.8164,
+          "q025": 1.0,
+          "q975": 8.0,
+          "p": 0.029197080291970802
+        },
+        "M_sing": {
+          "T_obs": 8,
+          "E": 5.187,
+          "q025": 3.0,
+          "q975": 8.0,
+          "p": 0.0451954804519548
+        },
+        "M_sing_corpus": {
+          "T_obs": 8,
+          "E": 2.0517,
+          "q025": 0.0,
+          "q975": 5.0,
+          "p": 0.0005999400059994001
+        },
+        "M_grp_estr": {
+          "T_obs": 8,
+          "E": 4.9033,
+          "q025": 2.0,
+          "q975": 9.0,
+          "p": 0.0791920807919208
+        },
+        "p_prim": 0.029197080291970802
+      }
+    }
+  },
+  "P08b.4": {
+    "sin_color_excluidos": 3,
+    "ref_color_insuficiente_excluidos": 0,
+    "quipus_informativos": 21,
+    "sumadores_en_informativos": 59,
+    "singletons_en_informativos": 154,
+    "empates_de_moda_en_informativos": 15,
+    "empates_de_moda_todos": 51,
+    "quipus_con_1_sumador": 11,
+    "T4": 21,
+    "E": 19.0411,
+    "p": 0.25647435256474355,
+    "estado": "EVALUADO",
+    "tasa_X_sumadores": 0.3559,
+    "tasa_X_no_sumadores": 0.3263,
+    "secundarios": {
+      "R3_ref_grupo_acertado": {
+        "T_obs": 16,
+        "E": 16.718,
+        "q025": 12.0,
+        "q975": 21.0,
+        "p": 0.7041295870412959
+      },
+      "R4_sin_quipus_1_sumador": {
+        "T_obs": 19,
+        "E": 15.8608,
+        "q025": 12.0,
+        "q975": 20.0,
+        "p": 0.08759124087591241
+      },
+      "blanco_W": {
+        "T_obs": 29,
+        "E": 31.4327,
+        "q025": 27.0,
+        "q975": 36.0,
+        "p": 0.912008799120088
+      },
+      "union_distinta": {
+        "T_obs": 0,
+        "E": 0.9116,
+        "q025": 0.0,
+        "q975": 3.0,
+        "p": 1.0
+      },
+      "largo_mayor_mediana": {
+        "T_obs": 23,
+        "E": 18.5319,
+        "q025": 14.0,
+        "q975": 23.0,
+        "p": 0.054394560543945605
+      }
+    }
+  },
+  "P08b.5": {
+    "K": 48,
+    "p_Simes": 0.0011998800119988001,
+    "catalogo_BH_q_lt_005": [
+      "AS007",
+      "KH0055",
+      "KH0079",
+      "KH0109",
+      "KH0217",
+      "KH0358",
+      "KH0359"
+    ],
+    "p_k_lt_001": [
+      "AS007",
+      "KH0055",
+      "KH0079",
+      "KH0109",
+      "KH0217",
+      "KH0358",
+      "KH0359"
+    ],
+    "curva_p_ordenados": [
+      9.999000099990002e-05,
+      9.999000099990002e-05,
+      9.999000099990002e-05,
+      9.999000099990002e-05,
+      0.00019998000199980003,
+      0.00039996000399960006,
+      0.00039996000399960006,
+      0.010798920107989201,
+      0.011111111111111112,
+      0.029097090290970903,
+      0.07139286071392861,
+      0.07879212078792121,
+      0.08959104089591041,
+      0.1,
+      0.10288971102889712,
+      0.1850814918508149,
+      0.20927907209279073,
+      0.4,
+      0.46695330466953305,
+      0.75,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "quipus_n_ord_1": [],
+    "S_EXP": {
+      "K": 45,
+      "p_Simes": 0.0011248875112488752
+    },
+    "descriptivo_p_k_lt_005_todos": [
+      "KH0055",
+      "KH0079",
+      "KH0217",
+      "KH0358",
+      "KH0109",
+      "AS007",
+      "KH0359",
+      "QU009",
+      "KH0405",
+      "AS006",
+      "KH0424"
+    ],
+    "cruce_P07b_p_k_lt_001": {
+      "AS007": [],
+      "KH0055": [],
+      "KH0079": [],
+      "KH0109": [
+        "museo_consecutivo:KH0102+KH0108+KH0109",
+        "procedencia:pachacamac"
+      ],
+      "KH0217": [],
+      "KH0358": [
+        "museo_consecutivo:KH0358+KH0359+KH0365",
+        "procedencia:paracas"
+      ],
+      "KH0359": [
+        "museo_consecutivo:KH0358+KH0359+KH0365",
+        "procedencia:paracas"
+      ]
+    }
+  },
+  "R8": {
+    "singletons_no_entero_o_nulo": 0,
+    "cuerdas_en_grupos_multi_no_entero_o_nulo": 102,
+    "cambios_de_clase_3_a_4": 0
+  },
+  "estado": "EJECUTADO",
+  "tiempo_s": 7.2
+}

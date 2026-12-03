@@ -1,0 +1,1233 @@
+{
+  "version": "P07b v1.1 — E2 Familia 1 (03_ejecutar_F1.py)",
+  "fecha": "2026-12-02T19:56:30",
+  "hashes_verificados": 20,
+  "B6b_veredicto": "CALIBRADO",
+  "universo": {
+    "n_quipus": 534,
+    "n_unidades": 125,
+    "n_unidades_con_pares": 102,
+    "pares": {
+      "A": {
+        "intra": 1896,
+        "inter": 44127,
+        "excl_etiqueta": 33,
+        "F1a_intra": 1810,
+        "F1a_inter": 42790,
+        "excl_tasa025": 1390
+      },
+      "B": {
+        "intra": 2237,
+        "inter": 64924,
+        "excl_etiqueta": 29,
+        "F1a_intra": 2170,
+        "F1a_inter": 62728,
+        "excl_tasa025": 2234
+      }
+    },
+    "nota_etiquetas": "VISTO/CONTROL/COPIA/DUPLICADO reconstruidas literalmente desde las listas de E0 y aplicadas a todo par (intra e inter); comprobadas contra pares_P07b.csv."
+  },
+  "z_pair": {
+    "replicas": {
+      "N1_o_NB1": 200,
+      "N3_o_NB2": 200,
+      "mitad_variantes": 100,
+      "mitad_T": 100
+    },
+    "semillas": "pair_seed('F1z|N1' | 'F1z|N3', kh_A, kh_B); en B N_B1 usa F1z|N1 y N_B2 usa F1z|N3",
+    "recorte_F1a": [
+      -5.0,
+      10.0
+    ],
+    "tabla": "F1_z_pares.csv.gz",
+    "nota_B": "T_B tiene una sola variante: estandarizarla con la mitad 1 es afín y no cambia z; z_B usa la mitad 2 (réplicas 100..199)."
+  },
+  "F1a": {
+    "primario": {
+      "T": 0.429315,
+      "p": 0.035996,
+      "null_media": 0.040358,
+      "null_sd": 0.209934
+    },
+    "componentes": {
+      "A": 0.216322,
+      "B": 0.212994
+    },
+    "intra_balanceado": {
+      "A": -0.314473,
+      "B": 0.084862
+    },
+    "inter": {
+      "A": -0.530795,
+      "B": -0.128131
+    },
+    "IC95_bootstrap": [
+      0.023054,
+      0.905729
+    ],
+    "n_boot": 2000,
+    "B": 10000,
+    "n_estratos": 73,
+    "nota_bootstrap": "Remuestreo de unidades fusionadas (B14) para el término intra; el término inter (≈44k/65k pares) se mantiene fijo.",
+    "secundarios": {
+      "i_LOTE": {
+        "T": 0.43199,
+        "p": 0.056394,
+        "null_media": 0.038591,
+        "null_sd": 0.241346
+      },
+      "ii_A": {
+        "T": 0.216322,
+        "p": 0.166983,
+        "null_media": 0.03678,
+        "null_sd": 0.192109
+      },
+      "ii_B": {
+        "T": 0.212994,
+        "p": 0.006199,
+        "null_media": 0.003578,
+        "null_sd": 0.081098
+      },
+      "iii_ponderado_por_par": {
+        "T": -0.013546,
+        "p": 0.469653,
+        "null_media": -0.017752,
+        "null_sd": 0.08667
+      }
+    },
+    "nota_secundarios": "Secuencia fija sin alfa; solo interpretables si se rechaza la primaria (§4.1)."
+  },
+  "F1b": {
+    "tau": -0.028762,
+    "p": 0.833217,
+    "B": 10000,
+    "por_cohorte": {
+      "A": {
+        "tau": -0.010145,
+        "n": 177,
+        "p": 0.558444
+      },
+      "B": {
+        "tau": -0.044161,
+        "n": 214,
+        "p": 0.882712
+      }
+    },
+    "n_candidatos_intra_n8": 409,
+    "nulo_media": 0.00428,
+    "nulo_sd": 0.033585,
+    "n_sel_medio_nulo": 392.5715,
+    "invariancia_E_estrat_max_abs": 0.029318,
+    "comparador_inter": {
+      "tau_inter": -0.001952,
+      "tau_inter_A": -0.005404,
+      "tau_inter_B": -0.00092,
+      "n_inter": {
+        "A": 2483,
+        "B": 8308
+      },
+      "diferencia_intra_menos_inter": -0.02681,
+      "p_etiquetas": 0.957043,
+      "B": 1000,
+      "nota": "Descriptivo, sin alfa; permutaciones = las 1,000 primeras de F1a|perm aplicadas al grafo de unidades."
+    },
+    "nulo_documentacion": "Cada par se asigna a la escala A si es elegible en A y si no a B. Se permutan los valores del segundo quipu del par (kh_B, el que define pos_en_grupo y clase_digitos como en E_estrat) entre las cuerdas anudadas de su tramo alineado, dentro de cada estrato (pos_en_grupo × clase_digitos, con la misma regla de caída a clase_digitos). La permutación de cada estrato es el orden de una clave aleatoria splitmix64 por (quipu, réplica, cuerda), con semilla task_seed('F1b|perm', cohorte|kh_B): así un quipu presente en varios tramos (varios pares) recibe claves comunes y las permutaciones de pares que comparten quipu están acopladas (intersecciones de tramos permutadas de forma coherente), mientras que cada par recibe marginalmente una permutación uniforme dentro de quipu × tramo × estrato, exactamente el nulo con el que se estimó E_estrat[rho] (invariante, no se recalcula). n_anudados es invariante (solo se permutan cuerdas anudadas); tasa_exacta_val se recalcula y se reaplican tasa < 0.25 y < 0.15 en cada réplica; z_pair y alineamientos fijos. Limitación declarada: los índices de cuerda de A (colgantes con color) y de B (cuerdas de grupos) son espacios distintos, por lo que un quipu que aparece como kh_B en un par A y en otro B no comparte claves entre cohortes."
+  },
+  "robustez": {
+    "1_sin_motivadores": {
+      "unidades_excluidas": [
+        "conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287",
+        "procedencia:incahuasi"
+      ],
+      "F1a": {
+        "T": 0.444983,
+        "p": 0.034197,
+        "null_media": 0.043304,
+        "null_sd": 0.214178
+      },
+      "F1b": {
+        "tau": -0.03233,
+        "p": 0.835316,
+        "n": 277
+      }
+    },
+    "2_sin_pachacamac": {
+      "unidades_excluidas": [
+        "procedencia:pachacamac"
+      ],
+      "F1a": {
+        "T": 0.436576,
+        "p": 0.035496,
+        "null_media": 0.041117,
+        "null_sd": 0.212388
+      },
+      "F1b": {
+        "tau": 0.054123,
+        "p": 0.159684,
+        "n": 164
+      }
+    },
+    "4_sin_EXPUESTO_P07": {
+      "pares_excluidos_F1a": 11,
+      "F1a": {
+        "T": 0.429742,
+        "p": 0.035796,
+        "null_media": 0.040545,
+        "null_sd": 0.209804
+      },
+      "F1b": {
+        "tau": -0.028628,
+        "p": 0.832317,
+        "n": 390
+      }
+    },
+    "3_dejar_uno_fuera": {
+      "n_unidades": 102,
+      "B_F1a": 10000,
+      "B_F1b": 1000,
+      "p_F1b_referencia_mismas_replicas": 0.83017,
+      "F1a_max_cambio_p": 0.059294,
+      "F1a_unidad_mas_influyente": "procedencia:arica | playa miller #6",
+      "F1a_p_rango": [
+        0.025497,
+        0.09529
+      ],
+      "F1b_max_cambio_p": -0.679321,
+      "F1b_unidad_mas_influyente": "procedencia:pachacamac",
+      "F1b_p_rango": [
+        0.150849,
+        0.891109
+      ],
+      "tabla": [
+        {
+          "unidad": "conjunto:AS026",
+          "F1a_T": 0.442107,
+          "F1a_p": 0.033097,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.002899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:AS207 = museo_consecutivo:KH0225+KH0226+KH0227",
+          "F1a_T": 0.446317,
+          "F1a_p": 0.031497,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.004499,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:HP046",
+          "F1a_T": 0.43513,
+          "F1a_p": 0.039796,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0038,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:HP051",
+          "F1a_T": 0.447898,
+          "F1a_p": 0.029397,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.006599,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR053 = museo_consecutivo:KH0283+KH0284+KH0285+KH0286+KH0287",
+          "F1a_T": 0.447503,
+          "F1a_p": 0.031697,
+          "F1b_tau": -0.033366,
+          "F1b_p": 0.86014,
+          "F1b_n": 389,
+          "dp_F1a": -0.004299,
+          "dp_F1b": 0.02997
+        },
+        {
+          "unidad": "conjunto:UR056 = museo_consecutivo:KH0290+KH0291+KH0292",
+          "F1a_T": 0.444258,
+          "F1a_p": 0.033897,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.002099,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR058 = museo_consecutivo:KH0294+KH0295",
+          "F1a_T": 0.323553,
+          "F1a_p": 0.089891,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.053895,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR1033 = museo_consecutivo:KH0035+KH0036+KH0037+KH0038+KH0039+KH0040+KH0041",
+          "F1a_T": 0.43983,
+          "F1a_p": 0.032597,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR1124",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR116 = museo_consecutivo:KH0352+KH0353",
+          "F1a_T": 0.43241,
+          "F1a_p": 0.035496,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.0005,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR117 = museo_consecutivo:KH0354+KH0355+KH0356+KH0357",
+          "F1a_T": 0.443035,
+          "F1a_p": 0.030597,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.005399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR131 = museo_consecutivo:KH0370+KH0371+KH0372",
+          "F1a_T": 0.414195,
+          "F1a_p": 0.043696,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0077,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR267 = museo_consecutivo:KH0503+KH0504",
+          "F1a_T": 0.408114,
+          "F1a_p": 0.048395,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.012399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR273 = museo_consecutivo:KH0510+KH0511",
+          "F1a_T": 0.373422,
+          "F1a_p": 0.062594,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.026598,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "conjunto:UR274 = museo_consecutivo:KH0512+KH0513",
+          "F1a_T": 0.389851,
+          "F1a_p": 0.055894,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.019898,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0016+KH0017+KH0018+KH0019+KH0020+KH0021+KH0025+KH0027",
+          "F1a_T": 0.433231,
+          "F1a_p": 0.035696,
+          "F1b_tau": -0.029229,
+          "F1b_p": 0.83017,
+          "F1b_n": 389,
+          "dp_F1a": -0.0003,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0022+KH0024+KH0026+KH0029",
+          "F1a_T": 0.44015,
+          "F1a_p": 0.032297,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0043+KH0044+KH0045+KH0046",
+          "F1a_T": 0.404413,
+          "F1a_p": 0.044596,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0086,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0047+KH0048",
+          "F1a_T": 0.413936,
+          "F1a_p": 0.043896,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0079,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0059+KH0060",
+          "F1a_T": 0.459246,
+          "F1a_p": 0.028197,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.007799,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0087+KH0088+KH0089+KH0090+KH0091+KH0092+KH0093",
+          "F1a_T": 0.428824,
+          "F1a_p": 0.038596,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0026,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0100+KH0105+KH0106+KH0107",
+          "F1a_T": 0.426562,
+          "F1a_p": 0.039896,
+          "F1b_tau": -0.030035,
+          "F1b_p": 0.838162,
+          "F1b_n": 390,
+          "dp_F1a": 0.0039,
+          "dp_F1b": 0.007992
+        },
+        {
+          "unidad": "museo_consecutivo:KH0102+KH0108+KH0109",
+          "F1a_T": 0.440124,
+          "F1a_p": 0.036196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0002,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0110+KH0187",
+          "F1a_T": 0.431144,
+          "F1a_p": 0.037796,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0018,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0113+KH0123",
+          "F1a_T": 0.443385,
+          "F1a_p": 0.035396,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.0006,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0117+KH0168+KH0183+KH0461",
+          "F1a_T": 0.43357,
+          "F1a_p": 0.037996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.002,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0119+KH0141+KH0159",
+          "F1a_T": 0.464123,
+          "F1a_p": 0.026897,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.009099,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0120+KH0121+KH0138+KH0139+KH0148+KH0149",
+          "F1a_T": 0.442372,
+          "F1a_p": 0.033297,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.002699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0127+KH0447+KH0448",
+          "F1a_T": 0.413004,
+          "F1a_p": 0.041596,
+          "F1b_tau": -0.026727,
+          "F1b_p": 0.822178,
+          "F1b_n": 389,
+          "dp_F1a": 0.0056,
+          "dp_F1b": -0.007992
+        },
+        {
+          "unidad": "museo_consecutivo:KH0130+KH0157+KH0158+KH0196",
+          "F1a_T": 0.441623,
+          "F1a_p": 0.032397,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003599,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0134+KH0137+KH0457",
+          "F1a_T": 0.43321,
+          "F1a_p": 0.036896,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0009,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0151+KH0181+KH0441+KH0442+KH0443+KH0458+KH0460+KH0486",
+          "F1a_T": 0.442688,
+          "F1a_p": 0.033797,
+          "F1b_tau": -0.027929,
+          "F1b_p": 0.823177,
+          "F1b_n": 389,
+          "dp_F1a": -0.002199,
+          "dp_F1b": -0.006993
+        },
+        {
+          "unidad": "museo_consecutivo:KH0152+KH0156",
+          "F1a_T": 0.45304,
+          "F1a_p": 0.029097,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.006899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0155+KH0174+KH0437+KH0438",
+          "F1a_T": 0.391063,
+          "F1a_p": 0.051895,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.015899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0160+KH0182",
+          "F1a_T": 0.427559,
+          "F1a_p": 0.036696,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0007,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0163+KH0164+KH0165",
+          "F1a_T": 0.445641,
+          "F1a_p": 0.030197,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.005799,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0175+KH0176",
+          "F1a_T": 0.438755,
+          "F1a_p": 0.031197,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.004799,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0177+KH0178+KH0179+KH0188",
+          "F1a_T": 0.429646,
+          "F1a_p": 0.034997,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.000999,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0189+KH0190+KH0191",
+          "F1a_T": 0.457197,
+          "F1a_p": 0.027297,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.008699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0193+KH0194+KH0195",
+          "F1a_T": 0.434341,
+          "F1a_p": 0.036196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0002,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0197+KH0198",
+          "F1a_T": 0.431892,
+          "F1a_p": 0.036896,
+          "F1b_tau": -0.028511,
+          "F1b_p": 0.826174,
+          "F1b_n": 390,
+          "dp_F1a": 0.0009,
+          "dp_F1b": -0.003996
+        },
+        {
+          "unidad": "museo_consecutivo:KH0208+KH0409",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0215+KH0408+KH0425",
+          "F1a_T": 0.436222,
+          "F1a_p": 0.036496,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0005,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0216+KH0218+KH0422",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.036996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.001,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0219+KH0220+KH0221+KH0222",
+          "F1a_T": 0.465346,
+          "F1a_p": 0.025497,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.010499,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0241+KH0243+KH0253",
+          "F1a_T": 0.401272,
+          "F1a_p": 0.046995,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.010999,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0272+KH0273+KH0274",
+          "F1a_T": 0.401742,
+          "F1a_p": 0.048895,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.012899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0351+KH0363+KH0364",
+          "F1a_T": 0.44836,
+          "F1a_p": 0.032297,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0358+KH0359+KH0365",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.037696,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0017,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0360+KH0362",
+          "F1a_T": 0.421404,
+          "F1a_p": 0.043396,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0074,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0366+KH0367+KH0368",
+          "F1a_T": 0.442934,
+          "F1a_p": 0.032097,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0405+KH0406+KH0407",
+          "F1a_T": 0.446746,
+          "F1a_p": 0.032397,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003599,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0410+KH0411+KH0413+KH0414",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0428+KH0429+KH0430 = procedencia:huaca perez | lima a k a hda infantas and tambo inca",
+          "F1a_T": 0.4437,
+          "F1a_p": 0.033497,
+          "F1b_tau": -0.028452,
+          "F1b_p": 0.829171,
+          "F1b_n": 390,
+          "dp_F1a": -0.002499,
+          "dp_F1b": -0.000999
+        },
+        {
+          "unidad": "museo_consecutivo:KH0433+KH0436",
+          "F1a_T": 0.416358,
+          "F1a_p": 0.045195,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.009199,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0450+KH0451+KH0452",
+          "F1a_T": 0.438384,
+          "F1a_p": 0.035796,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.0002,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0463+KH0464+KH0465",
+          "F1a_T": 0.398466,
+          "F1a_p": 0.050295,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.014299,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0466+KH0474",
+          "F1a_T": 0.413982,
+          "F1a_p": 0.042596,
+          "F1b_tau": -0.030269,
+          "F1b_p": 0.839161,
+          "F1b_n": 390,
+          "dp_F1a": 0.0066,
+          "dp_F1b": 0.008991
+        },
+        {
+          "unidad": "museo_consecutivo:KH0468+KH0469+KH0470",
+          "F1a_T": 0.44783,
+          "F1a_p": 0.032897,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003099,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0478+KH0479+KH0480+KH0481+KH0482",
+          "F1a_T": 0.414297,
+          "F1a_p": 0.043296,
+          "F1b_tau": -0.028047,
+          "F1b_p": 0.826174,
+          "F1b_n": 389,
+          "dp_F1a": 0.0073,
+          "dp_F1b": -0.003996
+        },
+        {
+          "unidad": "museo_consecutivo:KH0484+KH0485",
+          "F1a_T": 0.42501,
+          "F1a_p": 0.039996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.004,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0491+KH0492+KH0493+KH0494+KH0495+KH0496+KH0497",
+          "F1a_T": 0.390925,
+          "F1a_p": 0.053895,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.017899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0500+KH0501",
+          "F1a_T": 0.411963,
+          "F1a_p": 0.045695,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.009699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0502+KH0506+KH0507",
+          "F1a_T": 0.400441,
+          "F1a_p": 0.051395,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.015399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0520+KH0521+KH0522",
+          "F1a_T": 0.43081,
+          "F1a_p": 0.037596,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0016,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0525+KH0526+KH0527+KH0528+KH0530",
+          "F1a_T": 0.425675,
+          "F1a_p": 0.038596,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0026,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0533+KH0534",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0535+KH0536",
+          "F1a_T": 0.430256,
+          "F1a_p": 0.037196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0012,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0537+KH0538+KH0539+KH0540+KH0541+KH0542+KH0543",
+          "F1a_T": 0.430107,
+          "F1a_p": 0.036296,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0003,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0545+KH0546+KH0547+KH0548",
+          "F1a_T": 0.41937,
+          "F1a_p": 0.042696,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0067,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0549+KH0550",
+          "F1a_T": 0.463828,
+          "F1a_p": 0.028297,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.007699,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0551+KH0552+KH0553",
+          "F1a_T": 0.430396,
+          "F1a_p": 0.038496,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0025,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0554+KH0555+KH0556+KH0557",
+          "F1a_T": 0.445665,
+          "F1a_p": 0.034097,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.001899,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0558+KH0559+KH0560",
+          "F1a_T": 0.431165,
+          "F1a_p": 0.038496,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0025,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0561+KH0562+KH0563",
+          "F1a_T": 0.433351,
+          "F1a_p": 0.039196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0032,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0567+KH0569",
+          "F1a_T": 0.438716,
+          "F1a_p": 0.036196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0002,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0574+KH0575+KH0576",
+          "F1a_T": 0.435226,
+          "F1a_p": 0.038196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0022,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0577+KH0578+KH0579+KH0580+KH0581+KH0582",
+          "F1a_T": 0.446503,
+          "F1a_p": 0.031597,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.004399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "museo_consecutivo:KH0674+KH0675",
+          "F1a_T": 0.423833,
+          "F1a_p": 0.039296,
+          "F1b_tau": -0.028394,
+          "F1b_p": 0.828172,
+          "F1b_n": 390,
+          "dp_F1a": 0.0033,
+          "dp_F1b": -0.001998
+        },
+        {
+          "unidad": "procedencia:arica | playa miller #6",
+          "F1a_T": 0.319238,
+          "F1a_p": 0.09529,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.059294,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:armatambo | huaca san pedro",
+          "F1a_T": 0.433201,
+          "F1a_p": 0.036596,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0006,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:atarco",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:cajamarquilla",
+          "F1a_T": 0.425782,
+          "F1a_p": 0.038196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0022,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:chancay",
+          "F1a_T": 0.433652,
+          "F1a_p": 0.036296,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0003,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:chuquitanta",
+          "F1a_T": 0.43083,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:hacienda ullujalla y callengo",
+          "F1a_T": 0.426339,
+          "F1a_p": 0.037796,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0018,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:huacho",
+          "F1a_T": 0.451303,
+          "F1a_p": 0.032897,
+          "F1b_tau": -0.035016,
+          "F1b_p": 0.882118,
+          "F1b_n": 389,
+          "dp_F1a": -0.003099,
+          "dp_F1b": 0.051948
+        },
+        {
+          "unidad": "procedencia:huaquerones",
+          "F1a_T": 0.434275,
+          "F1a_p": 0.035696,
+          "F1b_tau": -0.031003,
+          "F1b_p": 0.845155,
+          "F1b_n": 388,
+          "dp_F1a": -0.0003,
+          "dp_F1b": 0.014985
+        },
+        {
+          "unidad": "procedencia:incahuasi",
+          "F1a_T": 0.42657,
+          "F1a_p": 0.038896,
+          "F1b_tau": -0.024749,
+          "F1b_p": 0.769231,
+          "F1b_n": 279,
+          "dp_F1a": 0.0029,
+          "dp_F1b": -0.060939
+        },
+        {
+          "unidad": "procedencia:leymebamba",
+          "F1a_T": 0.439669,
+          "F1a_p": 0.035896,
+          "F1b_tau": -0.032409,
+          "F1b_p": 0.855145,
+          "F1b_n": 384,
+          "dp_F1a": -0.0001,
+          "dp_F1b": 0.024975
+        },
+        {
+          "unidad": "procedencia:lluta valley",
+          "F1a_T": 0.428641,
+          "F1a_p": 0.038896,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0029,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:marquez",
+          "F1a_T": 0.441939,
+          "F1a_p": 0.032597,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.003399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:nazca",
+          "F1a_T": 0.445028,
+          "F1a_p": 0.033197,
+          "F1b_tau": -0.029377,
+          "F1b_p": 0.833167,
+          "F1b_n": 387,
+          "dp_F1a": -0.002799,
+          "dp_F1b": 0.002997
+        },
+        {
+          "unidad": "procedencia:ocucaje",
+          "F1a_T": 0.446908,
+          "F1a_p": 0.029897,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.006099,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:ocucaje | ullujaya",
+          "F1a_T": 0.442051,
+          "F1a_p": 0.033597,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.002399,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:pachacamac",
+          "F1a_T": 0.436576,
+          "F1a_p": 0.035496,
+          "F1b_tau": 0.054123,
+          "F1b_p": 0.150849,
+          "F1b_n": 164,
+          "dp_F1a": -0.0005,
+          "dp_F1b": -0.679321
+        },
+        {
+          "unidad": "procedencia:paracas",
+          "F1a_T": 0.45493,
+          "F1a_p": 0.028797,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": -0.007199,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:pisco",
+          "F1a_T": 0.411641,
+          "F1a_p": 0.041196,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0052,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:rt 16905 mnaahp decomiso",
+          "F1a_T": 0.419214,
+          "F1a_p": 0.043596,
+          "F1b_tau": -0.02699,
+          "F1b_p": 0.814186,
+          "F1b_n": 390,
+          "dp_F1a": 0.0076,
+          "dp_F1b": -0.015984
+        },
+        {
+          "unidad": "procedencia:santa",
+          "F1a_T": 0.438228,
+          "F1a_p": 0.035896,
+          "F1b_tau": -0.036799,
+          "F1b_p": 0.891109,
+          "F1b_n": 383,
+          "dp_F1a": -0.0001,
+          "dp_F1b": 0.060939
+        },
+        {
+          "unidad": "procedencia:tambo colorado",
+          "F1a_T": 0.429315,
+          "F1a_p": 0.035996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.0,
+          "dp_F1b": 0.0
+        },
+        {
+          "unidad": "procedencia:valle de ica hacienda callango ocucaje",
+          "F1a_T": 0.430972,
+          "F1a_p": 0.036996,
+          "F1b_tau": -0.028762,
+          "F1b_p": 0.83017,
+          "F1b_n": 391,
+          "dp_F1a": 0.001,
+          "dp_F1b": 0.0
+        }
+      ]
+    }
+  },
+  "banderas": {
+    "F1a": {
+      "0.0500": []
+    },
+    "F1b": {},
+    "nota": "Banderas evaluadas en cada umbral Holm (0.0167, 0.025, 0.05) en que la primaria rechazaría; el umbral efectivo depende del orden Holm con F2 (§5.2)."
+  },
+  "tiempo_s": 560.6
+}

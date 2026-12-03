@@ -1,0 +1,10 @@
+P08b §4.2 potencia: tasas (0.05, 0.1, 0.2), R = 200 (P08b.1/.3), 50 (P08b.5), B = 1000
+  maestro_quipus.csv: 39941d3e6382cf48bb7ea2b2d2e91ecda35e48fc515489d587eae14f429b16f0 OK
+  maestro_cuerdas.csv: 52e308dfd510f20cc2b8ad6e12a68e81ed05d9fab031d0faa3685353e2c41a4f OK
+  KH0696.xlsx: 2b051eb4ef2a7c1c918a200c94314ed3b42166ca5d5430fb5166f5ae1dbee81f OK
+  P08b_totalizacion_singleton_y_grupos.md: 19e5ee133f0ec880b7eeee2aeb30aab4424eb871c3a0b8145b54c89ce4e9598d OK
+  compuerta_P08b.json: 091495cf3fb5efb5b7d1d8edc8f93dc8e345a0b2f6cf2688f44a04256ab9313d OK
+  quipus_expuestos_P08b.csv: 286f438dd8404738c8812366f908d301ae1a8d44ff1a03aa18a5ffd9886804d2 OK
+tasa 0.05: {'sembrados_P08b1': 18, 'sembrados_P08b3': 15, 'P08b.1': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.3': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.5': {'pot_005': 0.1, 'pot_001': 0.0, 'R': 50}} (104 s)
+tasa 0.1: {'sembrados_P08b1': 36, 'sembrados_P08b3': 30, 'P08b.1': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.3': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.5': {'pot_005': 0.46, 'pot_001': 0.0, 'R': 50}} (207 s)
+tasa 0.2: {'sembrados_P08b1': 73, 'sembrados_P08b3': 61, 'P08b.1': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.3': {'pot_005': 1.0, 'pot_001': 1.0, 'R': 200}, 'P08b.5': {'pot_005': 0.98, 'pot_001': 0.04, 'R': 50}} (310 s)
