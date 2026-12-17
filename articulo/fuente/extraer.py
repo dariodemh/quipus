@@ -54,6 +54,37 @@ for g, x in u[u.nivel == 0].groupby('grupo'):
     grupos.append(dict(g=int(g), cel=cel, suma=suma, destino=bg if best >= 6 else None, exactas=best))
 D['ur270'] = grupos
 
+# --- mini-quipus reales del archivo del maní para Figura 5b (entrega 1653 y muestras representativas)
+def _grupo_cuerdas(kfg, g, max_n=None, con_subs=False):
+    sub = Q(kfg)
+    p = sub[(sub.nivel == 0) & (sub.grupo == g)]
+    if max_n is not None:
+        p = p.iloc[:max_n]
+    out = []
+    for r in p.itertuples():
+        item = cord(r)
+        if con_subs:
+            s = sub[(sub.padre == r.cuerda) & (sub.nivel == 1)]
+            if len(s):
+                item['s'] = cord(s.iloc[0])
+        out.append(item)
+    return out
+
+D['archivo_quipus'] = {
+    'UR270':  dict(g=0,  c=_grupo_cuerdas('UR270',  0, None, True)),
+    'UR278':  dict(g=21, c=_grupo_cuerdas('UR278', 21, None, False)),
+    'UR273B': dict(g=9,  c=_grupo_cuerdas('UR273B', 9, None, False)),
+    'UR273A': dict(g=9,  c=_grupo_cuerdas('UR273A', 9, None, False)),
+    'UR275':  dict(g=16, c=_grupo_cuerdas('UR275', 16, None, False)),
+    'UR266':  dict(g=25, c=_grupo_cuerdas('UR266', 25, None, False)),
+    'UR269':  dict(g=5,  c=_grupo_cuerdas('UR269',  5, 5,    True)),
+    'UR268':  dict(g=1,  c=_grupo_cuerdas('UR268',  1, 6,    True)),
+    'UR272':  dict(g=1,  c=_grupo_cuerdas('UR272',  1, 5,    True)),
+    'UR277':  dict(g=2,  c=_grupo_cuerdas('UR277',  2, 5,    True)),
+    'UR276':  dict(g=0,  c=_grupo_cuerdas('UR276',  0, 5,    True)),
+    'UR279':  dict(g=0,  c=_grupo_cuerdas('UR279',  0, 5,    True)),
+}
+
 # --- totales de fila de UR278 y destino en el libro (tabla traducida)
 t = pd.read_csv(f'{R}/analisis/29_lectura_incahuasi/tabla_traducida.csv')
 tot = t[(t.quipu == 'UR278') & t.rol.str.contains('total del registro')]

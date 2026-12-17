@@ -25,41 +25,52 @@ function espera(ms){ return new Promise(r => setTimeout(r, REDUCIR ? 0 : ms)); }
 
 // colores de cuerda según el código del transcriptor
 const CC = {W:'#f4f0e6',AB:'#b58d5c',MB:'#7d5636',DB:'#4b3220',LB:'#cdab7d',YB:'#c9a54e',NB:'#a07c58',KB:'#3a2a20',
-  RL:'#c4574f',RB:'#8e3b2f',R:'#b33a2e',PK:'#e3a6b6',B:'#3c4f9e',G:'#4f7d4f',Y:'#d9b43a',GR:'#8d8a84',BS:'#5f6a8a',HB:'#8a6d4b',FR:'#a66a50',SR:'#b9502f'};
+  RL:'#c4574f',RB:'#8e3b2f',R:'#b33a2e',PK:'#e3a6b6',B:'#3c4f9e',G:'#4f7d4f',GG:'#7b856b',YG:'#9da355',Y:'#d9b43a',GR:'#8d8a84',BS:'#5f6a8a',HB:'#8a6d4b',FR:'#a66a50',SR:'#b9502f'};
 function colorCuerda(code){ const c = String(code || '').split(':')[0].split('-')[0]; return CC[c] || '#9a7b5a'; }
 
 // dibuja una cuerda colgante con sus nudos a escala; devuelve los nudos con su posición
 function cuerda(g, x, y0, c, sc, op){
   op = op || {};
-  const pos = c.k.map(k => k[2]).filter(p => p !== null);
-  const paso = op.paso || 4.6, r = op.r || 2.3, er = op.r ? op.r + .6 : 2.8;
-  const alto = (n, t) => t === 'S' ? (n - 1) * paso + 2 * r : t === 'L' ? 4 + n * (op.vuelta || 3.1) : 4 * er;
+  const ks = (c.k || []).slice().sort((a, b) => (a[2] === null ? 1e9 : a[2]) - (b[2] === null ? 1e9 : b[2]));
+  const pos = ks.map(k => k[2]).filter(p => p !== null);
+  const paso = op.paso || 4.6, r = op.r || 2.3, er = op.er || (op.r ? op.r + .55 : 2.8);
+  const gap = op.gap || 2.5, lpad = op.lpad !== undefined ? op.lpad : 3.6;
+  const alto = (n, t) => t === 'S' ? (n - 1) * paso + 2 * r : t === 'L' ? lpad + n * (op.vuelta || 3.1) : 4 * er;
   // cada nudo va en su posición, pero nunca encima del anterior ni de la cuerda principal
   let fondo = y0 + 2;
-  const ys = c.k.map(([n, t, p]) => {
+  const ys = ks.map(([n, t, p]) => {
     if (p === null) return null;
-    const h = alto(n, t), arriba = Math.max(y0 + p * sc - h / 2, fondo + 2);
+    const h = alto(n, t), arriba = Math.max(y0 + p * sc - h / 2, fondo + gap);
     fondo = arriba + h;
     return arriba + h / 2;
   });
-  const largo = Math.max((c.l || (Math.max(0, ...pos) + 8)) * sc, fondo - y0 + 6);
+  const rawL = c.l || (Math.max(0, ...pos) + 8);
+  const capL = op.maxLargo ? Math.min(rawL, op.maxLargo) : rawL;
+  const largo = Math.max(capL * sc, fondo - y0 + (op.cola || 6));
   const col = colorCuerda(c.col);
-  el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:var(--regla);stroke-width:' + ((op.w || 3) + 2) + ';stroke-linecap:round'}, g);
-  el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:' + col + ';stroke-width:' + (op.w || 3) + ';stroke-linecap:round'}, g);
+  const w = op.w || 3;
+  el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:var(--regla);stroke-width:' + (w + 1.6) + ';stroke-linecap:round'}, g);
+  el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:' + col + ';stroke-width:' + w + ';stroke-linecap:round'}, g);
   const out = [];
-  c.k.forEach((k, j) => {
+  const sStroke = r <= 1.5 ? 0.5 : 0.65;
+  const lStroke = (op.lw || 8) < 6 ? 0.85 : 1.1;
+  const eStroke = er < 2 ? 1.35 : 1.75;
+  // los nudos usan tinta oscura fija con halo claro para ser siempre legibles sobre cuerdas blancas (W) incluso en tema oscuro
+  const kFill = '#1b1815', kHalo = '#f4efe6';
+  ks.forEach((k, j) => {
     const [n, t, p, v] = k; if (p === null) return;
     const y = ys[j], kg = el('g', null, g);
-    const tinta = 'fill:var(--tinta)';
     if (t === 'S'){
-      for (let i = 0; i < n; i++) el('circle', {cx:x, cy:y + (i - (n - 1) / 2) * paso, r, style:tinta}, kg);
+      for (let i = 0; i < n; i++) el('circle', {cx:x, cy:y + (i - (n - 1) / 2) * paso, r, style:'fill:' + kFill + ';stroke:' + kHalo + ';stroke-width:' + sStroke}, kg);
     } else if (t === 'L'){
-      const h = 4 + n * (op.vuelta || 3.1), w = op.lw || 8;
-      el('rect', {x:x - w / 2, y:y - h / 2, width:w, height:h, rx:w / 2, style:tinta}, kg);
-      for (let i = 1; i < n; i++){ const yy = y - h / 2 + i * h / n; el('line', {x1:x - w / 2 + 1, y1:yy - 1.5, x2:x + w / 2 - 1, y2:yy + 1.5, style:'stroke:var(--tarjeta);stroke-width:1.1'}, kg); }
+      const h = lpad + n * (op.vuelta || 3.1), lw = op.lw || 8;
+      el('rect', {x:x - lw / 2, y:y - h / 2, width:lw, height:h, rx:lw / 2, style:'fill:' + kFill + ';stroke:' + kHalo + ';stroke-width:0.5'}, kg);
+      for (let i = 1; i < n; i++){ const yy = y - h / 2 + i * h / n; el('line', {x1:x - lw / 2 + .8, y1:yy - 1.2, x2:x + lw / 2 - .8, y2:yy + 1.2, style:'stroke:' + kHalo + ';stroke-width:' + lStroke}, kg); }
     } else if (t === 'E'){
-      el('circle', {cx:x, cy:y - er, r:er, style:'fill:none;stroke:var(--tinta);stroke-width:1.8'}, kg);
-      el('circle', {cx:x, cy:y + er, r:er, style:'fill:none;stroke:var(--tinta);stroke-width:1.8'}, kg);
+      el('circle', {cx:x, cy:y - er, r:er, style:'fill:none;stroke:' + kHalo + ';stroke-width:' + (eStroke + 1.3)}, kg);
+      el('circle', {cx:x, cy:y + er, r:er, style:'fill:none;stroke:' + kHalo + ';stroke-width:' + (eStroke + 1.3)}, kg);
+      el('circle', {cx:x, cy:y - er, r:er, style:'fill:none;stroke:' + kFill + ';stroke-width:' + eStroke}, kg);
+      el('circle', {cx:x, cy:y + er, r:er, style:'fill:none;stroke:' + kFill + ';stroke-width:' + eStroke}, kg);
     }
     out.push({y, n, t, v, g:kg});
   });
@@ -139,7 +150,7 @@ function cuerda(g, x, y0, c, sc, op){
   el('line', {x1:340, y1:288, x2:590, y2:288, style:'stroke:var(--tinta);stroke-width:1'}, svg);
   tx(svg, 340, 314, r.nudos.map(k => k.v).join(' + ') + ' =', {'font-size':17, class:'m'});
   tx(svg, 590, 316, String(c.v), {'text-anchor':'end', class:'m', 'font-size':28, style:'fill:var(--indigo);font-weight:500'});
-  tx(svg, x - 14, y0 + r.largo + 18, c.c + ' · color ' + c.col, {'font-size':12, class:'g', 'text-anchor':'middle'});
+  tx(svg, x, y0 + r.largo + 18, c.c + ' · color ' + c.col, {'font-size':12, class:'g', 'text-anchor':'middle'});
 })();
 
 /* ---------- figura 2: prueba de permutación ---------- */
@@ -306,48 +317,199 @@ function cuerda(g, x, y0, c, sc, op){
   });
 })();
 
+/* ---------- figura 5b: el archivo con quipus reales ---------- */
+(function figArchivoQuipus(){
+  const svg = $('svg-archivo-quipus'), out = $('archivo-quipus-salida');
+  if (!svg || !D.archivo_quipus) return;
+  const AQ = D.archivo_quipus;
+  const C = {d:'var(--ev-d)', a:'var(--ev-a)', p:'var(--ev-p)', c:'var(--gris)'};
+  const def = el('defs', null, svg);
+  Object.entries(C).forEach(([k, c]) => {
+    const m = el('marker', {id:'ptq-' + k, viewBox:'0 0 10 10', refX:9, refY:5, markerWidth:7, markerHeight:7, orient:'auto-start-reverse'}, def);
+    el('path', {d:'M0 0L10 5L0 10z', style:'fill:' + c}, m);
+  });
+
+  // tarjetas con quipus reales del registro 1653 (y laterales)
+  const N = {
+    UR275:  {x:185, y:16,  w:165, h:172, sc:2.65, maxL:33, sub:tl('g16 · 1653, 47, 1606', 'g16 · 1653, 47, 1606'), showVals:true},
+    UR266:  {x:420, y:16,  w:185, h:172, sc:2.45, maxL:36, sub:tl('g25 · 100, 1653, 1153, 47', 'g25 · 100, 1653, 1153, 47'), showVals:true},
+    UR269:  {x:730, y:16,  w:218, h:172, sc:2.6,  maxL:34, sub:tl('g5 · libro lateral (1653)', 'g5 · side ledger (1653)'), lateral:true, showVals:true},
+    UR278:  {x:86,  y:248, w:232, h:172, sc:2.65, maxL:34, sub:tl('fila 21 · 9 celdas (Σ 1654)', 'row 21 · 9 cells (Σ 1654)'), showVals:true},
+    UR273B: {x:342, y:248, w:176, h:172, sc:2.75, maxL:32, sub:tl('g9 · cabecera 1200', 'g9 · header 1200'), showVals:true},
+    UR273A: {x:540, y:248, w:140, h:172, sc:2.75, maxL:32, sub:tl('g9 · cabecera 453', 'g9 · header 453'), showVals:true},
+    UR268:  {x:730, y:248, w:218, h:172, sc:2.4,  maxL:36, sub:tl('g1 · libro lateral (cuota 208)', 'g1 · side ledger (quota 208)'), lateral:true, showVals:true},
+    UR270:  {x:116, y:480, w:348, h:176, sc:2.6,  maxL:32, sub:tl('g0 · 9 colgantes (1200) + 9 subs (453)', 'g0 · 9 pendants (1200) + 9 subs (453)'), showVals:true, showSubs:true}
+  };
+
+  // flechas entre tarjetas (misma estructura de evidencia que la figura 5)
+  const E = [
+    ['UR270',  'UR278',  'd', 240, 480, 202, 420, tl('UR270 g0 (colgante + subsidiaria en cada par) da las nueve celdas de UR278 fila 21.', 'UR270 g0 (pendant + subsidiary in each pair) gives the nine cells of UR278 row 21.')],
+    ['UR270',  'UR273B', 'd', 310, 480, 422, 420, tl('La suma de los nueve colgantes de UR270 g0 es exactamente 1200, la cabecera de UR273B g9.', 'The sum of the nine pendants of UR270 g0 is exactly 1200, the header of UR273B g9.')],
+    ['UR270',  'UR273A', 'a', 355, 480, 595, 420, tl('La suma de las nueve subsidiarias de UR270 g0 es exactamente 453, la cabecera de UR273A g9.', 'The sum of the nine subsidiaries of UR270 g0 is exactly 453, the header of UR273A g9.')],
+    ['UR278',  'UR275',  'd', 202, 248, 245, 188, tl('El total de la fila 21 de UR278 (1653 tras corregir p180) pasa a la cabecera de UR275 g16.', 'The total of UR278 row 21 (1653 after correcting p180) enters the header of UR275 g16.')],
+    ['UR278',  'UR266',  'd', 238, 248, 495, 188, tl('Y reaparece en la segunda copia del libro, UR266 g25 (1653 y cuota 47).', 'And reappears in the second ledger copy, UR266 g25 (1653 and quota 47).')],
+    ['UR273B', 'UR275',  'a', 422, 248, 275, 188, tl('Por el segundo camino, 1200 (UR273B) + 453 (UR273A) = 1653 en UR275 g16.', 'Along the second route, 1200 (UR273B) + 453 (UR273A) = 1653 in UR275 g16.')],
+    ['UR273A', 'UR275',  'a', 595, 248, 304, 188, ''],
+    ['UR275',  'UR266',  'c', 350, 102, 420, 102, tl('UR275 g16 y UR266 g25 registran la misma entrega de 1653 con su cuota fija de 47.', 'UR275 g16 and UR266 g25 record the same delivery of 1653 with its fixed quota of 47.')]
+  ];
+  const flechas = [];
+  const gFlechas = el('g', null, svg);
+  E.forEach(([a, b, ev, x1, y1, x2, y2, txt]) => {
+    const p = el('path', {
+      d:'M' + x1 + ' ' + y1 + 'L' + x2 + ' ' + y2,
+      style:'fill:none;stroke:' + C[ev] + ';stroke-width:' + (ev === 'c' ? 1.6 : 2.8) + (ev === 'c' ? ';stroke-dasharray:5 4' : ''),
+      'marker-end':ev === 'c' ? '' : 'url(#ptq-' + ev + ')'
+    }, gFlechas);
+    flechas.push({p, txt, ev, a, b});
+  });
+
+  // niveles a la izquierda
+  [[tl('Nivel 2', 'Level 2'), tl('libro', 'ledger'), 98],
+   [tl('Nivel 1', 'Level 1'), tl('resúmenes', 'summaries'), 330],
+   [tl('Nivel 0', 'Level 0'), tl('detalle', 'detail'), 564]].forEach(([t, t2, y]) => {
+    tx(svg, 10, y - 2, t, {'font-size':12, style:'font-weight:600;fill:var(--fibra)'});
+    tx(svg, 10, y + 14, t2, {'font-size':11.5, class:'g'});
+  });
+
+  const tarjetas = {};
+  function miniQuipu(id, cfg, compacto){
+    const rec = AQ[id];
+    const g = el('g', {style:'cursor:pointer', tabindex:0}, svg);
+    el('rect', {x:cfg.x, y:cfg.y, width:cfg.w, height:cfg.h, rx:8,
+      style:'fill:' + (compacto ? 'var(--suave)' : 'var(--tarjeta)') + ';stroke:' + (cfg.lateral || compacto ? 'var(--regla)' : 'var(--fibra)') + ';stroke-width:' + (compacto ? 1.1 : 1.4)}, g);
+    tx(g, cfg.x + cfg.w / 2, cfg.y + (compacto ? 15 : 17), id, {'text-anchor':'middle', 'font-size':compacto ? 11.5 : 13.5, class:'m', style:'font-weight:600' + (compacto ? ';fill:var(--gris)' : '')});
+    if (!compacto && cfg.sub) tx(g, cfg.x + cfg.w / 2, cfg.y + 31, cfg.sub, {'text-anchor':'middle', 'font-size':9.5, class:'g'});
+    const cords = rec.c;
+    const n = cords.length;
+    const yCord = cfg.y + (compacto ? 24 : 44);
+    const padX = compacto ? 12 : (n <= 4 ? 28 : n <= 6 ? 22 : 18);
+    el('line', {x1:cfg.x + (compacto ? 8 : 12), y1:yCord, x2:cfg.x + cfg.w - (compacto ? 8 : 12), y2:yCord, style:'stroke:var(--fibra);stroke-width:' + (compacto ? 3 : 3.8) + ';stroke-linecap:round'}, g);
+    const usable = cfg.w - 2 * padX;
+    const step = n > 1 ? usable / (n - 1) : 0;
+    const startX = n > 1 ? cfg.x + padX : cfg.x + cfg.w / 2;
+    const hasSubs = cords.some(c => c.s);
+    const kop = compacto
+      ? {w:1.8, paso:1.9, r:0.95, er:1.3, vuelta:1.25, lw:3.8, lpad:2.4, gap:1.8, maxLargo:cfg.maxL, cola:4}
+      : {w:2.2, paso:2.1, r:1.05, er:1.45, vuelta:1.4, lw:4.4, lpad:2.8, gap:2.0, maxLargo:cfg.maxL, cola:4};
+
+    cords.forEach((c, i) => {
+      const cx = startX + i * step;
+      const px = (hasSubs && c.s) ? cx - (compacto ? 3 : 4.2) : cx;
+      cuerda(g, px, yCord, c, cfg.sc, kop);
+      if (c.s){
+        const sx = px + (compacto ? 6.2 : 8.5);
+        el('path', {d:'M' + px + ' ' + (yCord + 1.5) + ' q ' + ((sx - px) * 0.5) + ' 0.5 ' + (sx - px) + ' 2.5',
+          style:'fill:none;stroke:' + colorCuerda(c.s.col) + ';stroke-width:' + (compacto ? 1.2 : 1.5)}, g);
+        cuerda(g, sx, yCord + 2.5, c.s, cfg.sc, Object.assign({}, kop, {w:compacto ? 1.4 : 1.7}));
+      }
+      if (!compacto && cfg.showVals && c.v){
+        const yVal = cfg.y + cfg.h - 7;
+        if (cfg.showSubs){
+          tx(g, cx, yVal - 9, String(c.v), {'text-anchor':'middle', 'font-size':7.5, class:'m g'});
+          if (c.s && c.s.v) tx(g, cx, yVal, '+' + c.s.v, {'text-anchor':'middle', 'font-size':7.2, class:'m g'});
+        } else {
+          tx(g, cx, yVal, String(c.v), {'text-anchor':'middle', 'font-size':n >= 8 ? 8 : 9, class:'m g'});
+        }
+      }
+    });
+
+    const resumen = id + ' (g' + rec.g + '): ' + cords.map(c => (c.v || 0) + (c.s && c.s.v ? '+' + c.s.v : '')).join(' · ');
+    const on = () => {
+      Object.entries(tarjetas).forEach(([k, tg]) => { tg.style.opacity = k === id ? 1 : .45; });
+      if (out) out.textContent = resumen;
+    };
+    const off = () => { Object.values(tarjetas).forEach(tg => { tg.style.opacity = 1; }); };
+    g.addEventListener('mouseenter', on); g.addEventListener('focus', on); g.addEventListener('click', on);
+    g.addEventListener('mouseleave', off); g.addEventListener('blur', off);
+    tarjetas[id] = g;
+  }
+
+  Object.entries(N).forEach(([id, cfg]) => miniQuipu(id, cfg, false));
+
+  // fuera de la cuenta (4 mini-quipus reales)
+  tx(svg, 725, 492, tl('fuera de la cuenta', 'outside the account'), {'text-anchor':'middle', 'font-size':11, class:'g'});
+  ['UR272', 'UR277', 'UR276', 'UR279'].forEach((id, i) => {
+    miniQuipu(id, {x:508 + i * 112, y:504, w:102, h:150, sc:2.8, maxL:30, lateral:true}, true);
+  });
+
+  // leyenda
+  const ley = [['d', tl('indicio fuerte', 'strong indication')], ['a', tl('indicio', 'indication')], ['c', tl('copia', 'copy')]];
+  ley.forEach(([k, t], i) => {
+    const x = 116 + i * 124;
+    el('line', {x1:x, y1:676, x2:x + 24, y2:676, style:'stroke:' + C[k] + ';stroke-width:3' + (k === 'c' ? ';stroke-dasharray:5 4' : '')}, svg);
+    tx(svg, x + 30, 680, t, {'font-size':11.5});
+  });
+  tx(svg, 948, 680, tl('Pasa el cursor por cualquier quipu para ver sus cifras.', 'Hover or tap any khipu to inspect its figures.'), {'text-anchor':'end', 'font-size':11, class:'g'});
+
+  let corriendo = false;
+  const btn = $('archivo-quipus-jugar');
+  if (btn) btn.addEventListener('click', async () => {
+    if (corriendo) return; corriendo = true;
+    flechas.forEach(f => f.p.style.opacity = .12);
+    for (const f of flechas){ f.p.style.opacity = 1; if (f.txt && out) out.textContent = f.txt; await espera(f.txt ? 1550 : 300); }
+    if (out) out.textContent = tl('La misma entrega (1653) llega al libro por dos caminos.', 'The same delivery (1653) reaches the ledger by two routes.');
+    corriendo = false;
+  });
+})();
+
 /* ---------- figura 6: celdas UR270 → UR278 ---------- */
 (function figCeldas(){
   const svg = $('svg-celdas'), tabs = $('celdas-tabs');
   const pares = D.ur270.filter(g => g.destino !== null);
   const filas = Object.fromEntries(D.ur278.map(f => [f.g, f]));
-  const X = i => 150 + i * 92, sc = 3.1;
+  const X = i => 150 + i * 92, sc = 3.8;
+  const kop = {w:2.8, paso:2.7, r:1.4, er:1.95, vuelta:1.9, lw:6.2, lpad:3.4, gap:2.5, maxLargo:36, cola:5};
+  const kopS = Object.assign({}, kop, {w:2.1});
+  function guias(y0, niveles){
+    niveles.forEach(([cm, etq]) => {
+      const yy = y0 + cm * sc;
+      el('line', {x1:110, y1:yy, x2:X(8) + 40, y2:yy, style:'stroke:var(--regla);stroke-width:0.8;stroke-dasharray:3 4;opacity:.7'}, svg);
+      tx(svg, 102, yy + 3.5, etq, {'text-anchor':'end', 'font-size':10, class:'m g'});
+    });
+  }
   function dibujar(par){
     limpiar(svg);
     const fila = filas[par.destino];
     const cols = [];
+    const yTop = 26, yBot = 382;
+    // bandas guía posicionales (centenas, decenas, unidades)
+    guias(yTop, [[4.2, '100'], [10.5, '10'], [18.0, '1']]);
+    guias(yBot, [[4.6, '100'], [11.2, '10'], [19.2, '1']]);
     // UR270 arriba
-    el('line', {x1:110, y1:26, x2:X(8) + 40, y2:26, style:'stroke:var(--fibra);stroke-width:5;stroke-linecap:round'}, svg);
+    el('line', {x1:110, y1:yTop, x2:X(8) + 40, y2:yTop, style:'stroke:var(--fibra);stroke-width:5;stroke-linecap:round'}, svg);
     tx(svg, 10, 30, 'UR270', {'font-size':15, class:'m', style:'font-weight:500'}); tx(svg, 10, 48, tl('grupo ', 'group ') + par.g, {'font-size':12, class:'g'});
     // UR278 abajo
-    el('line', {x1:110, y1:330, x2:X(8) + 40, y2:330, style:'stroke:var(--fibra);stroke-width:5;stroke-linecap:round'}, svg);
-    tx(svg, 10, 334, 'UR278', {'font-size':15, class:'m', style:'font-weight:500'}); tx(svg, 10, 352, tl('fila ', 'row ') + fila.g, {'font-size':12, class:'g'});
+    el('line', {x1:110, y1:yBot, x2:X(8) + 40, y2:yBot, style:'stroke:var(--fibra);stroke-width:5;stroke-linecap:round'}, svg);
+    tx(svg, 10, yBot + 4, 'UR278', {'font-size':15, class:'m', style:'font-weight:500'}); tx(svg, 10, yBot + 22, tl('fila ', 'row ') + fila.g, {'font-size':12, class:'g'});
     const R = [tl('colgante', 'pendant'), tl('subsidiaria', 'subsidiary'), tl('suma', 'sum'), 'UR278'];
-    R.forEach((r, i) => tx(svg, 10, 216 + i * 22, r, {'font-size':12, class:'g'}));
+    R.forEach((r, i) => tx(svg, 10, 246 + i * 22, r, {'font-size':12, class:'g'}));
     let ok = 0;
     par.cel.forEach((c, i) => {
       const x = X(i), g = el('g', {tabindex:0, style:'cursor:pointer'}, svg);
-      const fondo = el('rect', {x:x - 40, y:6, width:80, height:508, rx:8, style:'fill:var(--indigo);opacity:0'}, g);
-      cuerda(g, x - 8, 26, c.P, sc, {w:3, paso:3.6, r:1.8, vuelta:2.4, lw:6});
-      if (c.S){ el('path', {d:'M' + (x - 8) + ' 34 q 8 2 14 10', style:'fill:none;stroke:' + colorCuerda(c.S.col) + ';stroke-width:2'}, g);
-        cuerda(g, x + 6, 44, c.S, sc, {w:2, paso:3.6, r:1.8, vuelta:2.4, lw:6}); }
+      const fondo = el('rect', {x:x - 40, y:6, width:80, height:596, rx:8, style:'fill:var(--indigo);opacity:0'}, g);
+      cuerda(g, x - 9, yTop, c.P, sc, kop);
+      if (c.S){
+        // la subsidiaria nace a ~0,8 cm bajo la cuerda principal, alineando sus órdenes decimales con la colgante
+        el('path', {d:'M' + (x - 9) + ' ' + (yTop + 2) + ' q 9 0.5 18 3', style:'fill:none;stroke:' + colorCuerda(c.S.col) + ';stroke-width:1.9'}, g);
+        cuerda(g, x + 9, yTop + 3, c.S, sc, kopS);
+      }
       const cel = fila.cel[i];
-      cuerda(g, x, 330, cel, sc, {w:3, paso:3.6, r:1.8, vuelta:2.4, lw:6});
+      cuerda(g, x, yBot, cel, sc, kop);
       const suma = par.suma[i], v = cel.v, dif = (v === null || v === undefined) ? null : v - suma;
       const col = dif === 0 ? 'var(--ok)' : (dif !== null && Math.abs(dif) === 1) ? 'var(--casi)' : 'var(--mal)';
       if (dif === 0) ok++;
-      tx(g, x, 216, fmt(c.P.v), {'text-anchor':'middle', class:'m', 'font-size':13});
-      tx(g, x, 238, c.S ? '+ ' + fmt(c.S.v) : '·', {'text-anchor':'middle', class:'m', 'font-size':13});
-      tx(g, x, 260, '= ' + suma, {'text-anchor':'middle', class:'m', 'font-size':14, style:'font-weight:500'});
-      tx(g, x, 282, fmt(v), {'text-anchor':'middle', class:'m', 'font-size':14, style:'font-weight:500;fill:' + col});
-      el('circle', {cx:x, cy:300, r:4, style:'fill:' + col}, g);
+      tx(g, x, 246, fmt(c.P.v), {'text-anchor':'middle', class:'m', 'font-size':13});
+      tx(g, x, 268, c.S ? '+ ' + fmt(c.S.v) : '·', {'text-anchor':'middle', class:'m', 'font-size':13});
+      tx(g, x, 290, '= ' + suma, {'text-anchor':'middle', class:'m', 'font-size':14, style:'font-weight:500'});
+      tx(g, x, 312, fmt(v), {'text-anchor':'middle', class:'m', 'font-size':14, style:'font-weight:500;fill:' + col});
+      el('circle', {cx:x, cy:332, r:4, style:'fill:' + col}, g);
       cols.push({g, fondo});
       const on = () => cols.forEach(o => { o.fondo.style.opacity = o.g === g ? .08 : 0; o.g.style.opacity = o.g === g ? 1 : .45; });
       const off = () => cols.forEach(o => { o.fondo.style.opacity = 0; o.g.style.opacity = 1; });
       g.addEventListener('mouseenter', on); g.addEventListener('focus', on); g.addEventListener('click', on);
       g.addEventListener('mouseleave', off); g.addEventListener('blur', off);
     });
-    tx(svg, 10, 304, ok + tl(' de 9 exactas', ' of 9 exact'), {'font-size':12.5, style:'fill:var(--ok);font-weight:600'});
+    tx(svg, 10, 336, ok + tl(' de 9 exactas', ' of 9 exact'), {'font-size':12.5, style:'fill:var(--ok);font-weight:600'});
   }
   pares.forEach((p, i) => {
     const b = document.createElement('button'); b.className = 'boton'; b.textContent = tl('grupo ', 'group ') + p.g + tl(' → fila ', ' → row ') + p.destino;
@@ -456,7 +618,7 @@ function cuerda(g, x, y0, c, sc, op){
     c.k.forEach(k => { if (k[1] === 'L'){ k[0] = v; k[3] = v; } });
     const valor = c.k.reduce((s, k) => s + k[3], 0);
     el('line', {x1:40, y1:30, x2:220, y2:30, style:'stroke:var(--fibra);stroke-width:6;stroke-linecap:round'}, svg);
-    const r = cuerda(svg, 130, 30, c, 4.8, {w:4, paso:5.5, r:2.8, vuelta:3.8, lw:11});
+    const r = cuerda(svg, 130, 30, c, 4.8, {w:4, paso:5.2, r:2.7, vuelta:3.3, lw:11});
     r.nudos.forEach(k => { el('line', {x1:150, y1:k.y, x2:230, y2:k.y, style:'stroke:var(--regla);stroke-dasharray:3 3'}, svg); tx(svg, 236, k.y + 4, String(k.v), {class:'m', 'font-size':13, style:k.t === 'L' ? 'fill:var(--cochinilla);font-weight:600' : ''}); });
     const fila = 1654 - 238 + valor;
     const R = [[tl('La celda vale', 'The cell is'), valor, ''], [tl('UR270 da, para esa celda', 'UR270 gives, for that cell'), 237, valor === 237], [tl('La fila 21 suma', 'Row 21 adds up to'), fila, ''], [tl('El libro dice', 'The ledger says'), 1653, fila === 1653]];
@@ -482,8 +644,8 @@ function cuerda(g, x, y0, c, sc, op){
   el('line', {x1:X(0), y1:80, x2:X(1000), y2:80, style:'stroke:var(--tinta)'}, svg);
   for (let t = 0; t <= 1000; t += 250){ el('line', {x1:X(t), y1:80, x2:X(t), y2:t % 500 ? 85 : 90, style:'stroke:var(--tinta)'}, svg); if (t % 500 === 0) tx(svg, X(t), 108, t + ' t', {'text-anchor':'middle', 'font-size':12, class:'g m'}); }
   tx(svg, X(470), 26, tl('~470 t (carga precolombina)', '~470 t (pre-Columbian carga)'), {'text-anchor':'middle', 'font-size':13.5, style:'fill:var(--indigo);font-weight:600'});
-  tx(svg, X(470) + 6, 66, tl('carga, 8 kg', 'carga, 8 kg'), {'text-anchor':'start', 'font-size':12, style:'fill:var(--indigo);font-weight:500'});
-  tx(svg, X(950) - 6, 66, tl('cota colonial: fanega, 16 kg (950 t)', 'colonial upper bound: fanega, 16 kg (950 t)'), {'text-anchor':'end', 'font-size':11.5, class:'g'});
+  tx(svg, X(470) - 8, 66, tl('carga, 8 kg', 'carga, 8 kg'), {'text-anchor':'end', 'font-size':12, style:'fill:var(--indigo);font-weight:500'});
+  tx(svg, (X(470) + X(950)) / 2, 66, tl('cota colonial: fanega, 16 kg (950 t)', 'colonial upper bound: fanega, 16 kg (950 t)'), {'text-anchor':'middle', 'font-size':11.5, class:'g'});
   tx(svg, X(0), 138, tl('Orden de magnitud. La carga es la unidad más plausible en época incaica.', 'Order of magnitude. The carga is the most plausible unit in Inka times.'), {'font-size':12, class:'g'});
 })();
 
@@ -511,7 +673,7 @@ function cuerda(g, x, y0, c, sc, op){
     const am = (a0 + ang - paso) / 2, ca = Math.cos(am), sa = Math.sin(am);
     const banda = []; for (let q = a0 - paso * .45; q <= ang - paso * .55; q += paso / 6) banda.push((cx + (rx + 13) * Math.cos(q)).toFixed(1) + ' ' + (cy + (ry + 13) * Math.sin(q)).toFixed(1));
     if (banda.length > 1) el('path', {d:'M' + banda.join('L'), style:'fill:none;stroke:var(--regla);stroke-width:7;stroke-linecap:round'}, svg);
-    tx(svg, cx + (rx + 26) * ca, cy + (ry + 22) * sa + 5, L, {'text-anchor':ca > .35 ? 'start' : ca < -.35 ? 'end' : 'middle', 'font-size':14, style:'font-weight:600'});
+    tx(svg, cx + (rx + 26) * ca, cy + (ry + 27) * sa + 5, L, {'text-anchor':ca > .35 ? 'start' : ca < -.35 ? 'end' : 'middle', 'font-size':14, style:'font-weight:600'});
     ang += hueco * paso;
   });
   const COL = n => n.startsWith('bien apoyado') ? 'var(--ev-d)' : n.startsWith('apoyado') ? 'var(--ev-a)' : 'var(--ev-p)';
@@ -735,8 +897,12 @@ function cuerda(g, x, y0, c, sc, op){
   el('line', {x1:x0, y1:y, x2:x0 + largo, y2:y, style:'stroke:' + colorCuerda(c.col) + ';stroke-width:4;stroke-linecap:round'}, svg);
   c.k.forEach(([n, t, p, v]) => {
     const x = X(p);
-    if (t === 'S') for (let i = 0; i < n; i++) el('circle', {cx:x + (i - (n - 1) / 2) * 7, cy:y, r:3.4, style:'fill:var(--tinta)'}, svg);
-    else if (t === 'L'){ const w = 6 + n * 4.5; el('rect', {x:x - w / 2, y:y - 5.5, width:w, height:11, rx:5.5, style:'fill:var(--tinta)'}, svg); }
+    if (t === 'S') for (let i = 0; i < n; i++) el('circle', {cx:x + (i - (n - 1) / 2) * 7, cy:y, r:3.4, style:'fill:#1b1815;stroke:#f4efe6;stroke-width:0.65'}, svg);
+    else if (t === 'L'){
+      const w = 6 + n * 4.5;
+      el('rect', {x:x - w / 2, y:y - 5.5, width:w, height:11, rx:5.5, style:'fill:#1b1815;stroke:#f4efe6;stroke-width:0.5'}, svg);
+      for (let i = 1; i < n; i++){ const xx = x - w / 2 + i * w / n; el('line', {x1:xx - 1.5, y1:y - 4.5, x2:xx + 1.5, y2:y + 4.5, style:'stroke:#f4efe6;stroke-width:1.2'}, svg); }
+    }
     tx(svg, x, y - 18, String(v), {'text-anchor':'middle', class:'m', 'font-size':13});
     tx(svg, x, y + 30, p + ' cm', {'text-anchor':'middle', 'font-size':11, class:'g'});
   });
@@ -843,11 +1009,11 @@ function cuerda(g, x, y0, c, sc, op){
     {tr:tl('Global (n=225)', 'Global (n=225)'), rho:F.lum_sin_w, hi:true},
     ...F.lum_sin_w_tr.sort((a,b) => b.rho - a.rho).map(x => ({tr:x.tr + ' (n=' + x.n + ')', rho:x.rho}))
   ];
-  const zx = 250, sc = 360;
+  const zx = 262, sc = 300;
   el('line', {x1:zx, y1:36, x2:zx, y2:36 + rows.length * 28, style:'stroke:var(--regla);stroke-dasharray:3 3'}, svg);
   rows.forEach((r, i) => {
     const y = 44 + i * 28;
-    tx(svg, 160, y + 12, r.tr, {'text-anchor':'end', 'font-size':11.5, class:r.hi ? '' : 'g', style:r.hi ? 'font-weight:600' : ''});
+    tx(svg, 142, y + 12, r.tr, {'text-anchor':'end', 'font-size':11.5, class:r.hi ? '' : 'g', style:r.hi ? 'font-weight:600' : ''});
     const w = Math.abs(r.rho) * sc;
     const x = r.rho >= 0 ? zx : zx - w;
     const col = r.hi ? 'var(--indigo)' : r.rho >= 0 ? 'var(--ok)' : 'var(--cochinilla)';
@@ -857,16 +1023,16 @@ function cuerda(g, x, y0, c, sc, op){
   });
 
   // Panel derecho: segmentación física + PERMANOVA
-  const rx = 470;
+  const rx = 465;
   tx(svg, rx, 22, tl('B. Grupos por huecos en cm (sin etiquetas)', 'B. Physical cm-gap groups (no labels)'), {'font-size':12.5, style:'font-weight:600'});
-  const bsc = 280 / 35;
+  const bsc = 260 / 35;
   el('rect', {x:rx, y:44, width:F.seg_obs * bsc, height:16, rx:3, style:'fill:var(--ok)'}, svg);
   tx(svg, rx + F.seg_obs * bsc + 8, 56, F.seg_obs + '/35 ' + tl('quipus (25.7 %)', 'khipus (25.7%)'), {'font-size':11.5, class:'m', style:'fill:var(--ok);font-weight:600'});
   el('rect', {x:rx, y:66, width:F.seg_exp * bsc, height:12, rx:3, style:'fill:var(--regla)'}, svg);
   tx(svg, rx + F.seg_exp * bsc + 8, 76, F.seg_exp + '/35 ' + tl('esperados por azar', 'expected by chance'), {'font-size':11, class:'g m'});
 
   tx(svg, rx, 122, tl('C. Varianza geométrica 2D (PERMANOVA, n=148)', 'C. 2D geometric variance (PERMANOVA, n=148)'), {'font-size':12.5, style:'font-weight:600'});
-  const psc = 280 / 0.32;
+  const psc = 205 / 0.32;
   [
     [tl('Museo', 'Museum'), F.perm.museo, 'var(--fibra)'],
     [tl('Capturista (OKR)', 'Recorder (OKR)'), F.perm.capturista, 'var(--cochinilla)'],
@@ -926,7 +1092,7 @@ function cuerda(g, x, y0, c, sc, op){
     tx(svg, 26 + v * sc, y + 17, v.toFixed(1) + '%', {'font-size':12, class:'m', style:'fill:' + col + ';font-weight:600'});
   });
   const limX = 20 + 5 * sc;
-  el('line', {x1:limX, y1:138, x2:limX, y2:174, style:'stroke:var(--ok);stroke-dasharray:3 2;stroke-width:1.4'}, svg);
+  el('line', {x1:limX, y1:147, x2:limX, y2:174, style:'stroke:var(--ok);stroke-dasharray:3 2;stroke-width:1.4'}, svg);
   tx(svg, limX + 4, 186, tl('límite FPR 5 %', '5% FPR limit'), {'font-size':10, style:'fill:var(--ok)'});
 
   // Panel derecho: UR278 frente a 8 listas demográficas coloniales (sin Bambamarca)
@@ -941,10 +1107,19 @@ function cuerda(g, x, y0, c, sc, op){
   tx(svg, px0 + pw / 2, py0 + ph + 32, tl('correlación de orden ρ (izquierda = desciende)', 'rank correlation ρ (left = descending)'), {'text-anchor':'middle', 'font-size':11, class:'g'});
   tx(svg, px0 - 8, py0 + 8, 'CV 1.9', {'text-anchor':'end', 'font-size':10, class:'g m'});
   tx(svg, px0 - 8, py0 + ph, '0.0', {'text-anchor':'end', 'font-size':10, class:'g m'});
+  const posLbl = {
+    'Pärssinen Table3': [-8, 4, 'end'],
+    'Pärssinen Table6': [-8, 3, 'end'],
+    'Pärssinen Table7': [8, 5, 'start'],
+    'Pärssinen Table8': [8, 1, 'start'],
+    'Pärssinen Table10': [-8, 3, 'end']
+  };
   C.listas.forEach(l => {
     const cx = X(l.rho), cy = Y(l.cv);
     el('circle', {cx, cy, r:5, style:'fill:var(--fibra);opacity:.8'}, svg);
-    tx(svg, cx + 7, cy + 3, l.id.replace('Pärssinen ', 'T'), {'font-size':9.5, class:'g'});
+    const nom = l.id.replace('Pärssinen Table', tl('Pärs. T', 'Pärs. T'));
+    const [dx, dy, an] = posLbl[l.id] || [8, 3, 'start'];
+    tx(svg, cx + dx, cy + dy, nom, {'text-anchor':an, 'font-size':9.5, class:'g'});
   });
   const ux = X(-0.73), uy = Y(0.173);
   el('circle', {cx:ux, cy:uy, r:7, style:'fill:var(--indigo)'}, svg);
