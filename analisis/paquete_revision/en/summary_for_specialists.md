@@ -2,6 +2,18 @@
 
 *Open to specialist review, 18-10-2026. Not yet peer reviewed; corrections are welcome as [issues](https://github.com/dariodemh/quipus/issues). Spanish original: [`../resumen_para_especialista.md`](../resumen_para_especialista.md).*
 
+## December 2026 update (v2.1)
+
+This summary describes the first round (650 khipus). Since then:
+
+- **Master Corpus.** The corpus grew to 689 pendant khipus and 60,969 cords, with 39 khipus held out from the design of the tests.
+- **Replications.** Two patterns recur in those 39 khipus: the largest cord opens its group (29/104 vs. 17.0%) and two-color alternation (5/16). Level: supported.
+- **Two new cases of internal arithmetic.** KH0674 (8/41 groups with an exact summary cord) and QU005 (12/19 columns, post hoc).
+- **Thirteen frozen protocols (P01–P11).** Most tests are negative: no new pairs with shared forms, the equal sums proposed in 2026 do not exceed chance, and there are no new arithmetic links between khipus in the pairs tested.
+- **What we did not cover.** Thompson (2024) published a numerical connection between two khipus from Arica, probably KH0082 and KH0083. That pair did not enter P11.
+
+Details are in the [essay](../../../articulo/index.html), the [132-test register](../../../articulo/registro_pruebas.html) and the [preprint](../../../articulo/preprint_en.md).
+
 ## 0. One-page overview
 
 We ran the entire digital khipu corpus (about 650 objects, 57,818 cords) through statistical tests using permutation nulls and multiple-comparison correction. The main result concerns the archive of Inkawasi (Incahuasi, Cañete):

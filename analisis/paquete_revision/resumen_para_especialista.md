@@ -2,6 +2,18 @@
 
 *Abierto a revisión especializada, 18-10-2026. Todavía sin revisión de pares; las correcciones son bienvenidas como [issues](https://github.com/dariodemh/quipus/issues).*
 
+## Actualización de diciembre de 2026 (v2.1)
+
+Este resumen describe la primera ronda (650 quipus). Desde entonces:
+
+- **Corpus Maestro.** El corpus creció a 689 quipus con colgantes y 60,969 cuerdas, con 39 quipus reservados que no intervinieron en el diseño de las pruebas.
+- **Réplicas.** En esos 39 quipus se repiten dos patrones: la cuerda mayor abre el grupo (29/104 frente a 17.0 %) y la alternancia de dos colores (5/16). Nivel: apoyado.
+- **Dos casos nuevos de aritmética interna.** KH0674 (8/41 grupos con cuerda-resumen exacta) y QU005 (12/19 columnas, post hoc).
+- **Trece protocolos congelados (P01–P11).** La mayoría de las pruebas son negativas: no aparecen pares nuevos de formularios compartidos, las igualdades de suma propuestas en 2026 no superan el azar y no hay enlaces aritméticos nuevos entre quipus en los pares evaluados.
+- **Lo que no cubrimos.** Thompson (2024) publicó una conexión numérica entre dos quipus de Arica, probablemente KH0082 y KH0083. Ese par no entró en P11.
+
+El detalle está en el [ensayo](../../articulo/index.es.html), el [registro de 132 pruebas](../../articulo/registro_pruebas.html) y el [preprint](../../articulo/preprint_es.md).
+
 ## 0. En una página
 
 Pasamos todo el corpus digital de quipus (unos 650 objetos, 57 818 cuerdas) por pruebas estadísticas con nulos por permutación y corrección por comparaciones múltiples. El resultado principal está en el archivo de Inkawasi (Incahuasi, Cañete):

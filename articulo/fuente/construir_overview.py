@@ -104,7 +104,7 @@ def build_slides(lang, ctx):
     slides = []
     # 1. Cover
     slides.append((True,
-        "Resumen visual · v2.0.2 · Diciembre de 2026" if es else "Visual Overview · v2.0.2 · December 2026",
+        "Resumen visual · v2.1.0 · Diciembre de 2026" if es else "Visual Overview · v2.1.0 · December 2026",
         "Lo que suman los quipus" if es else "What the Khipus Add Up To",
         f"""<p class="lead">{"Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2025 y 2026." if es else "Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of computational khipu studies from 2025 and 2026."}</p>
         <div class="grid4" style="margin-top:26px">
@@ -465,7 +465,7 @@ def build_slides(lang, ctx):
             <p>{"Búsqueda instantánea sin conexión por ID, quipu, bloque o veredicto." if es else "Instant offline search by ID, khipu, block, or verdict."}</p>
           </div>
           <div class="card">
-            <h3>{"Sellos SHA-256 de los trece protocolos (P01–P06 archivados en Zenodo v2.0.2)" if es else "SHA-256 Seals of the Thirteen Protocols (P01–P06 archived on Zenodo v2.0.2)"}</h3>
+            <h3>{"Sellos SHA-256 de los trece protocolos (P01–P11)" if es else "SHA-256 Seals of the Thirteen Protocols (P01–P11)"}</h3>
             <div class="mono" style="font-size:0.75rem;line-height:1.65">
               {"<br>".join(f"{k.split('_')[0]}: {v[:16]}…" for k, v in sorted(reg['manifiesto_sha256'].items()) if k[:1] == 'P')}
             </div>
@@ -485,19 +485,19 @@ def build_slides(lang, ctx):
           </div>
           <div class="card">
             <h3>{"Errores nuestros corregidos y retirados" if es else "Our Own Errors Corrected & Withdrawn"}</h3>
-            <p>{"• Retiramos <code>UR267A+B → UR269</code> (falló fuera de muestra, Holm 0.50) y nuestra hipótesis de ceques <code>UR050+UR055</code> (0/3 predicciones).<br>• Corregimos nuestro <i>p</i>=0.006 circular del Santa a 0.24.<br>• Rebajamos 1,390 t a ~470 t por carga precolombina (hasta 950 t en fanega colonial).<br>• Precisamos “no se distingue del azar” por “no es informativo” sobre el 74 %." if es else "• Withdrew <code>UR267A+B → UR269</code> (failed out-of-sample, Holm 0.50) and our ceque hypothesis <code>UR050+UR055</code> (0/3 predictions).<br>• Corrected our circular Santa <i>p</i>=0.006 to 0.24.<br>• Revised 1,390 t down to ~470 t via pre-Columbian carga (up to 950 t colonial fanega).<br>• Tightened “indistinguishable from chance” to “not informative” for the 74% figure."}</p>
+            <p>{"• Retiramos <code>UR267A+B → UR269</code> (falló fuera de muestra, Holm 0.50) y nuestra hipótesis de ceques <code>UR050+UR055</code> (0/3 predicciones).<br>• Corregimos nuestro <i>p</i>=0.006 circular del Santa a 0.24.<br>• Rebajamos 1,390 t a ~470 t por carga precolombina (hasta 950 t en fanega colonial).<br>• Precisamos “no se distingue del azar” por “no es informativo” sobre el 74 %.<br>• En diciembre bajamos el hallazgo 13 a indicio y retiramos que Inkawasi y Puruchuco fueran los únicos archivos enlazados (Thompson 2024)." if es else "• Withdrew <code>UR267A+B → UR269</code> (failed out-of-sample, Holm 0.50) and our ceque hypothesis <code>UR050+UR055</code> (0/3 predictions).<br>• Corrected our circular Santa <i>p</i>=0.006 to 0.24.<br>• Revised 1,390 t down to ~470 t via pre-Columbian carga (up to 950 t colonial fanega).<br>• Tightened “indistinguishable from chance” to “not informative” for the 74% figure.<br>• In December we lowered finding 13 to indication and withdrew the claim that Inkawasi and Puruchuco were the only linked archives (Thompson 2024)."}</p>
           </div>
         </div>"""
     ))
 
     # 20. Next Steps: Zenodo DOI & Peer-Reviewed Journal
     slides.append((True,
-        "19 · Próximo paso: Zenodo v2.0.2 y revista científica" if es else "19 · Next Step: Zenodo v2.0.2 & Peer-Reviewed Journal",
+        "19 · Próximo paso: revista científica" if es else "19 · Next Step: Peer-Reviewed Journal",
         "De ensayo abierto a estándar replicable de evaluación cuantitativa" if es else "From Open Essay to a Replicable Standard for Quantitative Khipu Auditing",
         f"""<div class="grid2">
           <div class="card">
-            <h3>{"1. Depósito Zenodo v2.0.2 (DOI 10.5281/zenodo.24600101)" if es else "1. Zenodo v2.0.2 Deposit (DOI 10.5281/zenodo.24600101)"}</h3>
-            {f"Congeló el Corpus Maestro (689 quipus), los 6 protocolos SHA-256 P01–P06, el Registro Unificado de 98 pruebas de entonces (HTML/JSON/CSV), el Lector v2 con FPR calibrada y el ensayo bilingüe bajo CC BY 4.0 / MIT. P07–P11 (registro actual de {reg['total_pruebas']} pruebas) son posteriores." if es else f"Froze the 689-khipu Master Corpus, the 6 SHA-256 protocols P01–P06, the then 98-test Unified Register (HTML/JSON/CSV), Reader v2 with calibrated FPR, and the bilingual essay under CC BY 4.0 / MIT. P07–P11 (current {reg['total_pruebas']}-test register) came later."}
+            <h3>{"1. Archivo en Zenodo: v2.1.0 (DOI 10.5281/zenodo.24579814)" if es else "1. Zenodo Archive: v2.1.0 (DOI 10.5281/zenodo.24579814)"}</h3>
+            {f"Reúne el Corpus Maestro (689 quipus), los trece protocolos SHA-256 P01–P11, el registro de {reg['total_pruebas']} pruebas (HTML/JSON/CSV), el Lector v2 con FPR calibrada y el ensayo bilingüe corregido, bajo CC BY 4.0 / MIT. La v2.0.2 (DOI 10.5281/zenodo.24600101) solo tenía P01–P06 y 98 pruebas." if es else f"Holds the 689-khipu Master Corpus, the thirteen SHA-256 protocols P01–P11, the {reg['total_pruebas']}-test register (HTML/JSON/CSV), Reader v2 with calibrated FPR, and the corrected bilingual essay, under CC BY 4.0 / MIT. Version 2.0.2 (DOI 10.5281/zenodo.24600101) had only P01–P06 and 98 tests."}
           </div>
           <div class="card">
             <h3>{"2. Envío a revista revisada por pares" if es else "2. Peer-Reviewed Journal Submission"}</h3>
@@ -525,7 +525,7 @@ def render_deck(lang, ctx):
     {body}
   </div>
   <div class="foot">
-    <span>{"Lo que suman los quipus · v2.0.2" if es else "What the Khipus Add Up To · v2.0.2"}</span>
+    <span>{"Lo que suman los quipus · v2.1.0" if es else "What the Khipus Add Up To · v2.1.0"}</span>
     <span>{i} / {total}</span>
   </div>
 </section>""")
@@ -538,12 +538,12 @@ def render_deck(lang, ctx):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{f"Resumen Visual ({total} láminas): Lo que suman los quipus v2.0.2" if es else f"Visual Overview ({total} slides): What the Khipus Add Up To v2.0.2"}</title>
+<title>{f"Resumen Visual ({total} láminas): Lo que suman los quipus v2.1.0" if es else f"Visual Overview ({total} slides): What the Khipus Add Up To v2.1.0"}</title>
 <style>{CSS}</style>
 </head>
 <body>
 <div class="toolbar">
-  <div><b>{f"Resumen Visual ({total} láminas)" if es else f"Visual Overview ({total} slides)"}</b> · {"Lo que suman los quipus v2.0.2" if es else "What the Khipus Add Up To v2.0.2"}</div>
+  <div><b>{f"Resumen Visual ({total} láminas)" if es else f"Visual Overview ({total} slides)"}</b> · {"Lo que suman los quipus v2.1.0" if es else "What the Khipus Add Up To v2.1.0"}</div>
   <div>
     <a href="{art_href}">{"Ensayo completo" if es else "Full Essay"}</a>
     <a href="registro_pruebas.html">{f"Registro ({ctx['reg']['total_pruebas']} pruebas)" if es else f"Register ({ctx['reg']['total_pruebas']} tests)"}</a>

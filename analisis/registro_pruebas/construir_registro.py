@@ -764,7 +764,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Registro Unificado de Pruebas — Lo que suman los quipus (v2.0)</title>
+<title>Registro Unificado de Pruebas — Lo que suman los quipus (v2.1)</title>
 <style>
   :root {
     --bg: #faf8f4; --card: #ffffff; --ink: #1f1e1c; --muted: #66615a;
@@ -810,7 +810,7 @@ HTML_TEMPLATE = """<!doctype html>
 <body>
 <header>
   <div class="wrap">
-    <h1>Registro Unificado de Pruebas — <em>Lo que suman los quipus</em> (v2.0)</h1>
+    <h1>Registro Unificado de Pruebas — <em>Lo que suman los quipus</em> (v2.1)</h1>
     <p class="sub">Auditoría completa y sin conexión de todas las pruebas ejecutadas: positivas, negativas, refutadas, sin potencia y selladas criptográficamente con SHA-256 (Bloques A–E + Rondas 1–19) · <span id="ntot"></span> pruebas.</p>
   </div>
 </header>
@@ -968,7 +968,7 @@ def main():
 
     # JSON
     out_json = {
-        "version": "2.0",
+        "version": "2.1",
         "semilla": 20261127,
         "total_pruebas": len(all_entries),
         "nuevas_v2": len(new_entries),

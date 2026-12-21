@@ -1715,8 +1715,8 @@
     <p class="pie">La <a
         href="https://github.com/dariodemh/quipus/blob/main/analisis/paquete_revision/tabla_hallazgos.csv">tabla
         completa del repositorio</a> tiene más de 60 hallazgos y correcciones, cada uno con su estadístico y el archivo
-      que lo produce. En la versión 2.0, todas las entradas (98 en total, incluidas 26 pruebas bajo protocolos
-      congelados localmente con SHA-256, positivas, negativas y pendientes) pueden explorarse en el <a
+      que lo produce. Todas las entradas (132 en total, 58 de ellas pruebas bajo protocolos congelados
+      localmente con SHA-256; positivas, negativas y sin potencia) pueden explorarse en el <a
         href="registro_pruebas.html">registro unificado de pruebas</a> y en el <a href="overview.es.html">resumen visual
         de 20 láminas</a>.</p>
   </section>
@@ -2222,12 +2222,15 @@
       y DeepSeek Flash, en tareas separadas), dirigidos por una persona. En la primera ronda Claude y DeepSeek
       reconstruyeron Inkawasi y el corpus base; en la segunda ronda Gemini construyó el Corpus Maestro de 689 quipus,
       ejecutó los protocolos congelados P01 a P06, programó las nuevas figuras y la calibración del lector, y Claude
-      Opus realizó las revisiones críticas antes y después de correr el código. Una persona decidió qué preguntar, qué
+      Opus realizó las revisiones críticas antes y después de correr el código. Los protocolos P07 a P11 siguieron el mismo esquema,
+      y en diciembre de 2026 Claude revisó el ensayo, los preprints y las huellas de los protocolos. Una persona decidió
+      qué preguntar, qué
       creer y qué publicar. Nadie ha revisado todavía este trabajo por pares.</p>
 
     <p>Todo está en <a href="https://github.com/dariodemh/quipus">github.com/dariodemh/quipus</a> y archivado en Zenodo
-      bajo el DOI <a href="https://doi.org/10.5281/zenodo.24600101">10.5281/zenodo.24600101</a> (versión 2.0.2; los
-      protocolos P07 a P11 son posteriores a esa versión). Un programa comprueba los resultados principales del paquete
+      con
+      el DOI <a href="https://doi.org/10.5281/zenodo.24579814">10.5281/zenodo.24579814</a>, que lleva siempre a la última versión. La
+      2.1.0, de diciembre de 2026, añade los protocolos P07 a P11 y las correcciones de este texto. Un programa comprueba los resultados principales del paquete
       de revisión (19 comprobaciones) y otro el lector (21), y fallan si algo cambia. La lectura completa del archivo
       del maní, con sus 1,461 cifras, está en el repositorio, junto con el <a href="registro_pruebas.html">registro
         unificado de 132 pruebas</a>, el <a href="overview.es.html">resumen visual de 20 láminas</a>, un <a

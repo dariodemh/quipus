@@ -1,6 +1,6 @@
 # Khipus: a computational analysis of the digital corpus
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24600101.svg)](https://doi.org/10.5281/zenodo.24600101)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24579814.svg)](https://doi.org/10.5281/zenodo.24579814)
 
 *Versión en español: [README.es.md](README.es.md).*
 
@@ -54,7 +54,7 @@ Every claim carries an evidence level and points to the script that produces it.
 
 ## How this was done: AI assistance
 
-The analysis was carried out by AI agents: **Gemini (Google)**, **Claude (Anthropic, Opus and Sonnet)**, and **DeepSeek (Flash)**, coordinated and directed by one person. In v1 Claude and DeepSeek analyzed Inkawasi and the 650-khipu corpus; in v2 Gemini built the 689-khipu Master Corpus (`analisis/36_corpus_maestro/`), executed the six SHA-256 frozen protocols (`P01`–`P06`), built the 98-test register (`articulo/registro_pruebas.html`), calibrated reader v2 FPR, and added the new figures and visual overview (`articulo/overview.html`), while Claude Opus performed independent pre- and post-execution red-team reviews. The agents:
+The analysis was carried out by AI agents: **Gemini (Google)**, **Claude (Anthropic, Opus and Sonnet)**, and **DeepSeek (Flash)**, coordinated and directed by one person. In v1 Claude and DeepSeek analyzed Inkawasi and the 650-khipu corpus; in v2 Gemini built the 689-khipu Master Corpus (`analisis/36_corpus_maestro/`), executed the first six SHA-256 frozen protocols (`P01`–`P06`), built the test register (`articulo/registro_pruebas.html`), calibrated reader v2 FPR, and added the new figures and visual overview (`articulo/overview.html`), while Claude Opus performed independent pre- and post-execution red-team reviews. Version 2.1 adds seven more protocols (`P07`–`P11`, with `P07b` and `P08b`), which bring the register to 132 tests, and a review in December 2026 in which Claude checked the essay, the preprints and the hashes and corrected what is listed under “What we corrected along the way” in the essay. The agents:
 
 - wrote and ran the scripts;
 - reviewed each other's work, including a "red team" that tried to break every result.
@@ -62,7 +62,7 @@ The analysis was carried out by AI agents: **Gemini (Google)**, **Claude (Anthro
 For this reason the repository puts weight on what can be checked without trusting us:
 
 - every number comes from a script that can be rerun;
-- the two verifiers below fail if a key result changes.
+- the verifiers below fail if a key result changes.
 
 The errors we found and corrected are recorded in the `corrected` column of the findings table and in each folder's report.
 
@@ -172,6 +172,6 @@ The essay's map uses country outlines from **Natural Earth** (1:50m, public doma
 
 ## How to cite
 
-> dariodemh (2026). *Khipus: a computational analysis of the digital corpus (v2.0.2)* [code and data repository]. Zenodo. https://doi.org/10.5281/zenodo.24600101 · https://github.com/dariodemh/quipus
+> dariodemh (2026). *Khipus: a computational analysis of the digital corpus (v2.1.0)* [code and data repository]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
 
 If you use the data, please also cite OKR and Medrano & Khosla (2024).

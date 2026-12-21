@@ -1,6 +1,6 @@
 # Quipus: análisis computacional del corpus digital
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24600101.svg)](https://doi.org/10.5281/zenodo.24600101)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24579814.svg)](https://doi.org/10.5281/zenodo.24579814)
 
 *English version: [README.md](README.md).*
 
@@ -24,12 +24,12 @@ Este repositorio reúne los análisis, los datos derivados y un **lector** repro
 
 ## Cómo se hizo: asistencia de IA
 
-El análisis lo hicieron agentes de IA (**Gemini de Google**, **Claude Opus y Sonnet de Anthropic**, y **DeepSeek Flash**), coordinados y dirigidos por una persona. En la primera ronda Claude y DeepSeek analizaron Inkawasi y el corpus base de 650 quipus; en la versión 2.0 Gemini construyó el Corpus Maestro de 689 quipus (`analisis/36_corpus_maestro/`), ejecutó los seis protocolos congelados con SHA-256 (`P01`–`P06`), armó el registro unificado de 98 pruebas (`articulo/registro_pruebas.html`), calibró la tasa de falsos positivos del lector y generó las nuevas figuras y el resumen visual (`articulo/overview.es.html`), mientras Claude Opus realizó las revisiones críticas antes y después de correr el código. Los agentes:
+El análisis lo hicieron agentes de IA (**Gemini de Google**, **Claude Opus y Sonnet de Anthropic**, y **DeepSeek Flash**), coordinados y dirigidos por una persona. En la primera ronda Claude y DeepSeek analizaron Inkawasi y el corpus base de 650 quipus; en la versión 2.0 Gemini construyó el Corpus Maestro de 689 quipus (`analisis/36_corpus_maestro/`), ejecutó los seis primeros protocolos congelados con SHA-256 (`P01`–`P06`), armó el registro unificado de pruebas (`articulo/registro_pruebas.html`), calibró la tasa de falsos positivos del lector y generó las nuevas figuras y el resumen visual (`articulo/overview.es.html`), mientras Claude Opus realizó las revisiones críticas antes y después de correr el código. La versión 2.1 añade siete protocolos más (`P07`–`P11`, con `P07b` y `P08b`), que llevan el registro a 132 pruebas, y una revisión en diciembre de 2026 en la que Claude cotejó el ensayo, los preprints y las huellas, y corrigió lo que el ensayo enumera en “Lo que corregimos en el camino”. Los agentes:
 
 - escribieron y corrieron los scripts;
 - se revisaron entre sí, con un “equipo rojo” que intentaba romper cada resultado.
 
-Por eso el repositorio insiste en lo que se puede verificar sin confiar en nosotros: cada número sale de un script que se puede volver a correr, y los dos verificadores de abajo fallan si un resultado clave cambia. Los errores que encontramos y corregimos quedan anotados en la columna `corregido_si_no` de la tabla de hallazgos y en los informes de cada carpeta.
+Por eso el repositorio insiste en lo que se puede verificar sin confiar en nosotros: cada número sale de un script que se puede volver a correr, y los verificadores de abajo fallan si un resultado clave cambia. Los errores que encontramos y corregimos quedan anotados en la columna `corregido_si_no` de la tabla de hallazgos y en los informes de cada carpeta.
 
 **Ningún agente vio los objetos.** Todo sale de las transcripciones publicadas y de la literatura citada.
 
@@ -136,6 +136,6 @@ El mapa del ensayo usa los contornos de **Natural Earth** (1:50m, dominio públi
 
 ## Cómo citar
 
-> dariodemh (2026). *Quipus: análisis computacional del corpus digital (v2.0.2)* [repositorio de código y datos]. Zenodo. https://doi.org/10.5281/zenodo.24600101 · https://github.com/dariodemh/quipus
+> dariodemh (2026). *Quipus: análisis computacional del corpus digital (v2.1.0)* [repositorio de código y datos]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
 
 Si usan los datos, citen también OKR y Medrano y Khosla (2024).
