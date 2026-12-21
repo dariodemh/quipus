@@ -89,10 +89,11 @@ function cuerda(g, x, y0, c, sc, op){
     [7,tl('Una tabla de tres niveles ya descrita, y su copia', 'A three-level table already described, and its copy'),'a','Corpus','bloques'],[8,tl('Tablas escritas con dos colores alternados', 'Tables written in two alternating colors'),'a','Corpus','alterna'],
     [9,tl('Cada quipu tiene su propia clave de colores', 'Each khipu has its own color key'),'a','Corpus','colores'],[10,tl('Maneras recurrentes de armar una tabla', 'Recurring ways to build a table'),'a','Corpus','tabla'],
     [11,tl('Un formulario con reparto fijo', 'A form with a fixed split'),'a','Corpus','reparto'],[12,tl('Los quipus como sistema de registros', 'Khipus as a system of records'),'a','Corpus','mosaico'],
-    [13,tl('Réplicas en 39 quipus nuevos, KH0674 y QU005', 'Replications in 39 new khipus, KH0674 and QU005'),'a','Ampliado','qu005'],
-    [14,tl('Luminancia del color y grupos físicos en centímetros', 'Color luminance and physical spacing in centimeters'),'a','Ampliado','fisica'],
-    [15,tl('Qué resiste en cuatro estudios recientes', 'What holds up in four recent studies'),'a','Ampliado','audit26'],
-    [16,tl('Límites medidos: RT-16905 y listas coloniales', 'Measured limits: RT-16905 and colonial lists'),'a','Ampliado','colonial']];
+    [13,tl('Dos patrones que se repiten en quipus nuevos', 'Two patterns that recur in new khipus'),'a','Ampliado','qu005'],
+    [14,tl('Cuerdas claras y huecos en el cordón', 'Light cords and gaps along the primary cord'),'a','Ampliado','fisica'],
+    [15,tl('Cuatro estudios recientes, con pruebas más exigentes', 'Four recent studies under stricter tests'),'a','Ampliado','audit26'],
+    [16,tl('Quipus atados y listas coloniales', 'Tied khipus and colonial lists'),'a','Ampliado','colonial'],
+    [17,tl('Lo que buscamos y casi no apareció', 'What we looked for and hardly found'),'a','Ampliado','vacio']];
   const NOM = {d:tl('Indicio fuerte', 'Strong indication'), a:tl('Indicio', 'Indication'), p:tl('Conjetura', 'Conjecture')};
   const cont = $('indice');
   let grupo = '';
@@ -109,6 +110,7 @@ function cuerda(g, x, y0, c, sc, op){
     const L = 'stroke:var(--fibra);stroke-width:2;stroke-linecap:round', I = 'fill:var(--indigo)', F = 'fill:var(--fibra)';
     const linea = (x1,y1,x2,y2,st) => el('line', {x1,y1,x2,y2,style:st || L}, s);
     if (ic === 'niveles'){ [[10,36,70],[70,22,130],[130,8,190]].forEach(([a,y,b],i) => { el('rect',{x:a,y,width:b-a-10,height:8,rx:4,style:i===2?I:F},s); }); linea(55,36,95,26); linea(115,22,155,12); }
+    else if (ic === 'vacio'){ for (let i=0;i<9;i++) el('circle',{cx:20+i*20,cy:23,r:6,style:i===6?I:'fill:none;stroke:var(--fibra);stroke-width:1.6'},s); }
     else if (ic === 'dos'){ el('rect',{x:10,y:30,width:50,height:8,rx:4,style:F},s); el('rect',{x:10,y:8,width:50,height:8,rx:4,style:F},s); el('rect',{x:140,y:19,width:50,height:8,rx:4,style:I},s); linea(62,12,138,22); linea(62,34,138,24); }
     else if (ic === 'nueve'){ [44,42,34,36,36,40,36,30,32].forEach((h,i) => el('rect',{x:12+i*20,y:44-h*.9,width:12,height:h*.9,rx:2,style:i===0?I:F},s)); }
     else if (ic === 'nudo'){ linea(20,23,180,23); [60,70,80].forEach(x=>el('circle',{cx:x,cy:23,r:4,style:F},s)); el('rect',{x:110,y:17,width:30,height:12,rx:6,style:'fill:var(--cochinilla)'},s); }
@@ -947,7 +949,7 @@ function cuerda(g, x, y0, c, sc, op){
     'P01.1': tl('Mayor abre grupo (39 nuevos)', 'Largest opens group (39 new)'),
     'P01.3b': tl('Cuerdas superiores (sin duplicados)', 'Top cords (without duplicates)'),
     'P01.4': tl('Alternancia A/B/A/B (39 nuevos)', 'A/B/A/B alternation (39 new)'),
-    'P03.4': tl('KH0674 sumas exactas (held-out)', 'KH0674 exact sums (held-out)'),
+    'P03.4': tl('KH0674, sumas exactas (nuevo)', 'KH0674, exact sums (new)'),
   };
   const x0 = 250, W = 310, sc = W / 36;
   tx(svg, x0, 22, tl('Observado (%) frente a lo esperado por azar', 'Observed (%) vs. expected by chance'), {'font-size':12, class:'g'});
