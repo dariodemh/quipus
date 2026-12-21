@@ -3,7 +3,6 @@
 **Proyecto:** *Lo que suman los quipus / What the Khipus Add Up To* (v2.1.0)  
 **Repositorio fuente:** `github.com/dariodemh/quipus`  
 **Fecha de cierre de análisis:** 3 de diciembre de 2026 (P07–P11); revisión de textos, 21 de diciembre de 2026  
-**Respuesta directa a la recomendación editorial de Manuel Medrano:** *"El análisis que compara la frecuencia de las sumas internas en los quipus con lo que cabría esperar por azar es bastante interesante, y contribuye al debate en curso sobre cómo los investigadores deberían abordar la evaluación de los patrones y propiedades numéricas en el corpus. Para una evaluación más exhaustiva, te recomendaría que consideres enviar tus hallazgos a una revista científica, de modo que un(a) especialista pueda evaluarlos más detalladamente."*
 
 ---
 
