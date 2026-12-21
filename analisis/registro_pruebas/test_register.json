@@ -641,7 +641,7 @@
       "preregistro": "P06_torneo_colonial_generativo.md",
       "sha256": "b44a3293e4182065191cbd6b1f4b7d8fab9425b82bece12494a56f016ac6f49a",
       "fuente": "analisis/39_bloque_D/resultados_P06.json",
-      "novedad": "regla binaria exacta P06.4 cumplida sin mover umbrales (med_rho=-0.2939 >= -0.30)"
+      "novedad": "regla binaria exacta P06.4 cumplida sin mover umbrales, por un margen de 0.006 (med_rho=-0.2939 >= -0.30); con 6/8 listas negativas, el ensayo lo trata como resultado ambiguo"
     },
     {
       "id": "P07.A",

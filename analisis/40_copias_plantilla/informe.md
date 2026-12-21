@@ -1,12 +1,12 @@
 # 40 · Búsqueda de copias «de plantilla» (color y estructura con valores distintos) — Preregistro P07
 
-- **Preregistro sellado (SHA-256):** [P07_copias_plantilla.md](file:///c:/Users/D/Documents/GitHub/quipus/analisis/35_preregistros/P07_copias_plantilla.md) (`v1.1 post-equipo-rojo`, `ac13f52d8806e85bcc710839004f5c02a4601b8a5517d1b2eb36de8e9b9fa9a0` en [MANIFEST_SHA256.csv](file:///c:/Users/D/Documents/GitHub/quipus/analisis/35_preregistros/MANIFEST_SHA256.csv)), auditado pre-hash y post-ejecución por Claude Opus (CLI).
+- **Preregistro sellado (SHA-256):** [P07_copias_plantilla.md](../../analisis/35_preregistros/P07_copias_plantilla.md) (`v1.1 post-equipo-rojo`, `ac13f52d8806e85bcc710839004f5c02a4601b8a5517d1b2eb36de8e9b9fa9a0` en [MANIFEST_SHA256.csv](../../analisis/35_preregistros/MANIFEST_SHA256.csv)), auditado pre-hash y post-ejecución por Claude Opus (CLI).
 - **Scripts reproducibles y trazas:**
-  - Barrido completo Cohorte A, Cohorte B y 20 corpus señuelo (B6): [01_ejecutar_P07_copias_plantilla.py](file:///c:/Users/D/Documents/GitHub/quipus/analisis/40_copias_plantilla/01_ejecutar_P07_copias_plantilla.py) (semilla fija `20261202`).
-  - Curva de potencia sembrada (B7) y consolidación: [02_completar_P07_potencia_y_resumen.py](file:///c:/Users/D/Documents/GitHub/quipus/analisis/40_copias_plantilla/02_completar_P07_potencia_y_resumen.py) (semilla fija `20261202`).
+  - Barrido completo Cohorte A, Cohorte B y 20 corpus señuelo (B6): [01_ejecutar_P07_copias_plantilla.py](../../analisis/40_copias_plantilla/01_ejecutar_P07_copias_plantilla.py) (semilla fija `20261202`).
+  - Curva de potencia sembrada (B7) y consolidación: [02_completar_P07_potencia_y_resumen.py](../../analisis/40_copias_plantilla/02_completar_P07_potencia_y_resumen.py) (semilla fija `20261202`).
   - Trazas completas de las corridas por etapas archivadas en `trazas/` (`01_cohorte_A_y_pos_controls.log` a `04_B7_L20_L30_y_consolidacion.log`).
-- **Salidas:** [resultados_P07.json](file:///c:/Users/D/Documents/GitHub/quipus/analisis/40_copias_plantilla/resultados_P07.json), [cohorte_A_resultados.csv](file:///c:/Users/D/Documents/GitHub/quipus/analisis/40_copias_plantilla/cohorte_A_resultados.csv), [cohorte_B_resultados.csv](file:///c:/Users/D/Documents/GitHub/quipus/analisis/40_copias_plantilla/cohorte_B_resultados.csv) e insumo congelado `insumos/issue2_tabla_compartida_20261202.json`.
-- **Origen:** Punto pendiente §5 y §7.2 de [analisis/14_copias/informe.md](file:///c:/Users/D/Documents/GitHub/quipus/analisis/14_copias/informe.md#L272).
+- **Salidas:** [resultados_P07.json](../../analisis/40_copias_plantilla/resultados_P07.json), [cohorte_A_resultados.csv](../../analisis/40_copias_plantilla/cohorte_A_resultados.csv), [cohorte_B_resultados.csv](../../analisis/40_copias_plantilla/cohorte_B_resultados.csv) e insumo congelado `insumos/issue2_tabla_compartida_20261202.json`.
+- **Origen:** Punto pendiente §5 y §7.2 de [analisis/14_copias/informe.md](../../analisis/14_copias/informe.md#L272).
 
 ---
 

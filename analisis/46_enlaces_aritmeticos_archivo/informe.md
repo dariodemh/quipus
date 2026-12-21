@@ -51,3 +51,5 @@ La auditoría adversarial independiente (Claude Opus 5.5) y su reproducción det
 ## 5. Implicación para el Corpus Maestro
 
 `P11` cierra con evidencia calibrada (`0 %` FPR inter-archivo, `88–100 %` potencia en régimen Inkawasi/proporcional) la búsqueda de archivos contables multi-quipu enlazados aritméticamente en el resto del corpus publicado: **Inkawasi y Puruchuco siguen siendo, hasta hoy, los únicos archivos con contabilidad inter-quipu aritméticamente enlazada verificable en los 689 quipus** (distinta de las copias gemelas auditadas en `P07`/`P07b`).
+
+> **Corrección (diciembre de 2026).** La frase anterior es demasiado amplia. Thompson (2024, *Ñawpa Pacha* 45(1): 83-104) publicó una conexión numérica entre dos quipus excavados juntos cerca de Arica, uno de ellos el más grande registrado (probablemente `KH0082`/`AS069` y `KH0083`/`AS070`). Ese par no se probó en `P11`: `KH0083` no quedó asignado a ninguna unidad en `archivos_P07b.csv`. Lo que `P11` sostiene es que no aparecen enlaces nuevos **en los pares evaluados**. Las cifras no cambian.

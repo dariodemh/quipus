@@ -91,9 +91,9 @@
 
 <section class="slide dark">
   <div>
-    <div class="kicker">Resumen visual · v2.0.2 · Noviembre de 2026</div>
+    <div class="kicker">Resumen visual · v2.0.2 · Diciembre de 2026</div>
     <h1>Lo que suman los quipus</h1>
-    <p class="lead">Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2026.</p>
+    <p class="lead">Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2025 y 2026.</p>
         <div class="grid4" style="margin-top:26px">
           <div class="card"><div class="big">689</div>quipus unificados (+ KH0652)<br>60,969 cuerdas</div>
           <div class="card"><div class="big">39</div>quipus <i>held-out</i> puros<br>fuera de muestra</div>
@@ -147,7 +147,7 @@
 <section class="slide">
   <div>
     <div class="kicker">3 · Confirmaciones fuera de muestra (P01)</div>
-    <h2>Tres leyes estructurales sobreviven al salto fuera de muestra</h2>
+    <h2>Dos patrones se repiten fuera de muestra, y las cuerdas superiores suman</h2>
     <div class="grid3">
           <div class="card">
             <span class="tag t-ok">CONFIRMADO · p_Holm(m=6) = 0.0168</span>
@@ -157,10 +157,10 @@
             <div class="bar-wrap"><div class="bar" style="width:72%"></div></div>
           </div>
           <div class="card">
-            <span class="tag t-ok">CONFIRMADO · p_Holm(m=6) = 0.0010</span>
+            <span class="tag t-ok">RECUENTO POST HOC · p = 0.0001</span>
             <h3 style="margin-top:8px">P01.3b · Cuerdas superiores T</h3>
-            <div class="big">53 / 174</div>
-            30.5 % de las cuerdas superiores rescatadas de OKR suman el grupo anterior (vs 7.0 % esperado; en P08b se vio que ≥19 eran duplicados t=p; conteo limpio bidireccional: 60/190).
+            <div class="big">60 / 190</div>
+            31.6 % de las cuerdas superiores suman un grupo vecino, sin duplicados (vs 7.7 % esperado). No son de los 39 quipus nuevos. El conteo congelado, 53/174 (p_Holm = 0.0010), incluía ≥19 duplicados t=p.
             <div class="bar-wrap"><div class="bar" style="width:85%"></div></div>
           </div>
           <div class="card">
@@ -319,12 +319,12 @@
 </section>
 <section class="slide">
   <div>
-    <div class="kicker">10 · Auditoría unificada de la literatura de 2026 (P05)</div>
+    <div class="kicker">10 · Auditoría unificada de la literatura de 2025 y 2026 (P05)</div>
     <h2>Seis pruebas cerradas sobre cuatro estudios computacionales recientes</h2>
     <table>
           <thead><tr><th>ID</th><th>Hipótesis / herramienta</th><th>Propuesta evaluada</th><th>Nuestro resultado con nulo estricto</th><th>Veredicto</th></tr></thead>
           <tbody>
-            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>Entropía R/V baja en 17/39 (FY)</td><td>Cae a <b>0/27 y 0/39</b> bajo nulo de rachas (p_Holm=0.587)</td><td><span class="tag t-bad">FRÁGIL A RACHAS</span></td></tr>
+            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>R/V reduce la entropía (original: 9/27; nuestra réplica FY: 17/39)</td><td>Cae a <b>0/27 y 0/39</b> bajo nulo de rachas (p_Holm=0.587)</td><td><span class="tag t-bad">FRÁGIL A RACHAS</span></td></tr>
             <tr><td class="mono">P05.2</td><td>Khipu-ML (torsión S)</td><td>Torsión S identifica sitios imperiales</td><td>Sin >50% U se invierte (77.8% vs 93.4%); F1 cae 0.241→0.048</td><td><span class="tag t-bad">SESGO U / FUGA</span></td></tr>
             <tr><td class="mono">P05.3</td><td>Khipu-ML (Santa)</td><td>OKR valida collca.db en el Santa</td><td><b>100.0 % idénticos</b> (misma fuente KDB); base 5+1 = 7.2 %</td><td><span class="tag t-bad">MISMA FUENTE</span></td></tr>
             <tr><td class="mono">P05.4</td><td>K-CAT (color)</td><td>Color × magnitud p = 4.3×10⁻²⁰⁷</td><td>Clave local R² = <b>16.0 %</b> vs etiqueta global R² = <b>1.06 %</b></td><td><span class="tag t-bad">CLAVE LOCAL</span></td></tr>
@@ -400,9 +400,9 @@
     <h2>8 listas demográficas coloniales sin Bambamarca: descenso leve, pero UR278 sigue siendo único</h2>
     <div class="grid2">
           <div class="card">
-            <span class="tag t-ok">CONFIRMA PRED. #17 (REGLA BINARIA)</span>
+            <span class="tag t-warn">REGLA CUMPLIDA POR 0.006 · AMBIGUO</span>
             <h3 style="margin-top:8px">Mediana ρ = −0.294 (no cruza −0.30)</h3>
-            <p>Bajo la regla binaria congelada de P06.4 (&lt; −0.30), las 8 listas independientes confirman formalmente la Predicción #17; a la vez, 6/8 son negativas (p_Holm = 0.004), indicando un descenso leve.</p>
+            <p>Bajo la regla binaria congelada de P06.4 (&lt; −0.30), las 8 listas cumplen la Predicción #17 por solo 0.006, y 6/8 son negativas (p_Holm = 0.004). Lo leemos como ambiguo, no como confirmación.</p>
             <p><b>Pero 0 de 8 (0 %) alcanzan la pendiente de UR278 (−0.73) ni su planitud (CV = 0.173 vs mediana colonial CV = 1.260, mín = 0.416).</b></p>
           </div>
           <div class="card">
@@ -558,7 +558,7 @@
           </div>
           <div class="card">
             <h3>2. Envío a revista revisada por pares</h3>
-            Siguiendo la recomendación de Manuel Medrano, manuscrito listo para <i>Latin American Antiquity</i> o <i>Journal of Archaeological Science</i>: evaluación con modelos nulos quipu por quipu, réplica fuera de muestra y auditoría unificada de la literatura de 2026.
+            Siguiendo la recomendación de Manuel Medrano, manuscrito listo para <i>Latin American Antiquity</i> o <i>Journal of Archaeological Science</i>: evaluación con modelos nulos quipu por quipu, réplica fuera de muestra y auditoría unificada de la literatura de 2025 y 2026.
           </div>
         </div>
         <p style="margin-top:22px;font-family:system-ui,sans-serif;font-size:0.9rem;color:#d6cdc1">Verificación completa: <code>python lector/verificar.py</code> (21/21 OK) · <code>python analisis/paquete_revision/verificar.py</code> (19/19 OK) · <code>python articulo/fuente/comprobar.py</code> (todo cuadra)</p>

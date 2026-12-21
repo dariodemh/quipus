@@ -9,9 +9,11 @@ ES = open(f'{S}/plantilla.html', encoding='utf-8').read()
 EN = open(f'{S}/plantilla.en.html', encoding='utf-8').read()
 fallos = []
 
+NES, NEN = ' '.join(ES.split()), ' '.join(EN.split())
+
 def dice(es, en=None):
     """El texto en español (y en inglés, si se da) contiene la frase."""
-    ok = es in ES and (en is None or en in EN)
+    ok = es in NES and (en is None or en in NEN)
     if not ok:
         fallos.append(f'el texto ya no dice: {es!r}' + (f' / {en!r}' if en and en not in EN else ''))
     return ok
@@ -91,11 +93,11 @@ dice('Los valores coinciden en 23 de las 26 cuerdas con nudos')
 igual('fig 19, cuadros', len(D['atlas']), 651)
 dice('Los 651 quipus del corpus, uno por cuadrito')
 
-# figura 21: el cero
+# figura 26: el cero
 k = D['cero']['k']
-igual('fig 21, valor', D['cero']['v'], 1202)
-igual('fig 21, cm entre millar y centena', k[1][2] - k[0][2], 7)
-igual('fig 21, cm de centena a unidades', k[2][2] - k[1][2], 14)
+igual('fig 26, valor', D['cero']['v'], 1202)
+igual('fig 26, cm entre millar y centena', k[1][2] - k[0][2], 7)
+igual('fig 26, cm de centena a unidades', k[2][2] - k[1][2], 14)
 dice('Entre el millar y la centena hay 7 cm; entre la centena y las unidades, donde falta la decena, hay 14.')
 
 # figuras con cifras escritas en figuras.js: se cotejan con su fuente
@@ -103,14 +105,32 @@ JS = open(f'{S}/figuras.js', encoding='utf-8').read()
 for cifras, fuente in [
         ("['UR053A', .70, .17, .13], ['UR053B', .57, .26, .17], ['UR053C', .61, .23, .16], ['UR053D', .66, .16, .18], ['UR053E', .64, .18, .18]",
          'fig 18: repartos de SINTESIS.md (UR053A–E)'),
-        ("8031, 7892, 8167", 'fig 20: M0, media y rango del 95 % de nulos_corpus.npz'),
-        ("7913, 7790, 8036", 'fig 20: M1'), ("8094, 7975, 8209", 'fig 20: M2'),
+        ("8031, 7892, 8167", 'fig 25: M0, media y rango del 95 % de nulos_corpus.npz'),
+        ("7913, 7790, 8036", 'fig 25: M1'), ("8094, 7975, 8209", 'fig 25: M2'),
         ("const mal = new Set([3, 11, 17, 22, 30, 36, 41, 47, 52, 58, 61, 66]);", 'fig 3: 12 fallos de 68')]:
     if cifras not in JS:
         fallos.append(f'{fuente}: figuras.js ya no tiene {cifras!r}')
 
+# figura 5b: la entrega 1653 (UR278 suma uno más)
+A = D['archivo_quipus']
+igual('fig 5b, UR270', (sum(c['v'] for c in A['UR270']['c']), sum(c['s']['v'] for c in A['UR270']['c'])), (1200, 453))
+igual('fig 5b, fila de UR278', sum(c['v'] for c in A['UR278']['c']), 1654)
+dice('La fila de UR278 suma 1654, uno más', 'The UR278 row adds up to 1654, one more')
+
+# figura 20: el recuento de cuerdas superiores
+igual('fig 20, cuerdas superiores', next(r['frac'] for r in D['v2_oos'] if r['id'] == 'P01.3b'), '60/190')
+dice('en 60 de 190 casos, frente a unos 15 por azar', 'in 60 of 190 cases, against about 15 by chance')
+
+# las figuras van numeradas en orden, y el número de láminas es el del resumen visual
+for nombre, t, pal in (('es', ES, 'Figura'), ('en', EN, 'Figure')):
+    nums = [int(x) for x in re.findall(rf'<b>{pal} (\d+)\.</b>', t)]
+    igual(f'numeración de figuras ({nombre})', nums, list(range(1, len(nums) + 1)))
+for t, ov, pat in ((ES, 'overview.es.html', r'(\d+)\s+láminas'), (EN, 'overview.html', r'(\d+)-slide')):
+    n = open(f'{os.path.dirname(S)}/{ov}', encoding='utf-8').read().count('<section class="slide')
+    igual(f'láminas de {ov}', set(re.findall(pat, t)), {str(n)})
+
 # las dos versiones tienen las mismas fichas del lector
-igual('fig 22, líneas de fichas es/en', [len(x) for x in D['fichas'].values()], [len(x) for x in D['fichas_en'].values()])
+igual('fig 27, líneas de fichas es/en', [len(x) for x in D['fichas'].values()], [len(x) for x in D['fichas_en'].values()])
 
 if fallos:
     raise AssertionError('\n' + '\n'.join(fallos))

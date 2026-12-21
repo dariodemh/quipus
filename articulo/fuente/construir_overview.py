@@ -104,9 +104,9 @@ def build_slides(lang, ctx):
     slides = []
     # 1. Cover
     slides.append((True,
-        "Resumen visual · v2.0.2 · Noviembre de 2026" if es else "Visual Overview · v2.0.2 · November 2026",
+        "Resumen visual · v2.0.2 · Diciembre de 2026" if es else "Visual Overview · v2.0.2 · December 2026",
         "Lo que suman los quipus" if es else "What the Khipus Add Up To",
-        f"""<p class="lead">{"Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2026." if es else "Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of 2026 computational khipu studies."}</p>
+        f"""<p class="lead">{"Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2025 y 2026." if es else "Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of computational khipu studies from 2025 and 2026."}</p>
         <div class="grid4" style="margin-top:26px">
           <div class="card"><div class="big">689</div>{"quipus unificados (+ KH0652)<br>60,969 cuerdas" if es else "unified khipus (+ KH0652)<br>60,969 cords"}</div>
           <div class="card"><div class="big">39</div>{"quipus <i>held-out</i> puros<br>fuera de muestra" if es else "pure held-out khipus<br>out-of-sample"}</div>
@@ -148,7 +148,7 @@ def build_slides(lang, ctx):
     # 4. P01 Out-of-Sample Confirmations
     slides.append((False,
         "3 · Confirmaciones fuera de muestra (P01)" if es else "3 · Out-of-Sample Confirmations (P01)",
-        "Tres leyes estructurales sobreviven al salto fuera de muestra" if es else "Three Structural Laws Survive Out-of-Sample Testing",
+        "Dos patrones se repiten fuera de muestra, y las cuerdas superiores suman" if es else "Two Patterns Replicate Out-of-Sample, and Top Cords Do Sum",
         f"""<div class="grid3">
           <div class="card">
             <span class="tag t-ok">{"CONFIRMADO · p_Holm(m=6) = 0.0168" if es else "CONFIRMED · p_Holm(m=6) = 0.0168"}</span>
@@ -158,10 +158,10 @@ def build_slides(lang, ctx):
             <div class="bar-wrap"><div class="bar" style="width:72%"></div></div>
           </div>
           <div class="card">
-            <span class="tag t-ok">{"CONFIRMADO · p_Holm(m=6) = 0.0010" if es else "CONFIRMED · p_Holm(m=6) = 0.0010"}</span>
+            <span class="tag t-ok">{"RECUENTO POST HOC · p = 0.0001" if es else "POST HOC RECOUNT · p = 0.0001"}</span>
             <h3 style="margin-top:8px">{"P01.3b · Cuerdas superiores T" if es else "P01.3b · Rescued Top Cords T"}</h3>
-            <div class="big">53 / 174</div>
-            {"30.5 % de las cuerdas superiores rescatadas de OKR suman el grupo anterior (vs 7.0 % esperado; en P08b se vio que ≥19 eran duplicados t=p; conteo limpio bidireccional: 60/190)." if es else "30.5% of OKR-rescued top cords match the preceding group (vs. 7.0% expected; P08b later found ≥19 were t=p duplicates; deduplicated bidirectional count: 60/190)."}
+            <div class="big">60 / 190</div>
+            {"31.6 % de las cuerdas superiores suman un grupo vecino, sin duplicados (vs 7.7 % esperado). No son de los 39 quipus nuevos. El conteo congelado, 53/174 (p_Holm = 0.0010), incluía ≥19 duplicados t=p." if es else "31.6% of top cords sum a neighboring group, without duplicates (vs. 7.7% expected). They are not from the 39 new khipus. The frozen count, 53/174 (p_Holm = 0.0010), included ≥19 t=p duplicates."}
             <div class="bar-wrap"><div class="bar" style="width:85%"></div></div>
           </div>
           <div class="card">
@@ -297,12 +297,12 @@ def build_slides(lang, ctx):
 
     # 11. P05 Unified Audit of 2026 Literature: Overview Table
     slides.append((False,
-        "10 · Auditoría unificada de la literatura de 2026 (P05)" if es else "10 · Unified Audit of 2026 Computational Literature (P05)",
+        "10 · Auditoría unificada de la literatura de 2025 y 2026 (P05)" if es else "10 · Unified Audit of 2025–2026 Computational Literature (P05)",
         "Seis pruebas cerradas sobre cuatro estudios computacionales recientes" if es else "Six Frozen Tests Across Four Recent Computational Studies",
         f"""<table>
           <thead><tr><th>ID</th><th>{"Hipótesis / herramienta" if es else "Hypothesis / Tool"}</th><th>{"Propuesta evaluada" if es else "Evaluated Claim"}</th><th>{"Nuestro resultado con nulo estricto" if es else "Our Strict-Null Result"}</th><th>{"Veredicto" if es else "Verdict"}</th></tr></thead>
           <tbody>
-            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>{"Entropía R/V baja en 17/39 (FY)" if es else "Low R/V entropy in 17/39 (FY)"}</td><td>{"Cae a <b>0/27 y 0/39</b> bajo nulo de rachas (p_Holm=0.587)" if es else "Drops to <b>0/27 & 0/39</b> under run-preserving null (p_Holm=0.587)"}</td><td><span class="tag t-bad">{"FRÁGIL A RACHAS" if es else "RUN-ARTIFACT"}</span></td></tr>
+            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>{"R/V reduce la entropía (original: 9/27; nuestra réplica FY: 17/39)" if es else "R/V lowers entropy (original: 9/27; our FY rerun: 17/39)"}</td><td>{"Cae a <b>0/27 y 0/39</b> bajo nulo de rachas (p_Holm=0.587)" if es else "Drops to <b>0/27 & 0/39</b> under run-preserving null (p_Holm=0.587)"}</td><td><span class="tag t-bad">{"FRÁGIL A RACHAS" if es else "RUN-ARTIFACT"}</span></td></tr>
             <tr><td class="mono">P05.2</td><td>Khipu-ML (torsión S)</td><td>{"Torsión S identifica sitios imperiales" if es else "S-twist marks imperial sites"}</td><td>{"Sin >50% U se invierte (77.8% vs 93.4%); F1 cae 0.241→0.048" if es else "Excl. >50% U reverses (77.8% vs 93.4%); F1 drops 0.241→0.048"}</td><td><span class="tag t-bad">{"SESGO U / FUGA" if es else "U-BIAS / LEAK"}</span></td></tr>
             <tr><td class="mono">P05.3</td><td>Khipu-ML (Santa)</td><td>{"OKR valida collca.db en el Santa" if es else "OKR validates collca.db in Santa"}</td><td>{"<b>100.0 % idénticos</b> (misma fuente KDB); base 5+1 = 7.2 %" if es else "<b>100.0% identical</b> (same KDB source); 5+1 base rate = 7.2%"}</td><td><span class="tag t-bad">{"MISMA FUENTE" if es else "SAME SOURCE"}</span></td></tr>
             <tr><td class="mono">P05.4</td><td>K-CAT (color)</td><td>{"Color × magnitud p = 4.3×10⁻²⁰⁷" if es else "Color × magnitude p = 4.3×10⁻²⁰⁷"}</td><td>{"Clave local R² = <b>16.0 %</b> vs etiqueta global R² = <b>1.06 %</b>" if es else "Local key R² = <b>16.0%</b> vs global label R² = <b>1.06%</b>"}</td><td><span class="tag t-bad">{"CLAVE LOCAL" if es else "LOCAL KEY"}</span></td></tr>
@@ -366,9 +366,9 @@ def build_slides(lang, ctx):
         "8 listas demográficas coloniales sin Bambamarca: descenso leve, pero UR278 sigue siendo único" if es else "8 Colonial Demographic Lists Without Bambamarca: Mild Drift, Yet UR278 Remains an Outlier",
         f"""<div class="grid2">
           <div class="card">
-            <span class="tag t-ok">{"CONFIRMA PRED. #17 (REGLA BINARIA)" if es else "CONFIRMS PRED. #17 (BINARY RULE)"}</span>
+            <span class="tag t-warn">{"REGLA CUMPLIDA POR 0.006 · AMBIGUO" if es else "RULE MET BY 0.006 · AMBIGUOUS"}</span>
             <h3 style="margin-top:8px">{"Mediana ρ = −0.294 (no cruza −0.30)" if es else "Median ρ = −0.294 (does not cross −0.30)"}</h3>
-            <p>{"Bajo la regla binaria congelada de P06.4 (&lt; −0.30), las 8 listas independientes confirman formalmente la Predicción #17; a la vez, 6/8 son negativas (p_Holm = 0.004), indicando un descenso leve." if es else "Under P06.4's frozen binary rule (&lt; −0.30), the 8 independent lists formally confirm Prediction #17; meanwhile 6/8 are negative (p_Holm = 0.004), showing a mild downward drift."}</p>
+            <p>{"Bajo la regla binaria congelada de P06.4 (&lt; −0.30), las 8 listas cumplen la Predicción #17 por solo 0.006, y 6/8 son negativas (p_Holm = 0.004). Lo leemos como ambiguo, no como confirmación." if es else "Under P06.4's frozen binary rule (&lt; −0.30), the 8 lists meet Prediction #17 by only 0.006, and 6/8 are negative (p_Holm = 0.004). We read this as ambiguous, not as confirmation."}</p>
             <p><b>{"Pero 0 de 8 (0 %) alcanzan la pendiente de UR278 (−0.73) ni su planitud (CV = 0.173 vs mediana colonial CV = 1.260, mín = 0.416)." if es else "Yet 0 of 8 (0%) match UR278's slope (−0.73) or flatness (CV = 0.173 vs. colonial median CV = 1.260, min = 0.416)."}</b></p>
           </div>
           <div class="card">
@@ -501,7 +501,7 @@ def build_slides(lang, ctx):
           </div>
           <div class="card">
             <h3>{"2. Envío a revista revisada por pares" if es else "2. Peer-Reviewed Journal Submission"}</h3>
-            {"Siguiendo la recomendación de Manuel Medrano, manuscrito listo para <i>Latin American Antiquity</i> o <i>Journal of Archaeological Science</i>: evaluación con modelos nulos quipu por quipu, réplica fuera de muestra y auditoría unificada de la literatura de 2026." if es else "Following Manuel Medrano's recommendation, manuscript structured for <i>Latin American Antiquity</i> or <i>Journal of Archaeological Science</i>: khipu-by-khipu null modeling, out-of-sample replication, and unified audit of 2026 computational claims."}
+            {"Siguiendo la recomendación de Manuel Medrano, manuscrito listo para <i>Latin American Antiquity</i> o <i>Journal of Archaeological Science</i>: evaluación con modelos nulos quipu por quipu, réplica fuera de muestra y auditoría unificada de la literatura de 2025 y 2026." if es else "Following Manuel Medrano's recommendation, manuscript structured for <i>Latin American Antiquity</i> or <i>Journal of Archaeological Science</i>: khipu-by-khipu null modeling, out-of-sample replication, and unified audit of 2025–2026 computational claims."}
           </div>
         </div>
         <p style="margin-top:22px;font-family:system-ui,sans-serif;font-size:0.9rem;color:#d6cdc1">{"Verificación completa: <code>python lector/verificar.py</code> (21/21 OK) · <code>python analisis/paquete_revision/verificar.py</code> (19/19 OK) · <code>python articulo/fuente/comprobar.py</code> (todo cuadra)" if es else "Full verification: <code>python lector/verificar.py</code> (21/21 OK) · <code>python analisis/paquete_revision/verificar.py</code> (19/19 OK) · <code>python articulo/fuente/comprobar.py</code> (all checks pass)"}</p>"""

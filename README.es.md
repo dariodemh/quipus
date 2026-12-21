@@ -75,6 +75,7 @@ pip install -r requirements.txt
 
 python analisis/paquete_revision/verificar.py   # cifras del paquete de revisión
 python lector/verificar.py                      # resultados conocidos del lector
+python analisis/35_preregistros/verificar_manifiesto.py   # protocolos congelados: huellas SHA-256
 python lector/lector.py UR278                   # ficha de lectura de un quipu
 python lector/lector.py --todos                 # todo el corpus (~3 min)
 

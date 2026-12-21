@@ -91,9 +91,9 @@
 
 <section class="slide dark">
   <div>
-    <div class="kicker">Visual Overview · v2.0.2 · November 2026</div>
+    <div class="kicker">Visual Overview · v2.0.2 · December 2026</div>
     <h1>What the Khipus Add Up To</h1>
-    <p class="lead">Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of 2026 computational khipu studies.</p>
+    <p class="lead">Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of computational khipu studies from 2025 and 2026.</p>
         <div class="grid4" style="margin-top:26px">
           <div class="card"><div class="big">689</div>unified khipus (+ KH0652)<br>60,969 cords</div>
           <div class="card"><div class="big">39</div>pure held-out khipus<br>out-of-sample</div>
@@ -147,7 +147,7 @@
 <section class="slide">
   <div>
     <div class="kicker">3 · Out-of-Sample Confirmations (P01)</div>
-    <h2>Three Structural Laws Survive Out-of-Sample Testing</h2>
+    <h2>Two Patterns Replicate Out-of-Sample, and Top Cords Do Sum</h2>
     <div class="grid3">
           <div class="card">
             <span class="tag t-ok">CONFIRMED · p_Holm(m=6) = 0.0168</span>
@@ -157,10 +157,10 @@
             <div class="bar-wrap"><div class="bar" style="width:72%"></div></div>
           </div>
           <div class="card">
-            <span class="tag t-ok">CONFIRMED · p_Holm(m=6) = 0.0010</span>
+            <span class="tag t-ok">POST HOC RECOUNT · p = 0.0001</span>
             <h3 style="margin-top:8px">P01.3b · Rescued Top Cords T</h3>
-            <div class="big">53 / 174</div>
-            30.5% of OKR-rescued top cords match the preceding group (vs. 7.0% expected; P08b later found ≥19 were t=p duplicates; deduplicated bidirectional count: 60/190).
+            <div class="big">60 / 190</div>
+            31.6% of top cords sum a neighboring group, without duplicates (vs. 7.7% expected). They are not from the 39 new khipus. The frozen count, 53/174 (p_Holm = 0.0010), included ≥19 t=p duplicates.
             <div class="bar-wrap"><div class="bar" style="width:85%"></div></div>
           </div>
           <div class="card">
@@ -319,12 +319,12 @@
 </section>
 <section class="slide">
   <div>
-    <div class="kicker">10 · Unified Audit of 2026 Computational Literature (P05)</div>
+    <div class="kicker">10 · Unified Audit of 2025–2026 Computational Literature (P05)</div>
     <h2>Six Frozen Tests Across Four Recent Computational Studies</h2>
     <table>
           <thead><tr><th>ID</th><th>Hypothesis / Tool</th><th>Evaluated Claim</th><th>Our Strict-Null Result</th><th>Verdict</th></tr></thead>
           <tbody>
-            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>Low R/V entropy in 17/39 (FY)</td><td>Drops to <b>0/27 & 0/39</b> under run-preserving null (p_Holm=0.587)</td><td><span class="tag t-bad">RUN-ARTIFACT</span></td></tr>
+            <tr><td class="mono">P05.1</td><td>khipu-rv-reprod.</td><td>R/V lowers entropy (original: 9/27; our FY rerun: 17/39)</td><td>Drops to <b>0/27 & 0/39</b> under run-preserving null (p_Holm=0.587)</td><td><span class="tag t-bad">RUN-ARTIFACT</span></td></tr>
             <tr><td class="mono">P05.2</td><td>Khipu-ML (torsión S)</td><td>S-twist marks imperial sites</td><td>Excl. >50% U reverses (77.8% vs 93.4%); F1 drops 0.241→0.048</td><td><span class="tag t-bad">U-BIAS / LEAK</span></td></tr>
             <tr><td class="mono">P05.3</td><td>Khipu-ML (Santa)</td><td>OKR validates collca.db in Santa</td><td><b>100.0% identical</b> (same KDB source); 5+1 base rate = 7.2%</td><td><span class="tag t-bad">SAME SOURCE</span></td></tr>
             <tr><td class="mono">P05.4</td><td>K-CAT (color)</td><td>Color × magnitude p = 4.3×10⁻²⁰⁷</td><td>Local key R² = <b>16.0%</b> vs global label R² = <b>1.06%</b></td><td><span class="tag t-bad">LOCAL KEY</span></td></tr>
@@ -400,9 +400,9 @@
     <h2>8 Colonial Demographic Lists Without Bambamarca: Mild Drift, Yet UR278 Remains an Outlier</h2>
     <div class="grid2">
           <div class="card">
-            <span class="tag t-ok">CONFIRMS PRED. #17 (BINARY RULE)</span>
+            <span class="tag t-warn">RULE MET BY 0.006 · AMBIGUOUS</span>
             <h3 style="margin-top:8px">Median ρ = −0.294 (does not cross −0.30)</h3>
-            <p>Under P06.4's frozen binary rule (&lt; −0.30), the 8 independent lists formally confirm Prediction #17; meanwhile 6/8 are negative (p_Holm = 0.004), showing a mild downward drift.</p>
+            <p>Under P06.4's frozen binary rule (&lt; −0.30), the 8 lists meet Prediction #17 by only 0.006, and 6/8 are negative (p_Holm = 0.004). We read this as ambiguous, not as confirmation.</p>
             <p><b>Yet 0 of 8 (0%) match UR278's slope (−0.73) or flatness (CV = 0.173 vs. colonial median CV = 1.260, min = 0.416).</b></p>
           </div>
           <div class="card">
@@ -558,7 +558,7 @@
           </div>
           <div class="card">
             <h3>2. Peer-Reviewed Journal Submission</h3>
-            Following Manuel Medrano's recommendation, manuscript structured for <i>Latin American Antiquity</i> or <i>Journal of Archaeological Science</i>: khipu-by-khipu null modeling, out-of-sample replication, and unified audit of 2026 computational claims.
+            Following Manuel Medrano's recommendation, manuscript structured for <i>Latin American Antiquity</i> or <i>Journal of Archaeological Science</i>: khipu-by-khipu null modeling, out-of-sample replication, and unified audit of 2025–2026 computational claims.
           </div>
         </div>
         <p style="margin-top:22px;font-family:system-ui,sans-serif;font-size:0.9rem;color:#d6cdc1">Full verification: <code>python lector/verificar.py</code> (21/21 OK) · <code>python analisis/paquete_revision/verificar.py</code> (19/19 OK) · <code>python articulo/fuente/comprobar.py</code> (all checks pass)</p>

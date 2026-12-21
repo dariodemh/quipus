@@ -191,12 +191,13 @@ by_id = lambda doc, tid: next(x for x in doc['familia_holm'] if x['test_id'] == 
 
 p11, p13b, p14 = by_id(p1, 'P01.1'), by_id(p1, 'P01.3b'), by_id(p1, 'P01.4')
 p34 = by_id(p3, 'P03.4')
+tlim = json.load(open(f'{R}/analisis/43_totalizacion_singleton/anexo_posthoc_T_P08b.json', encoding='utf-8'))['P08b1_estratificado']['solo_TOP_CORD_T_estricto']
 D['v2_oos'] = [
     dict(id='P01.1', obs=round(p11['obs_tasa'] * 100, 1), exp=round(p11['exp_tasa'] * 100, 1),
          frac=f"{p11['obs_aciertos']}/{p11['n_grupos']}", ph='0.017'),
-    dict(id='P01.3b', obs=round(100 * p13b['obs_aciertos'] / p13b['n_superiores'], 1),
-         exp=round(100 * p13b['exp_aciertos'] / p13b['n_superiores'], 1),
-         frac=f"{p13b['obs_aciertos']}/{p13b['n_superiores']}", ph='0.001'),
+    # recuento sin duplicados y en ambos sentidos (P08b §6.2); el congelado, 53/174, tenía >= 19 auto-igualaciones
+    dict(id='P01.3b', obs=round(100 * tlim['T_obs'] / tlim['N'], 1), exp=round(100 * tlim['E_M_grp'] / tlim['N'], 1),
+         frac=f"{tlim['T_obs']}/{tlim['N']}", ph=str(tlim['p_prim']), posthoc=True),
     dict(id='P01.4', obs=round(100 * p14['n_sig_p001'] / p14['n_quipus'], 1),
          exp=round(100 * p14['exp_p001'] / p14['n_quipus'], 1),
          frac=f"{p14['n_sig_p001']}/{p14['n_quipus']}", ph='<1e-4'),

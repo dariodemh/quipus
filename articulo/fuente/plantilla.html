@@ -661,6 +661,17 @@
       min-width: 640px;
       max-width: none
     }
+
+    figure:not(.texto):not(.foto) .lienzo:has(svg)::after {
+      content: "Desliza para ver toda la figura →";
+      display: block;
+      position: sticky;
+      left: 0;
+      width: max-content;
+      font: 12px var(--sans);
+      color: var(--gris);
+      padding-top: 6px
+    }
   }
 
   @media (max-width:600px) {
@@ -727,7 +738,7 @@
 </style>
 
 <header class="col">
-  <div class="kicker">Ensayo v2 · abierto a revisión especializada · noviembre de 2026</div>
+  <div class="kicker">Ensayo v2 · abierto a revisión especializada · diciembre de 2026</div>
   <h1>Lo que suman los quipus</h1>
   <p class="subtitulo">La lectura de un archivo contable inca y una auditoría estadística de 689 quipus digitalizados
   </p>
@@ -754,7 +765,7 @@
       quipus, desde las cuentas de campo hasta una tabla limpia de nueve columnas y un libro resumen. Al extender las
       mismas pruebas a toda la colección, incluidas 39 piezas nuevas fuera de muestra, aparecen dos casos adicionales de
       aritmética interna en KH0674 y QU005, señales físicas en la luminancia del color y en la separación en centímetros
-      entre cuerdas, una revisión crítica de cuatro estudios computacionales publicados en 2026 y una auditoría con
+      entre cuerdas, una revisión crítica de cuatro estudios computacionales publicados en 2025 y 2026 y una auditoría con
       nulos calibrados de las igualdades de suma propuestas en noviembre de 2026.</p>
     <p>Si prefieres comenzar por una vista panorámica, puedes abrir el <a href="overview.es.html">resumen visual de 20
         láminas</a>, inspeccionar cualquier pieza en el <a href="lector.es.html">lector en navegador</a>, consultar las
@@ -797,7 +808,7 @@
       nuevos volvieron a aparecer varios patrones del primer estudio y surgieron dos casos adicionales de aritmética
       interna en KH0674 y QU005. También medimos el color y la separación física de las cuerdas sin depender de
       etiquetas humanas, evaluamos 15 quipus atados físicamente entre sí (RT-16905) donde el atado resultó no reflejar
-      sumas, y revisamos con el mismo método cuatro trabajos computacionales publicados en 2026. Todo ese bloque aparece
+      sumas, y revisamos con el mismo método cuatro trabajos computacionales publicados en 2025 y 2026. Todo ese bloque aparece
       <a href="#v2">al final de los hallazgos</a> y en el <a href="overview.es.html">resumen visual</a>.</p>
 
     <p>Estos son los hallazgos. Cada tarjeta lleva a su sección.</p>
@@ -1070,12 +1081,14 @@
       <div class="controles"><button class="boton" id="archivo-quipus-jugar">Recorrer la entrega 1653</button><span
           class="salida" id="archivo-quipus-salida"></span></div>
       <svg id="svg-archivo-quipus" viewBox="0 0 960 692" role="img"
-        aria-label="Versión con quipus reales del archivo del maní en tres niveles, siguiendo la entrega de 1653."></svg>
+        aria-label="El archivo del maní en tres niveles, con sus cuerdas dibujadas desde la transcripción, siguiendo la entrega de 1653."></svg>
     </div>
-    <figcaption><b>Figura 5b.</b> El mismo archivo visto con los quipus reales, dibujados a escala con sus colores,
-      subsidiarias y posiciones decimales de nudos. Cada nodo de la cadena muestra la misma entrega de 1653: los nueve
-      pares de UR270 (1200 en colgantes + 453 en subsidiarias), su suma por celda en UR278, las cabeceras 1200 y 453 en
-      UR273B y UR273A, y el asiento final de 1653 con cuota 47 en UR275, UR266 y UR269.</figcaption>
+    <figcaption><b>Figura 5b.</b> El mismo archivo dibujado desde la transcripción, con los colores, las subsidiarias y los
+      nudos en su posición decimal. Las cuerdas largas están recortadas; los puntos al final indican que siguen. La
+      cadena sigue la entrega que el libro asienta como 1653: los nueve pares de UR270 (1200 en colgantes + 453 en
+      subsidiarias), su suma por celda en UR278, las cabeceras 1200 y 453 en UR273B y UR273A, y el asiento de 1653 con
+      cuota 47 en UR275, UR266 y UR269. La fila de UR278 suma 1654, uno más, porque su primera celda dice 238 donde
+      UR270 da 237 (<a href="#h4">hallazgo 4</a>).</figcaption>
   </figure>
 
   <section class="col">
@@ -1123,7 +1136,8 @@
         aria-label="Un grupo de UR270 y la fila correspondiente de UR278, cuerda por cuerda."></svg>
     </div>
     <figcaption><b>Figura 6.</b> Arriba, un grupo de UR270, con cada colgante y su subsidiaria. Abajo, la fila de UR278
-      que le corresponde. La tabla del medio hace la suma. Los botones cambian entre los cinco grupos de UR270 que
+      que le corresponde. La tabla del medio hace la suma. Los puntos al final de una
+      cuerda indican que está recortada. Los botones cambian entre los cinco grupos de UR270 que
       coinciden con una fila de UR278 en seis o más de sus nueve celdas.</figcaption>
   </figure>
 
@@ -1272,8 +1286,10 @@
       Bambamarca, que es la que usa Pärssinen, y confirmar que las pachacas aparecen en ese orden; si aparecen en otro,
       el parecido es obra del editor y cae. Encontrar una lista de pachacas de Lunahuaná o del Guarco, que hoy no
       conocemos; si alguna guaranga del valle tenía nueve pachacas de tamaños moderadamente desiguales, la idea se
-      refuerza mucho. Y revisar otras listas coloniales de nueve unidades leídas de quipus, porque si muchas bajan de
-      mayor a menor, el parecido con Bambamarca deja de ser especial.</p>
+      refuerza mucho. Y reunir más listas coloniales de nueve unidades leídas de quipus. En las
+      ocho listas de siete o más unidades que ya probamos sin Bambamarca, seis bajan de mayor a menor
+      (<a href="#h16">hallazgo 16</a>), aunque ninguna tanto como UR278. Si aparecen otras que bajen así, el parecido con
+      Bambamarca deja de ser especial.</p>
 
     <h3 id="h4"><span class="h-num">Hallazgo 4</span>Los errores de los contadores</h3>
 
@@ -1702,7 +1718,7 @@
       que lo produce. En la versión 2.0, todas las entradas (98 en total, incluidas 26 pruebas bajo protocolos
       congelados localmente con SHA-256, positivas, negativas y pendientes) pueden explorarse en el <a
         href="registro_pruebas.html">registro unificado de pruebas</a> y en el <a href="overview.es.html">resumen visual
-        de 19 láminas</a>.</p>
+        de 20 láminas</a>.</p>
   </section>
 
   <hr>
@@ -1723,19 +1739,20 @@
     <p class="parte"><span class="etq">Qué encontramos</span>De los 689 quipus unificados, 39 nunca habían intervenido
       en el diseño de nuestras pruebas. En ese subconjunto fuera de muestra volvieron a aparecer la regla de que la
       cuerda mayor abre el grupo (29 de 104 grupos, 27.9 % frente a 17.0 % esperado) y la alternancia de dos colores (5
-      de 16 quipus frente a 0.16 esperados). Al mismo tiempo, las cuerdas superiores rescatadas del Open Khipu
-      Repository suman exactamente el grupo contiguo anterior en 53 de 174 casos (aunque la auditoría posterior de P08b
-      mostró que al menos 19 eran auto-igualaciones contra duplicados en la tabla KFG; el conteo limpio y bidireccional
-      sin duplicados, 60 de 190, está en el Hallazgo 18), y en el quipu fuera de muestra KH0674
+      de 16 quipus frente a 0.16 esperados). Al mismo tiempo, las cuerdas superiores, que no son parte de esos 39 quipus,
+      suman exactamente un grupo vecino en 60 de 190 casos, frente a unos 15 por azar. Ese es el conteo sin duplicados
+      (<a href="#h18">hallazgo 18</a>); el de la prueba congelada, 53 de 174, incluía al menos 19 cuerdas comparadas
+      consigo mismas. Y en el quipu fuera de muestra KH0674
       (Dumbarton Oaks) ocho de sus 41 grupos tienen una cuerda que suma exactamente las demás.</p>
   </section>
 
   <figure class="texto" id="fig-oos">
     <div class="lienzo"><svg id="svg-oos" viewBox="0 0 640 260" role="img"
-        aria-label="Tasas observadas frente al azar en cuatro pruebas fuera de muestra y de rescate OKR."></svg></div>
-    <figcaption><b>Figura 23.</b> Cuatro pruebas sobre datos fuera de muestra y cuerdas superiores rescatadas del Open
-      Khipu Repository. En verde aparece la tasa observada y en gris lo que produce el azar bajo el nulo
-      correspondiente, con su probabilidad ajustada por Holm sobre toda la familia.</figcaption>
+        aria-label="Tasas observadas frente al azar en tres pruebas fuera de muestra y en el recuento de cuerdas superiores."></svg></div>
+    <figcaption><b>Figura 20.</b> Tres pruebas sobre quipus fuera de muestra y el recuento de las cuerdas superiores, que
+      viene de otros quipus. En verde aparece la tasa observada y en gris lo que produce el azar bajo el nulo
+      correspondiente. Las probabilidades llevan la corrección de Holm, salvo la de las cuerdas superiores, que es un
+      recuento posterior sin duplicados y en ambos sentidos.</figcaption>
   </figure>
 
   <section class="col">
@@ -1754,7 +1771,7 @@
         aria-label="Tres bloques de 19 colgantes en QU005 mostrando donde el tercer bloque suma los dos primeros."></svg>
       <div class="salida" id="qu005-salida" style="margin-top:8px"></div>
     </div>
-    <figcaption><b>Figura 24.</b> Los tres bloques consecutivos de 19 colgantes de QU005. El bloque 2 suma exactamente
+    <figcaption><b>Figura 21.</b> Los tres bloques consecutivos de 19 colgantes de QU005. El bloque 2 suma exactamente
       los bloques 0 y 1 en 12 de las 19 posiciones (en verde) y difiere en una unidad en otra (en ámbar), frente a un
       máximo medio de 0.10 al barajar los tres tríos posibles (<i>p</i><sub>corr</sub> = 0.0001).</figcaption>
   </figure>
@@ -1762,12 +1779,16 @@
   <section class="col">
     <p class="parte"><span class="etq">Cómo lo probamos</span>Las tres confirmaciones de P01 llevan corrección estricta
       de Holm sobre las seis pruebas de la familia (<i>p</i><sub>Holm</sub> = 0.0168, 0.0010 y menor que
-      10<sup>−4</sup>), y KH0674 se evaluó bajo la familia de P03 (<i>p</i><sub>Holm</sub> = 0.002). QU005 es una
+      10<sup>−4</sup>), y KH0674 se evaluó bajo la familia de P03 (<i>p</i><sub>Holm</sub> = 0.002).
+      Las otras tres pruebas de P01 quedaron sin potencia y no dicen nada: en los 39 quipus no había cuerdas superiores
+      ni cuerdas aptas para medir el hueco del cero, y la búsqueda de copias se corrió con menos permutaciones de las
+      previstas. QU005 es una
       auditoría post hoc corregida sobre los tres tríos posibles de bloques (<i>p</i><sub>corr</sub> = 0.0001).</p>
 
-    <p class="parte"><span class="etq">Qué tan seguros estamos</span>Las réplicas fuera de muestra y KH0674 son <span
-        class="ev ev-d">indicio fuerte</span> porque corren sobre quipus nuevos bajo protocolos cerrados. QU005 es <span
-        class="ev ev-a">indicio</span> al haberse auditado a posteriori.</p>
+    <p class="parte"><span class="etq">Qué tan seguros estamos</span><span class="ev ev-a">Indicio</span>. Que los
+      dos patrones y KH0674 salgan en quipus nuevos, con reglas cerradas de antemano, pesa a su favor, pero nadie ha
+      repetido todavía el análisis por separado, que es lo que pedimos para decir indicio fuerte. QU005 se encontró
+      mirando los datos y es el más débil de los tres.</p>
 
     <h3 id="h14"><span class="h-num">Hallazgo 14</span>Luminancia del color y grupos físicos en centímetros</h3>
 
@@ -1784,7 +1805,7 @@
     <div class="lienzo"><svg id="svg-fisica" viewBox="0 0 860 255" role="img"
         aria-label="Luminancia CIE L sin blanco por transcriptor, segmentación física en cm y descomposición PERMANOVA."></svg>
     </div>
-    <figcaption><b>Figura 25.</b> A la izquierda, correlación intra-grupo entre luminancia CIE <i>L*</i> y magnitud tras
+    <figcaption><b>Figura 22.</b> A la izquierda, correlación intra-grupo entre luminancia CIE <i>L*</i> y magnitud tras
       retirar el blanco, desglosada por serie de transcriptor. Arriba a la derecha, quipus significativos al cortar
       grupos solo por huecos físicos en centímetros. Abajo a la derecha, varianza geométrica 2D explicada por museo,
       capturista y sitio arqueológico.</figcaption>
@@ -1797,12 +1818,13 @@
       necesita controlar ese efecto de registro, y la señal de luminancia sin blanco es débil en la serie de los Ascher
       (+0.008).</p>
 
-    <h3 id="h15"><span class="h-num">Hallazgo 15</span>Qué resiste en cuatro estudios computacionales de 2026</h3>
+    <h3 id="h15"><span class="h-num">Hallazgo 15</span>Qué resiste en cuatro estudios computacionales recientes</h3>
 
-    <p class="parte"><span class="etq">Qué encontramos</span>Durante 2026 aparecieron cuatro trabajos computacionales
+    <p class="parte"><span class="etq">Qué encontramos</span>Entre 2025 y 2026 aparecieron cuatro trabajos computacionales
       sobre estas mismas bases.<sup class="fn"><a href="#n12" id="r12">12</a></sup> Aplicamos modelos nulos equivalentes
-      a seis de sus hipótesis centrales. En la hipótesis de codificación binaria por uniones recto y verso, al exigir
-      que el barajado conserve las rachas consecutivas los 17 quipus significativos sobre 39 caen a cero
+      a seis de sus hipótesis centrales. En la hipótesis de codificación binaria por uniones recto y verso, el paquete original informa 9 quipus
+      significativos de una cohorte de 27, y nuestra reimplementación, con una cohorte más amplia, da 17 de 39 con el
+      barajado simple. Al exigir que el barajado conserve las rachas consecutivas, los 17 caen a cero
       (<i>p</i><sub>Holm</sub> = 0.587). En la clasificación por torsión imperial, al retirar los quipus con mayoría de
       torsiones indeterminadas la torsión S pasa a ser menor en sitios imperiales (77.8 % frente a 93.4 %). Además el F1
       cae de 0.241 a 0.048 al agrupar la validación por sitio, y en el valle del Santa el Open Khipu Repository coincide
@@ -1818,9 +1840,9 @@
 
   <figure id="fig-audit26">
     <div class="lienzo"><svg id="svg-audit26" viewBox="0 0 820 300" role="img"
-        aria-label="Comparación antes y después de aplicar modelos nulos estrictos en cuatro estudios de 2026."></svg>
+        aria-label="Comparación antes y después de aplicar modelos nulos estrictos en cuatro estudios de 2025 y 2026."></svg>
     </div>
-    <figcaption><b>Figura 26.</b> Cinco pruebas sobre estudios computacionales de 2026. En gris aparece el estadístico
+    <figcaption><b>Figura 23.</b> Cinco pruebas sobre estudios computacionales de 2025 y 2026, según nuestra reimplementación. En gris aparece el estadístico
       bajo el contraste original o ingenuo; en rojo, lo que queda tras aplicar el nulo correspondiente (o la varianza
       global frente a la clave local); en verde, la única relación que supera el nulo agregado (colgante igual a suma de
       subsidiarias en K-CAT).</figcaption>
@@ -1848,17 +1870,18 @@
     <div class="lienzo"><svg id="svg-colonial" viewBox="0 0 820 265" role="img"
         aria-label="Rendimiento LODO frente a LOSO del clasificador colonial y comparación de UR278 con ocho listas coloniales sin Bambamarca."></svg>
     </div>
-    <figcaption><b>Figura 27.</b> A la izquierda, el colapso del clasificador colonial al cambiar de validación por
+    <figcaption><b>Figura 24.</b> A la izquierda, el colapso del clasificador colonial al cambiar de validación por
       documento (LODO) a validación por fuente (LOSO), junto a su tasa de falsos positivos en mil listas sintéticas. A
       la derecha, las ocho listas demográficas coloniales independientes de siete o más unidades excluyendo Bambamarca
       frente a UR278, que queda aislado por su pendiente y su baja variación.</figcaption>
   </figure>
 
   <section class="col">
-    <p>En esas ocho listas demográficas coloniales sin Bambamarca, la correlación mediana con el orden fue −0.294. Queda
-      justo del lado conservador del corte binario fijado en −0.30, lo que confirma formalmente la predicción original,
-      aunque seis de las ocho bajan levemente (<i>p</i><sub>Holm</sub> = 0.004). Ninguna de las ocho iguala la pendiente
-      ni la planitud de UR278. También salieron negativas las sumas directas de UR053E hacia UR053B o UR053C, los cuatro
+    <p>En esas ocho listas demográficas coloniales sin Bambamarca, la correlación mediana con el orden fue −0.294. Nuestra
+      predicción era que las listas siguen un orden de jerarquía y no de tamaño, y habíamos fijado el corte en −0.30. La
+      regla se cumple, pero por 0.006, y seis de las ocho bajan (<i>p</i><sub>Holm</sub> = 0.004), una de ellas bastante
+      (−0.61, en una lista de 61 unidades). Lo tomamos como un resultado ambiguo y no como una confirmación. Lo que sí
+      se sostiene es que ninguna de las ocho iguala la pendiente ni la planitud de UR278. También salieron negativas las sumas directas de UR053E hacia UR053B o UR053C, los cuatro
       quipus no leídos de Inkawasi (UR272, UR276, UR277 y UR279) y las bases mixtas en quipus no decimales. En
       Huacones-Vilcahuasi, JC024 baja casi en orden estricto pero con valores muy desiguales entre sí (CV = 1.28).</p>
 
@@ -1973,8 +1996,11 @@
     <p>Con <b>P11</b> buscamos enlaces aritméticos entre quipus en todos los demás archivos del corpus, calibrado a cero
       falsos positivos en mil pares entre archivos distintos y con controles de Inkawasi en <i>p</i> = 5 × 10⁻⁵. No
       apareció ningún enlace nuevo en 1,563 pares de transferencia, 2,022 pares proporcionales ni 2,326 tríos (todo
-      <i>p</i><sub>Simes</sub> = 1.0, y aun sin exigir orden el mejor par da <i>p</i> = 0.080). Hasta donde llega el
-      corpus digitalizado, Inkawasi y Puruchuco siguen siendo los únicos archivos con cuentas enlazadas entre quipus.</p>
+      <i>p</i><sub>Simes</sub> = 1.0, y aun sin exigir orden el mejor par da <i>p</i> = 0.080). En lo que pudimos
+      probar, solo Inkawasi y Puruchuco muestran cuentas enlazadas entre quipus. Eso no quiere decir que no haya más.
+      Karen Thompson (2024) publicó una conexión numérica entre dos quipus excavados juntos cerca de Arica, uno de ellos
+      el más grande registrado. Creemos que son KH0082 y KH0083, y ese par no entró en P11 porque nuestras unidades de
+      archivo no asignaron KH0083 a ninguna. Es el primer caso que habría que añadir.</p>
   </section>
 
   <hr>
@@ -2014,7 +2040,7 @@
   <figure class="texto" id="fig-74">
     <div class="lienzo"><svg id="svg-74" viewBox="0 0 640 220" role="img"
         aria-label="Sumas observadas frente a lo esperado por azar con tres formas de barajar."></svg></div>
-    <figcaption><b>Figura 20.</b> El tipo de suma más común que cuenta la medida. La línea es lo que encuentra en el
+    <figcaption><b>Figura 25.</b> El tipo de suma más común que cuenta la medida. La línea es lo que encuentra en el
       corpus real; las barras, lo que encuentra en el corpus barajado de tres maneras distintas, con su rango del 95 %.
       Con dos de las tres, la cifra real cae dentro del rango, y con la tercera queda apenas por encima. Aun en ese
       caso, el azar produce el 98 % de esas sumas.</figcaption>
@@ -2094,7 +2120,7 @@
   <figure class="texto" id="fig-cero">
     <div class="lienzo"><svg id="svg-cero" viewBox="0 0 640 230" role="img"
         aria-label="Una cuerda de valor 1202 con el hueco de las decenas medido."></svg></div>
-    <figcaption><b>Figura 21.</b> Una cuerda real de valor 1202 (MM018, cuerda 29), con las posiciones de sus nudos en
+    <figcaption><b>Figura 26.</b> Una cuerda real de valor 1202 (MM018, cuerda 29), con las posiciones de sus nudos en
       centímetros. Entre el millar y la centena hay 7 cm; entre la centena y las unidades, donde falta la decena, hay 14. El hueco ocupa una posición entera. Es un ejemplo; en las 201 cuerdas que permiten esta comparación, la
       mediana es 1.89.</figcaption>
   </figure>
@@ -2142,6 +2168,10 @@
         (<code>JC024</code>–<code>JC034</code>, Bajo Cañete), nuestra predicción #13 (que los quipus 8 y 9 tendrían
         tablas planas de 9 columnas como <code>UR278</code>) quedó refutada: <code>JC024</code> tiene 8 colgantes con CV
         = 1.28 y <code>JC031</code> combina ceros con notación aditiva no decimal.</li>
+      <li>En diciembre de 2026 bajamos el hallazgo 13 de indicio fuerte a indicio, porque no cumplía nuestra propia
+        definición; recontamos las cuerdas superiores sin duplicados; dejamos de contar como confirmación un resultado
+        que cumplía la regla por 0.006 (hallazgo 16), y retiramos la frase que daba a Inkawasi y Puruchuco como los
+        únicos archivos con cuentas enlazadas.</li>
     </ul>
 
     <p>La lista completa está en el repositorio.</p>
@@ -2168,7 +2198,7 @@
       <div class="controles" id="lector-tabs"></div>
       <div class="ficha" id="lector-ficha"></div>
     </div>
-    <figcaption><b>Figura 22.</b> Salida del lector de quipus para cuatro quipus que aparecen en este ensayo. “Dato” es
+    <figcaption><b>Figura 27.</b> Salida del lector de quipus para cuatro quipus que aparecen en este ensayo. “Dato” es
       lo que dice la transcripción.</figcaption>
   </figure>
 
@@ -2319,6 +2349,8 @@
           href="https://doi.org/10.20546/ijcmas.2019.802.354">DOI</a>.</li>
       <li>Sivan, J. (2026). Reading the Inca Spreadsheet: How Khipu Knots Encode a Syllabic Data Language. Preprint,
         ALBA Project, marzo de 2026. <a href="https://doi.org/10.5281/zenodo.19184002">DOI</a>.</li>
+      <li>Thompson, K. M. (2024). A Numerical Connection Between Two Khipus. <i>Ñawpa Pacha</i> 45(1): 83-104. <a
+          href="https://doi.org/10.1080/00776297.2024.2411789">DOI</a>.</li>
       <li>Thompson, K. M. (2025). <i>Notes and Corrections to Aschers' Published Khipu Data</i>. University of Melbourne
         (figshare). <a href="https://doi.org/10.26188/30526775">DOI</a>.</li>
       <li>Urton, G. (2005). Khipu Archives: Duplicate Accounts and Identity Labels in the Inka Knotted String Records.

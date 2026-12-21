@@ -1,2 +1,87 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Archivos con huella SHA-256 registrada (analisis/35_preregistros/MANIFEST_SHA256.csv y las compuertas
+# de los scripts P07-P11). La huella depende de los saltos de línea que tenía el archivo al sellarse, así que
+# aquí se fijan para que un clon en Linux, macOS o Windows reproduzca los mismos bytes.
+# Comprobación: python analisis/35_preregistros/verificar_manifiesto.py
+
+# sellados con CRLF
+analisis/04_concordancias/resultados/pares_significativos.csv text eol=crlf
+analisis/08_auditoria_sumas/kfg.py text eol=crlf
+analisis/14_copias/pares_resumen.csv text eol=crlf
+analisis/22_formularios/archivos.py text eol=crlf
+analisis/22_formularios/formularios.csv text eol=crlf
+analisis/33_estematica/pares_copia.csv text eol=crlf
+analisis/35_preregistros/P07b_plantillas_intra_archivo.md text eol=crlf
+analisis/36_corpus_maestro/maestro_cuerdas.csv text eol=crlf
+analisis/36_corpus_maestro/maestro_quipus.csv text eol=crlf
+analisis/40_copias_plantilla/cohorte_A_resultados.csv text eol=crlf
+analisis/40_copias_plantilla/cohorte_B_resultados.csv text eol=crlf
+analisis/40_copias_plantilla/insumos/issue2_tabla_compartida_20261202.json text eol=crlf
+analisis/41_auditoria_equal_sums/anexo_locales_P08.json text eol=crlf
+analisis/41_auditoria_equal_sums/insumos/kfg_2084_equal_sums.csv text eol=crlf
+analisis/41_auditoria_equal_sums/insumos/kfg_equal_sums_gt.json text eol=crlf
+analisis/42_plantillas_intra_archivo/01_B6b_diagnostico_y_senuelos.py text eol=crlf
+analisis/42_plantillas_intra_archivo/06_anexo_posthoc_P07b.py text eol=crlf
+analisis/42_plantillas_intra_archivo/B6b.json text eol=crlf
+analisis/42_plantillas_intra_archivo/B7b.json text eol=crlf
+analisis/42_plantillas_intra_archivo/E3_clasificacion_resumen.json text eol=crlf
+analisis/42_plantillas_intra_archivo/F1.json text eol=crlf
+analisis/42_plantillas_intra_archivo/F2_pares.csv text eol=crlf
+analisis/42_plantillas_intra_archivo/F2_resumen.json text eol=crlf
+analisis/42_plantillas_intra_archivo/anexo_posthoc_P07b.json text eol=crlf
+analisis/42_plantillas_intra_archivo/archivos_P07b.csv text eol=crlf
+analisis/42_plantillas_intra_archivo/denominadores_P07b.json text eol=crlf
+analisis/42_plantillas_intra_archivo/duplicados_excluidos_P07b.csv text eol=crlf
+analisis/42_plantillas_intra_archivo/pares_P07b.csv text eol=crlf
+analisis/42_plantillas_intra_archivo/pares_no_rechazables_N2_P07b.csv text eol=crlf
+analisis/43_totalizacion_singleton/anexo_posthoc_T_P08b.json text eol=crlf
+analisis/44_microcodificacion_fisica/anexo_posthoc_P09.json text eol=crlf
+analisis/44_microcodificacion_fisica/compuerta_P09.json text eol=crlf
+analisis/44_microcodificacion_fisica/resultados_P09.json text eol=crlf
+analisis/45_contabilidad_matricial_y_T/anexo_posthoc_P10.json text eol=crlf
+analisis/45_contabilidad_matricial_y_T/compuerta_P10.json text eol=crlf
+analisis/45_contabilidad_matricial_y_T/resultados_P10.json text eol=crlf
+analisis/46_enlaces_aritmeticos_archivo/anexo_posthoc_P11.json text eol=crlf
+analisis/46_enlaces_aritmeticos_archivo/compuerta_P11.json text eol=crlf
+analisis/46_enlaces_aritmeticos_archivo/potencia_y_calibracion_P11.json text eol=crlf
+analisis/46_enlaces_aritmeticos_archivo/resultados_P11.json text eol=crlf
+
+# sellados con LF
+analisis/35_preregistros/P01_corpus_maestro_y_heldout.md text eol=lf
+analisis/35_preregistros/P02_rt16905_enlazados.md text eol=lf
+analisis/35_preregistros/P03_huacones_y_casos_abiertos.md text eol=lf
+analisis/35_preregistros/P04_cielab_y_geometria_2d.md text eol=lf
+analisis/35_preregistros/P05_auditoria_2026.md text eol=lf
+analisis/35_preregistros/P06_torneo_colonial_generativo.md text eol=lf
+analisis/35_preregistros/P07_copias_plantilla.md text eol=lf
+analisis/35_preregistros/P08_auditoria_equal_sums.md text eol=lf
+analisis/35_preregistros/P08b_totalizacion_singleton_y_grupos.md text eol=lf
+analisis/35_preregistros/P09_microcodificacion_fisica_okr.md text eol=lf
+analisis/35_preregistros/P10_contabilidad_matricial_y_T.md text eol=lf
+analisis/35_preregistros/P11_enlaces_aritmeticos_archivo.md text eol=lf
+analisis/41_auditoria_equal_sums/03_anexo_locales_y_cruce_P08.py text eol=lf
+analisis/42_plantillas_intra_archivo/00_definir_archivos.py text eol=lf
+analisis/42_plantillas_intra_archivo/02_B7b_potencia.py text eol=lf
+analisis/42_plantillas_intra_archivo/03_ejecutar_F1.py text eol=lf
+analisis/42_plantillas_intra_archivo/04_ejecutar_F2.py text eol=lf
+analisis/42_plantillas_intra_archivo/05_clasificar_e_inspeccionar.py text eol=lf
+analisis/42_plantillas_intra_archivo/_motor_P07b.py text eol=lf
+analisis/43_totalizacion_singleton/00_compuerta_P08b.py text eol=lf
+analisis/43_totalizacion_singleton/00_potencia_P08b.py text eol=lf
+analisis/43_totalizacion_singleton/01_ejecutar_P08b.py text eol=lf
+analisis/43_totalizacion_singleton/02_anexo_posthoc_T_P08b.py text eol=lf
+analisis/43_totalizacion_singleton/compuerta_P08b.json text eol=lf
+analisis/43_totalizacion_singleton/potencia_P08b.json text eol=lf
+analisis/43_totalizacion_singleton/quipus_expuestos_P08b.csv text eol=lf
+analisis/43_totalizacion_singleton/resultados_P08b.json text eol=lf
+analisis/43_totalizacion_singleton/singletons_P08b.csv text eol=lf
+analisis/44_microcodificacion_fisica/01_ejecutar_P09.py text eol=lf
+analisis/44_microcodificacion_fisica/02_anexo_posthoc_P09.py text eol=lf
+analisis/45_contabilidad_matricial_y_T/01_ejecutar_P10.py text eol=lf
+analisis/45_contabilidad_matricial_y_T/02_anexo_posthoc_P10.py text eol=lf
+analisis/45_contabilidad_matricial_y_T/dedup_T_M_P10.csv text eol=lf
+analisis/46_enlaces_aritmeticos_archivo/00_compuerta_P11.py text eol=lf
+analisis/46_enlaces_aritmeticos_archivo/01_ejecutar_P11.py text eol=lf
+analisis/46_enlaces_aritmeticos_archivo/02_anexo_posthoc_P11.py text eol=lf

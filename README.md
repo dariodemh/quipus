@@ -107,6 +107,7 @@ pip install -r requirements.txt
 
 python analisis/paquete_revision/verificar.py   # figures in the review package
 python lector/verificar.py                      # known results of the reader
+python analisis/35_preregistros/verificar_manifiesto.py   # frozen protocols: SHA-256 hashes
 python lector/lector.py UR278                   # reading sheet for one khipu
 python lector/lector.py --todos                 # the whole corpus (~3 min)
 

@@ -49,6 +49,9 @@ function cuerda(g, x, y0, c, sc, op){
   const largo = Math.max(capL * sc, fondo - y0 + (op.cola || 6));
   const col = colorCuerda(c.col);
   const w = op.w || 3;
+  // cuerda recortada: dos puntos al final indican que sigue
+  if (op.maxLargo && rawL > op.maxLargo) [3.2, 6.2].forEach(d =>
+    el('circle', {cx:x, cy:y0 + largo + w / 2 + d, r:Math.max(.8, w * .36), style:'fill:var(--gris)'}, g));
   el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:var(--regla);stroke-width:' + (w + 1.6) + ';stroke-linecap:round'}, g);
   el('line', {x1:x, y1:y0, x2:x, y2:y0 + largo, style:'stroke:' + col + ';stroke-width:' + w + ';stroke-linecap:round'}, g);
   const out = [];
@@ -86,9 +89,9 @@ function cuerda(g, x, y0, c, sc, op){
     [7,tl('Una tabla de tres niveles ya descrita, y su copia', 'A three-level table already described, and its copy'),'a','Corpus','bloques'],[8,tl('Tablas escritas con dos colores alternados', 'Tables written in two alternating colors'),'a','Corpus','alterna'],
     [9,tl('Cada quipu tiene su propia clave de colores', 'Each khipu has its own color key'),'a','Corpus','colores'],[10,tl('Maneras recurrentes de armar una tabla', 'Recurring ways to build a table'),'a','Corpus','tabla'],
     [11,tl('Un formulario con reparto fijo', 'A form with a fixed split'),'a','Corpus','reparto'],[12,tl('Los quipus como sistema de registros', 'Khipus as a system of records'),'a','Corpus','mosaico'],
-    [13,tl('Réplicas en 39 quipus nuevos, KH0674 y QU005', 'Replications in 39 new khipus, KH0674 and QU005'),'d','Ampliado','qu005'],
+    [13,tl('Réplicas en 39 quipus nuevos, KH0674 y QU005', 'Replications in 39 new khipus, KH0674 and QU005'),'a','Ampliado','qu005'],
     [14,tl('Luminancia del color y grupos físicos en centímetros', 'Color luminance and physical spacing in centimeters'),'a','Ampliado','fisica'],
-    [15,tl('Qué resiste en cuatro estudios de 2026', 'What holds up in four 2026 studies'),'a','Ampliado','audit26'],
+    [15,tl('Qué resiste en cuatro estudios recientes', 'What holds up in four recent studies'),'a','Ampliado','audit26'],
     [16,tl('Límites medidos: RT-16905 y listas coloniales', 'Measured limits: RT-16905 and colonial lists'),'a','Ampliado','colonial']];
   const NOM = {d:tl('Indicio fuerte', 'Strong indication'), a:tl('Indicio', 'Indication'), p:tl('Conjetura', 'Conjecture')};
   const cont = $('indice');
@@ -343,10 +346,10 @@ function cuerda(g, x, y0, c, sc, op){
 
   // flechas entre tarjetas (misma estructura de evidencia que la figura 5)
   const E = [
-    ['UR270',  'UR278',  'd', 240, 480, 202, 420, tl('UR270 g0 (colgante + subsidiaria en cada par) da las nueve celdas de UR278 fila 21.', 'UR270 g0 (pendant + subsidiary in each pair) gives the nine cells of UR278 row 21.')],
+    ['UR270',  'UR278',  'd', 240, 480, 202, 420, tl('UR270 g0 (colgante + subsidiaria en cada par) da las celdas de UR278 fila 21: ocho exactas y la primera con uno de diferencia.', 'UR270 g0 (pendant + subsidiary in each pair) gives the cells of UR278 row 21: eight exact and the first one off by one.')],
     ['UR270',  'UR273B', 'd', 310, 480, 422, 420, tl('La suma de los nueve colgantes de UR270 g0 es exactamente 1200, la cabecera de UR273B g9.', 'The sum of the nine pendants of UR270 g0 is exactly 1200, the header of UR273B g9.')],
     ['UR270',  'UR273A', 'a', 355, 480, 595, 420, tl('La suma de las nueve subsidiarias de UR270 g0 es exactamente 453, la cabecera de UR273A g9.', 'The sum of the nine subsidiaries of UR270 g0 is exactly 453, the header of UR273A g9.')],
-    ['UR278',  'UR275',  'd', 202, 248, 245, 188, tl('El total de la fila 21 de UR278 (1653 tras corregir p180) pasa a la cabecera de UR275 g16.', 'The total of UR278 row 21 (1653 after correcting p180) enters the header of UR275 g16.')],
+    ['UR278',  'UR275',  'd', 202, 248, 245, 188, tl('La fila 21 de UR278 suma 1654; la cabecera de UR275 g16 dice 1653. Cuadran si la cuerda 180 tiene seis vueltas y no siete.', 'UR278 row 21 adds up to 1654; the header of UR275 g16 reads 1653. They agree if cord 180 has six turns, not seven.')],
     ['UR278',  'UR266',  'd', 238, 248, 495, 188, tl('Y reaparece en la segunda copia del libro, UR266 g25 (1653 y cuota 47).', 'And reappears in the second ledger copy, UR266 g25 (1653 and quota 47).')],
     ['UR273B', 'UR275',  'a', 422, 248, 275, 188, tl('Por el segundo camino, 1200 (UR273B) + 453 (UR273A) = 1653 en UR275 g16.', 'Along the second route, 1200 (UR273B) + 453 (UR273A) = 1653 in UR275 g16.')],
     ['UR273A', 'UR275',  'a', 595, 248, 304, 188, ''],
@@ -871,7 +874,7 @@ function cuerda(g, x, y0, c, sc, op){
   dibujar(false);
 })();
 
-/* ---------- figura 20: el 74 % ---------- */
+/* ---------- figura 25: el 74 % ---------- */
 (function fig74(){
   const svg = $('svg-74'), X = v => 220 + (v - 7700) / 600 * 390;
   const M = [[tl('barajando dentro de cada quipu', 'shuffling within each khipu'), 8031, 7892, 8167], [tl('barajando dentro de cada nivel', 'shuffling within each level'), 7913, 7790, 8036], [tl('entre valores de magnitud parecida', 'among values of similar size'), 8094, 7975, 8209]];
@@ -888,7 +891,7 @@ function cuerda(g, x, y0, c, sc, op){
   tx(svg, 10, 202, tl('sumas encontradas', 'sums found'), {'font-size':11, class:'g'});
 })();
 
-/* ---------- figura 21: el cero ---------- */
+/* ---------- figura 26: el cero ---------- */
 (function figCero(){
   const svg = $('svg-cero'), c = D.cero, sc = 9, x0 = 40, y = 70;
   const X = p => x0 + p * sc, largo = (c.l || 40) * sc;
@@ -916,7 +919,7 @@ function cuerda(g, x, y0, c, sc, op){
   tx(svg, 600, 222, c.kfg + tl(', cuerda ', ', cord ') + c.c.replace('p', '') + ' · ' + c.v, {'text-anchor':'end', 'font-size':11, class:'g'});
 })();
 
-/* ---------- figura 22: el lector ---------- */
+/* ---------- figura 27: el lector ---------- */
 (function figLector(){
   const tabs = $('lector-tabs'), caja = $('lector-ficha');
   const CL = {'BIEN APOYADO':'ev-d', APOYADO:'ev-a', PROPUESTO:'ev-p', 'WELL SUPPORTED':'ev-d', SUPPORTED:'ev-a', PROPOSED:'ev-p'};
@@ -937,12 +940,12 @@ function cuerda(g, x, y0, c, sc, op){
   mostrar(Object.keys(D.fichas)[0]);
 })();
 
-/* ---------- figura 23: confirmaciones fuera de muestra (P01 y P03.4) ---------- */
+/* ---------- figura 20: confirmaciones fuera de muestra (P01 y P03.4) ---------- */
 (function figOos(){
   const svg = $('svg-oos'); if (!svg || !D.v2_oos) return;
   const LAB = {
     'P01.1': tl('Mayor abre grupo (39 nuevos)', 'Largest opens group (39 new)'),
-    'P01.3b': tl('Cuerdas superiores T (rescate OKR)', 'Rescued top cords T (OKR)'),
+    'P01.3b': tl('Cuerdas superiores (sin duplicados)', 'Top cords (without duplicates)'),
     'P01.4': tl('Alternancia A/B/A/B (39 nuevos)', 'A/B/A/B alternation (39 new)'),
     'P03.4': tl('KH0674 sumas exactas (held-out)', 'KH0674 exact sums (held-out)'),
   };
@@ -951,7 +954,7 @@ function cuerda(g, x, y0, c, sc, op){
   D.v2_oos.forEach((r, i) => {
     const y = 44 + i * 52;
     tx(svg, x0 - 12, y + 14, LAB[r.id], {'text-anchor':'end', 'font-size':13});
-    tx(svg, x0 - 12, y + 30, r.frac + ' · p_Holm ' + r.ph, {'text-anchor':'end', 'font-size':11, class:'g m'});
+    tx(svg, x0 - 12, y + 30, r.frac + (r.posthoc ? ' · p ' : ' · p_Holm ') + r.ph + (r.posthoc ? ' (post hoc)' : ''), {'text-anchor':'end', 'font-size':11, class:'g m'});
     el('rect', {x:x0, y:y + 18, width:Math.max(3, r.exp * sc), height:11, rx:3, style:'fill:var(--regla)'}, svg);
     tx(svg, x0 + Math.max(3, r.exp * sc) + 6, y + 27, r.exp.toFixed(1) + '% ' + tl('azar', 'chance'), {'font-size':10.5, class:'g m'});
     el('rect', {x:x0, y:y + 2, width:Math.max(4, r.obs * sc), height:14, rx:3, style:'fill:var(--ok)'}, svg);
@@ -959,7 +962,7 @@ function cuerda(g, x, y0, c, sc, op){
   });
 })();
 
-/* ---------- figura 24: QU005 (3 bloques de 19, B2 = B0 + B1) ---------- */
+/* ---------- figura 21: QU005 (3 bloques de 19, B2 = B0 + B1) ---------- */
 (function figQu005(){
   const svg = $('svg-qu005'), out = $('qu005-salida'); if (!svg || !D.qu005) return;
   const [B0, B1, B2] = D.qu005;
@@ -999,7 +1002,7 @@ function cuerda(g, x, y0, c, sc, op){
   if (out) out.textContent = tl('12 de 19 posiciones suman exactas (verde), 1 difiere en una unidad (ámbar). Pasa el cursor por cualquier columna.', '12 of 19 positions sum exactly (teal), 1 is off by one (amber). Hover or click any column.');
 })();
 
-/* ---------- figura 25: física perceptual (CIE L*) y geometría 2D ---------- */
+/* ---------- figura 22: física perceptual (CIE L*) y geometría 2D ---------- */
 (function figFisica(){
   const svg = $('svg-fisica'); if (!svg || !D.v2_fisica) return;
   const F = D.v2_fisica;
@@ -1045,7 +1048,7 @@ function cuerda(g, x, y0, c, sc, op){
   });
 })();
 
-/* ---------- figura 26: auditoría unificada de 4 estudios de 2026 ---------- */
+/* ---------- figura 23: auditoría unificada de 4 estudios de 2026 ---------- */
 (function figAudit26(){
   const svg = $('svg-audit26'); if (!svg || !D.v2_audit26) return;
   const A = D.v2_audit26;
@@ -1074,7 +1077,7 @@ function cuerda(g, x, y0, c, sc, op){
   });
 })();
 
-/* ---------- figura 27: torneo colonial (LODO/LOSO y UR278 vs 8 listas) ---------- */
+/* ---------- figura 24: torneo colonial (LODO/LOSO y UR278 vs 8 listas) ---------- */
 (function figColonial(){
   const svg = $('svg-colonial'); if (!svg || !D.v2_col) return;
   const C = D.v2_col;

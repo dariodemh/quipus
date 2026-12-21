@@ -401,7 +401,7 @@ def build_new_entries(manifest):
         f"p={x['p']}", f"p_Holm={x['p_holm']}",
         "CONFIRMA PREDICCIÓN #17 (REGLA BINARIA P06.4)" if x["veredicto"] == "ORDEN_DE_PRESTIGIO_CONFIRMA_P17" else "DESCENSO SISTEMÁTICO",
         "P06_torneo_colonial_generativo.md", "analisis/39_bloque_D/resultados_P06.json",
-        "regla binaria exacta P06.4 cumplida sin mover umbrales (med_rho=-0.2939 >= -0.30)")
+        "regla binaria exacta P06.4 cumplida sin mover umbrales, por un margen de 0.006 (med_rho=-0.2939 >= -0.30); con 6/8 listas negativas, el ensayo lo trata como resultado ambiguo")
 
     build_bloque_e(add)
     build_bloque_f(add)

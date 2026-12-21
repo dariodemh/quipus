@@ -121,7 +121,8 @@ p,li,figcaption{text-wrap:pretty}
 h3{font-size:clamp(25px,3.4vw,31px)}
 .h-num{margin-bottom:8px}
 ::selection{background:color-mix(in srgb,var(--indigo) 22%,transparent)}
-@media (max-width:700px){figure:not(.texto):not(.foto) .lienzo svg{min-width:640px;max-width:none}}
+@media (max-width:700px){figure:not(.texto):not(.foto) .lienzo svg{min-width:640px;max-width:none}
+  figure:not(.texto):not(.foto) .lienzo:has(svg)::after{content:"Swipe to see the whole figure →";display:block;position:sticky;left:0;width:max-content;font:12px var(--sans);color:var(--gris);padding-top:6px}}
 @media (max-width:600px){.fila-num{font-size:14.5px}}
 .resumen-rapido{background:var(--tarjeta);border:1px solid var(--regla);border-left:4px solid var(--fibra);border-radius:10px;padding:20px 24px;margin:28px auto 34px;font-family:var(--sans);font-size:16px;line-height:1.58}
 .resumen-rapido .etq-res{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fibra);margin:0 0 10px}
@@ -133,7 +134,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 </style>
 
 <header class="col">
-  <div class="kicker">Essay v2 · open to specialist review · November 2026</div>
+  <div class="kicker">Essay v2 · open to specialist review · December 2026</div>
   <h1>What the khipus add up to</h1>
   <p class="subtitulo">A reading of an Inka accounting archive and a statistical audit of 689 digitized khipus</p>
   <div class="meta"><span><b>dario</b>, with AI agents</span><span>About 45 minutes to read</span><a href="overview.html">Visual overview</a><a href="lector.html">Browser Khipu Reader</a><a href="https://github.com/dariodemh/quipus">Code and data</a><a href="#referencias">References ↓</a><a href="index.es.html" hreflang="es" lang="es">Leer en español</a><button type="button" class="tema-btn" id="tema-btn" aria-label="Toggle color theme" aria-pressed="false">Dark theme</button></div>
@@ -148,7 +149,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 <aside class="col resumen-rapido" aria-label="Summary">
   <div class="etq-res">Summary</div>
   <p class="gancho">Tawantinsuyu kept its accounts in knotted cords. We gathered 689 digitized khipus and 60,969 cords to see which numerical structures survive strict chance controls.</p>
-  <p>In the storehouse at Inkawasi, in the Cañete valley, we trace peanut deliveries across three levels of khipus, from field cords to a clean nine-column table and a summary ledger. Extending the same tests to the full collection, including 39 newly added out-of-sample khipus, uncovers two further cases of internal arithmetic in KH0674 and QU005, physical signals in continuous color luminance and cord spacing in centimeters, an audit of four computational khipu studies released in 2026, and a calibrated-null audit of the equal sums proposed in November 2026.</p>
+  <p>In the storehouse at Inkawasi, in the Cañete valley, we trace peanut deliveries across three levels of khipus, from field cords to a clean nine-column table and a summary ledger. Extending the same tests to the full collection, including 39 newly added out-of-sample khipus, uncovers two further cases of internal arithmetic in KH0674 and QU005, physical signals in continuous color luminance and cord spacing in centimeters, an audit of four computational khipu studies released in 2025 and 2026, and a calibrated-null audit of the equal sums proposed in November 2026.</p>
   <p>For a panoramic tour before reading the full essay, open the <a href="overview.html">20-slide visual overview</a>, inspect any piece in the <a href="lector.html">browser khipu reader</a>, browse all 132 tests in the <a href="registro_pruebas.html">unified test register</a>, or check the <a href="https://github.com/dariodemh/quipus/blob/main/analisis/paquete_revision/en/museum_protocol_5_knots.md">five physical museum checks</a>.</p>
 </aside>
 
@@ -163,7 +164,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <p>The first round looked at the 650 khipus of the Khipu Field Guide (the database has 651; one is a duplicate), with almost 58,000 cords. Seen as a whole, the khipus we can read look less like a text and more like what we would do today with a spreadsheet. They are tables of rows and columns, forms that always split an amount in the same proportions, lists with their totals and registers of people. Some archives had their own formats, and documents were copied, summarized one another and kept together, as in a system of account books.</p>
 
-<p>In the second revision we expanded that collection to 689 pendant khipus and 60,969 cords, adding 39 khipus that had never entered our earlier tests (plus KH0652, a wrapped khipu with no pendants). Several patterns from the first round held up in those new khipus, and two additional cases of internal arithmetic turned up in KH0674 and QU005. We also tested cord color and physical spacing without relying on human labels, examined 15 khipus physically tied together (RT-16905) where tying turned out not to track sums, and audited four computational khipu studies released in 2026 under the same null models. That work is summarized <a href="#v2">at the end of the findings</a> and in the <a href="overview.html">visual overview</a>.</p>
+<p>In the second revision we expanded that collection to 689 pendant khipus and 60,969 cords, adding 39 khipus that had never entered our earlier tests (plus KH0652, a wrapped khipu with no pendants). Several patterns from the first round held up in those new khipus, and two additional cases of internal arithmetic turned up in KH0674 and QU005. We also tested cord color and physical spacing without relying on human labels, examined 15 khipus physically tied together (RT-16905) where tying turned out not to track sums, and audited four computational khipu studies released in 2025 and 2026 under the same null models. That work is summarized <a href="#v2">at the end of the findings</a> and in the <a href="overview.html">visual overview</a>.</p>
 
 <p>These are the findings. Each card leads to its section.</p>
 
@@ -329,9 +330,9 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 <figure id="fig-archivo-quipus">
   <div class="lienzo">
     <div class="controles"><button class="boton" id="archivo-quipus-jugar">Walk through delivery 1653</button><span class="salida" id="archivo-quipus-salida"></span></div>
-    <svg id="svg-archivo-quipus" viewBox="0 0 960 692" role="img" aria-label="Real-khipu version of the peanut archive diagram in three levels, following delivery 1653."></svg>
+    <svg id="svg-archivo-quipus" viewBox="0 0 960 692" role="img" aria-label="The peanut archive in three levels, with its cords drawn from the transcription, following delivery 1653."></svg>
   </div>
-  <figcaption><b>Figure 5b.</b> The same archive shown as real khipus drawn to scale with their recorded colors, subsidiaries, and decimal knot positions. Each node along the chain shows the same delivery of 1653: the nine pairs of UR270 (1200 on pendants + 453 on subsidiaries), their cell-by-cell sums in UR278, the 1200 and 453 headers in UR273B and UR273A, and the final 1653 entry with quota 47 in UR275, UR266, and UR269.</figcaption>
+  <figcaption><b>Figure 5b.</b> The same archive drawn from the transcription, with its colors, subsidiaries, and knots in their decimal positions. Long cords are cropped; the dots at the end show that they continue. The chain follows the delivery the ledger enters as 1653: the nine pairs of UR270 (1200 on pendants + 453 on subsidiaries), their cell-by-cell sums in UR278, the 1200 and 453 headers in UR273B and UR273A, and the 1653 entry with quota 47 in UR275, UR266, and UR269. The UR278 row adds up to 1654, one more, because its first cell reads 238 where UR270 gives 237 (<a href="#h4">finding 4</a>).</figcaption>
 </figure>
 
 <section class="col">
@@ -358,7 +359,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
     <div class="controles" id="celdas-tabs"></div>
     <svg id="svg-celdas" viewBox="0 0 960 615" role="img" aria-label="A group of UR270 and the corresponding row of UR278, cord by cord."></svg>
   </div>
-  <figcaption><b>Figure 6.</b> At the top, a group of UR270, with each pendant and its subsidiary. At the bottom, the row of UR278 that corresponds to it. The table in the middle does the sum. The buttons switch between the five groups of UR270 that match a row of UR278 in six or more of their nine cells.</figcaption>
+  <figcaption><b>Figure 6.</b> At the top, a group of UR270, with each pendant and its subsidiary. At the bottom, the row of UR278 that corresponds to it. The table in the middle does the sum. Dots at the end of a cord mean it is cropped. The buttons switch between the five groups of UR270 that match a row of UR278 in six or more of their nine cells.</figcaption>
 </figure>
 
 <section class="col">
@@ -430,7 +431,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <p class="parte"><span class="etq">How sure we are</span>That the nine columns have fixed, unequal shares (Friedman test), <span class="ev ev-a">indication</span>. The decreasing trend with position is not significant after correction. The resemblance to Bambamarca and the reading as pachakas, <span class="ev ev-p">conjectures</span>.</p>
 
-<p class="parte"><span class="etq">What is missing</span>Three things in the archives. Look at the 1568 copy of the Bambamarca visita, which is the one Pärssinen uses, and confirm that the pachakas appear in that order; if they appear in another, the resemblance is the editor's doing and it falls. Find a list of pachakas for Lunahuaná or the Guarco, which we do not know of today; if some waranga in the valley had nine pachakas of moderately unequal sizes, the idea is greatly strengthened. And check other colonial lists of nine units read from khipus, because if many go down from largest to smallest, the resemblance to Bambamarca is no longer special.</p>
+<p class="parte"><span class="etq">What is missing</span>Three things in the archives. Look at the 1568 copy of the Bambamarca visita, which is the one Pärssinen uses, and confirm that the pachakas appear in that order; if they appear in another, the resemblance is the editor's doing and it falls. Find a list of pachakas for Lunahuaná or the Guarco, which we do not know of today; if some waranga in the valley had nine pachakas of moderately unequal sizes, the idea is greatly strengthened. And gather more colonial lists of nine units read from khipus. In the eight lists of seven or more units we have already tested without Bambamarca, six go down from largest to smallest (<a href="#h16">finding 16</a>), though none as steeply as UR278. If others turn up that do, the resemblance to Bambamarca is no longer special.</p>
 
 <h3 id="h4"><span class="h-num">Finding 4</span>The accountants' mistakes</h3>
 
@@ -647,7 +648,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <p class="parte"><span class="etq">What is missing</span>Today we can recognize the type of document for a third of the khipus, which hold half of the cords. Another 23% have a probable type, but with low confidence. 28% are short lists of numbers in which these methods detect no structure, and which could be anything. The remaining 17% do not have enough data. Each new khipu that is transcribed, once run through the <a href="#lector">khipu reader</a>, will tell whether it fits one of the types or whether a new one is needed.</p>
 
-<p class="pie">The <a href="https://github.com/dariodemh/quipus/blob/main/analisis/paquete_revision/tabla_hallazgos.csv">full table in the repository</a> has more than 60 findings and corrections, each with its statistic and the file that produces it. In version 2.0, all 98 entries (including 26 tests under locally SHA-256 frozen protocols, positives, negatives, and pending items) can be searched in the offline <a href="registro_pruebas.html">unified test register</a> and explored in the <a href="overview.html">19-slide visual overview</a>.</p>
+<p class="pie">The <a href="https://github.com/dariodemh/quipus/blob/main/analisis/paquete_revision/tabla_hallazgos.csv">full table in the repository</a> has more than 60 findings and corrections, each with its statistic and the file that produces it. In version 2.0, all 98 entries (including 26 tests under locally SHA-256 frozen protocols, positives, negatives, and pending items) can be searched in the offline <a href="registro_pruebas.html">unified test register</a> and explored in the <a href="overview.html">20-slide visual overview</a>.</p>
 </section>
 
 <hr>
@@ -659,12 +660,12 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <h3 id="h13"><span class="h-num">Finding 13</span>Replications in 39 new khipus, KH0674 and QU005</h3>
 
-<p class="parte"><span class="etq">What we found</span>Of the 689 unified khipus, 39 had never entered the design of our tests. Across that held-out subset, both the rule that the largest cord opens its group (29 of 104 groups, 27.9% vs. 17.0% expected) and two-color alternation (5 of 16 khipus vs. 0.16 expected) held up cleanly. At the same time, top cords rescued from the Open Khipu Repository match the exact sum of the adjacent preceding group in 53 of 174 cases (though the later P08b audit showed that at least 19 were self-matches against duplicates in the KFG table; the deduplicated bidirectional count of 60 of 190 is in Finding 18), and on the held-out khipu KH0674 (Dumbarton Oaks) eight of its 41 groups carry a cord that equals the exact sum of the others.</p>
+<p class="parte"><span class="etq">What we found</span>Of the 689 unified khipus, 39 had never entered the design of our tests. Across that held-out subset, both the rule that the largest cord opens its group (29 of 104 groups, 27.9% vs. 17.0% expected) and two-color alternation (5 of 16 khipus vs. 0.16 expected) held up cleanly. At the same time, top cords, which are not part of those 39 khipus, match the exact sum of a neighboring group in 60 of 190 cases, against about 15 by chance. That is the count without duplicates (<a href="#h18">finding 18</a>); the frozen test gave 53 of 174, but at least 19 of those were cords compared with themselves. And on the held-out khipu KH0674 (Dumbarton Oaks) eight of its 41 groups carry a cord that equals the exact sum of the others.</p>
 </section>
 
 <figure class="texto" id="fig-oos">
-  <div class="lienzo"><svg id="svg-oos" viewBox="0 0 640 260" role="img" aria-label="Observed rates vs. chance across four out-of-sample and OKR rescue tests."></svg></div>
-  <figcaption><b>Figure 23.</b> Four tests on out-of-sample khipus and top cords rescued from the Open Khipu Repository. Teal shows the observed rate and gray shows chance expectation under the matched null, with Holm-adjusted probabilities across the full family.</figcaption>
+  <div class="lienzo"><svg id="svg-oos" viewBox="0 0 640 260" role="img" aria-label="Observed rates vs. chance in three out-of-sample tests and the top-cord recount."></svg></div>
+  <figcaption><b>Figure 20.</b> Three tests on out-of-sample khipus, plus the recount of top cords, which come from other khipus. Teal shows the observed rate and gray shows chance expectation under the matched null. Probabilities are Holm-adjusted, except for the top cords, which are a later recount without duplicates and in both directions.</figcaption>
 </figure>
 
 <section class="col">
@@ -676,13 +677,13 @@ h3{font-size:clamp(25px,3.4vw,31px)}
     <svg id="svg-qu005" viewBox="0 0 940 175" role="img" aria-label="Three blocks of 19 pendants in QU005 showing where the third block sums the first two."></svg>
     <div class="salida" id="qu005-salida" style="margin-top:8px"></div>
   </div>
-  <figcaption><b>Figure 24.</b> The three consecutive blocks of 19 pendants on QU005. Block 2 equals the exact sum of blocks 0 and 1 in 12 of 19 positions (teal) and differs by one in another (amber), against a mean null maximum of 0.10 across all three possible triples (<i>p</i><sub>corr</sub> = 0.0001).</figcaption>
+  <figcaption><b>Figure 21.</b> The three consecutive blocks of 19 pendants on QU005. Block 2 equals the exact sum of blocks 0 and 1 in 12 of 19 positions (teal) and differs by one in another (amber), against a mean null maximum of 0.10 across all three possible triples (<i>p</i><sub>corr</sub> = 0.0001).</figcaption>
 </figure>
 
 <section class="col">
-<p class="parte"><span class="etq">How we tested it</span>The three confirmations in P01 carry strict Holm correction across all six tests in the family (<i>p</i><sub>Holm</sub> = 0.0168, 0.0010 and below 10<sup>−4</sup>), and KH0674 was tested inside the P03 family (<i>p</i><sub>Holm</sub> = 0.002). QU005 is a post-hoc audit corrected across all three block triples (<i>p</i><sub>corr</sub> = 0.0001).</p>
+<p class="parte"><span class="etq">How we tested it</span>The three confirmations in P01 carry strict Holm correction across all six tests in the family (<i>p</i><sub>Holm</sub> = 0.0168, 0.0010 and below 10<sup>−4</sup>), and KH0674 was tested inside the P03 family (<i>p</i><sub>Holm</sub> = 0.002). The other three P01 tests had no power and say nothing: the 39 khipus had no top cords and no cords suited to measuring the zero gap, and the search for copies ran with fewer permutations than planned. QU005 is a post-hoc audit corrected across all three block triples (<i>p</i><sub>corr</sub> = 0.0001).</p>
 
-<p class="parte"><span class="etq">How sure we are</span>The out-of-sample replications and KH0674 are <span class="ev ev-d">strong indication</span> because they run on unseen khipus under frozen rules. QU005 is an <span class="ev ev-a">indication</span> because it was audited post hoc.</p>
+<p class="parte"><span class="etq">How sure we are</span><span class="ev ev-a">Indication</span>. That the two patterns and KH0674 appear in new khipus, under rules fixed beforehand, counts in their favor, but no one has yet repeated the analysis separately, which is what we require to call something a strong indication. QU005 was found by looking at the data and is the weakest of the three.</p>
 
 <h3 id="h14"><span class="h-num">Finding 14</span>Color luminance and physical spacing in centimeters</h3>
 
@@ -691,22 +692,22 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <figure id="fig-fisica">
   <div class="lienzo"><svg id="svg-fisica" viewBox="0 0 860 255" role="img" aria-label="CIE L luminance without white by transcriber, physical cm-gap segmentation and PERMANOVA decomposition."></svg></div>
-  <figcaption><b>Figure 25.</b> Left, intra-group correlation between CIE <i>L*</i> luminance and magnitude after removing white, broken down by transcriber series. Top right, khipus significant when groups are cut purely by physical gaps in centimeters. Bottom right, 2D geometric variance explained by museum, recorder and archaeological site.</figcaption>
+  <figcaption><b>Figure 22.</b> Left, intra-group correlation between CIE <i>L*</i> luminance and magnitude after removing white, broken down by transcriber series. Top right, khipus significant when groups are cut purely by physical gaps in centimeters. Bottom right, 2D geometric variance explained by museum, recorder and archaeological site.</figcaption>
 </figure>
 
 <section class="col">
 <p class="parte"><span class="etq">What is missing</span>The 2D variance decomposition warns that the person who recorded the khipu (<i>R</i>² = 0.087) explains about as much variance as the archaeological site (<i>R</i>² = 0.085), both below museum (<i>R</i>² = 0.272). Any study of physical geometry needs to control for recorder identity, and the non-white luminance signal is weak in the Ascher series (+0.008).</p>
 
-<h3 id="h15"><span class="h-num">Finding 15</span>What holds up in four computational studies from 2026</h3>
+<h3 id="h15"><span class="h-num">Finding 15</span>What holds up in four recent computational studies</h3>
 
-<p class="parte"><span class="etq">What we found</span>Four computational studies appeared in 2026 using these same databases.<sup class="fn"><a href="#n12" id="r12">12</a></sup> We applied matched null models to six of their core hypotheses. On binary encoding via recto and verso attachments, once shuffling preserves consecutive run lengths, the 17 significant khipus out of 39 drop to zero (<i>p</i><sub>Holm</sub> = 0.587). On imperial twist classification, removing khipus with mostly unknown twist makes S-twist lower at imperial sites (77.8% vs. 93.4%). Site-grouped validation also drops classifier F1 from 0.241 to 0.048, and in the Santa Valley the Open Khipu Repository agrees 100% with <code>collca.db</code> because both share the same source.</p>
+<p class="parte"><span class="etq">What we found</span>Four computational studies appeared in 2025 and 2026 using these same databases.<sup class="fn"><a href="#n12" id="r12">12</a></sup> We applied matched null models to six of their core hypotheses. On binary encoding via recto and verso attachments, the original package reports 9 significant khipus in a cohort of 27, and our reimplementation, on a wider cohort, gives 17 of 39 under simple shuffling. Once shuffling preserves consecutive run lengths, those 17 drop to zero (<i>p</i><sub>Holm</sub> = 0.587). On imperial twist classification, removing khipus with mostly unknown twist makes S-twist lower at imperial sites (77.8% vs. 93.4%). Site-grouped validation also drops classifier F1 from 0.241 to 0.048, and in the Santa Valley the Open Khipu Repository agrees 100% with <code>collca.db</code> because both share the same source.</p>
 
 <p>In the K-CAT toolkit analyses, the raw color-by-magnitude test comes mostly from local intra-khipu keys (16.0% of variance) against 1.06% for global labels. Pendant equality with the sum of subsidiaries does show real aggregate signal (4.30% vs. 2.75%, <i>p</i><sub>Holm</sub> = 0.003). On algorithmic complexity in khipu graphs, we replicated distal-role AUC (0.861) and <i>z</i> = 6.76 under fiber-and-twist rewiring, and preserving group and magnitude as well brings it down to <i>z</i> = 1.82 (<i>p</i><sub>Holm</sub> = 0.126).</p>
 </section>
 
 <figure id="fig-audit26">
-  <div class="lienzo"><svg id="svg-audit26" viewBox="0 0 820 300" role="img" aria-label="Before and after applying strict null models to four 2026 studies."></svg></div>
-  <figcaption><b>Figure 26.</b> Five tests on 2026 computational studies. Gray shows the original or naive statistic; red shows what remains under the matched null (or global variance against local key); teal shows the one relation that clears the aggregate null (pendant equals sum of subsidiaries in K-CAT).</figcaption>
+  <div class="lienzo"><svg id="svg-audit26" viewBox="0 0 820 300" role="img" aria-label="Before and after applying strict null models to four studies from 2025 and 2026."></svg></div>
+  <figcaption><b>Figure 23.</b> Five tests on computational studies from 2025 and 2026, in our reimplementation. Gray shows the original or naive statistic; red shows what remains under the matched null (or global variance against local key); teal shows the one relation that clears the aggregate null (pendant equals sum of subsidiaries in K-CAT).</figcaption>
 </figure>
 
 <section class="col">
@@ -719,11 +720,11 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <figure id="fig-colonial">
   <div class="lienzo"><svg id="svg-colonial" viewBox="0 0 820 265" role="img" aria-label="LODO vs LOSO colonial classifier performance and UR278 compared with eight colonial lists excluding Bambamarca."></svg></div>
-  <figcaption><b>Figure 27.</b> Left, the drop of the colonial classifier from leave-one-document-out (LODO) to leave-one-source-out (LOSO), alongside its false-positive rate on one thousand synthetic lists. Right, the eight independent colonial demographic lists of seven or more units excluding Bambamarca compared with UR278, which stands alone in slope and low variation.</figcaption>
+  <figcaption><b>Figure 24.</b> Left, the drop of the colonial classifier from leave-one-document-out (LODO) to leave-one-source-out (LOSO), alongside its false-positive rate on one thousand synthetic lists. Right, the eight independent colonial demographic lists of seven or more units excluding Bambamarca compared with UR278, which stands alone in slope and low variation.</figcaption>
 </figure>
 
 <section class="col">
-<p>Across those eight colonial demographic lists excluding Bambamarca, the median rank correlation was −0.294. That sits just inside the conservative side of our frozen −0.30 cutoff, formally confirming the original prediction even though six of the eight slope gently downward (<i>p</i><sub>Holm</sub> = 0.004). None of the eight matches the slope or flatness of UR278. Contiguous sums from UR053E into UR053B or UR053C, arithmetic links for the four unread Inkawasi khipus (UR272, UR276, UR277 and UR279), and mixed radices on non-decimal khipus also tested negative. At Huacones-Vilcahuasi, JC024 descends almost monotonically, with highly unequal values (CV = 1.28).</p>
+<p>Across those eight colonial demographic lists excluding Bambamarca, the median rank correlation was −0.294. Our prediction was that these lists follow rank and not size, with the cutoff frozen at −0.30. The rule is met, but by 0.006, and six of the eight slope downward (<i>p</i><sub>Holm</sub> = 0.004), one of them markedly (−0.61, in a list of 61 units). We read this as ambiguous, not as a confirmation. What does hold is that none of the eight matches the slope or flatness of UR278. Contiguous sums from UR053E into UR053B or UR053C, arithmetic links for the four unread Inkawasi khipus (UR272, UR276, UR277 and UR279), and mixed radices on non-decimal khipus also tested negative. At Huacones-Vilcahuasi, JC024 descends almost monotonically, with highly unequal values (CV = 1.28).</p>
 
 <p>We also calibrated the five fast internal detectors of the <a href="#lector">khipu reader</a> on one hundred shuffled synthetic khipus. At the indication tier they triggered between zero and one time in a hundred (95% upper bound between 3.6% and 5.4%). All 132 tests, positive and negative, are open in the <a href="registro_pruebas.html">unified register</a>.</p>
 
@@ -755,7 +756,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <p>The corpus-wide matrix scan (<b>P10.1</b>) stops at <i>p</i><sub>Holm</sub> = 0.064. Its sole BH candidate is <b>KH0362/UR122</b>, the heavily damaged partial copy of KH0049/AS38 identified by Chirinos (2010), blindly recovered from its only three intact columns (2,283, 2,274, and the shared 15,649 vs. 15,652 discrepancy). No new independent tables appeared. In <b>KH0405</b> we also saw top cords summing in both directions and capped by a second-level hierarchical total (p21 = 1,417 = p11 + p20).</p>
 
-<p>With <b>P11</b> we scanned all remaining archives for arithmetic links between khipus, calibrated at zero false positives in one thousand cross-archive pairs and recovering the Inkawasi controls at <i>p</i> = 5 × 10⁻⁵. No new link appeared across 1,563 transfer pairs, 2,022 proportional pairs or 2,326 triples (all <i>p</i><sub>Simes</sub> = 1.0, and even dropping order the top pair sits at <i>p</i> = 0.080). As far as the digitized corpus goes, Inkawasi and Puruchuco remain the only archives with arithmetically linked accounts across khipus.</p>
+<p>With <b>P11</b> we scanned all remaining archives for arithmetic links between khipus, calibrated at zero false positives in one thousand cross-archive pairs and recovering the Inkawasi controls at <i>p</i> = 5 × 10⁻⁵. No new link appeared across 1,563 transfer pairs, 2,022 proportional pairs or 2,326 triples (all <i>p</i><sub>Simes</sub> = 1.0, and even dropping order the top pair sits at <i>p</i> = 0.080). In what we were able to test, only Inkawasi and Puruchuco show linked accounts across khipus. That does not mean there are no others. Karen Thompson (2024) published a numerical connection between two khipus excavated together near Arica, one of them the largest on record. We believe they are KH0082 and KH0083, and that pair never entered P11 because our archive units did not assign KH0083 to any. It is the first case to add.</p>
 </section>
 
 <hr>
@@ -778,7 +779,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <figure class="texto" id="fig-74">
   <div class="lienzo"><svg id="svg-74" viewBox="0 0 640 220" role="img" aria-label="Observed sums against those expected by chance with three ways of shuffling."></svg></div>
-  <figcaption><b>Figure 20.</b> The most common type of sum the measure counts. The line is what it finds in the real corpus; the bars, what it finds in the corpus shuffled in three different ways, with their 95% range. With two of the three, the real figure falls within the range, and with the third it lies just above it. Even in that case, chance produces 98% of those sums.</figcaption>
+  <figcaption><b>Figure 25.</b> The most common type of sum the measure counts. The line is what it finds in the real corpus; the bars, what it finds in the corpus shuffled in three different ways, with their 95% range. With two of the three, the real figure falls within the range, and with the third it lies just above it. Even in that case, chance produces 98% of those sums.</figcaption>
 </figure>
 
 <section class="col">
@@ -819,7 +820,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 
 <figure class="texto" id="fig-cero">
   <div class="lienzo"><svg id="svg-cero" viewBox="0 0 640 230" role="img" aria-label="A cord with value 1202 with the gap in the tens measured."></svg></div>
-  <figcaption><b>Figure 21.</b> A real cord with value 1202 (MM018, cord 29), with the positions of its knots in centimeters. Between the thousand and the hundred there are 7 cm; between the hundred and the units, where the ten is missing, there are 14. The gap takes up a whole position. It is one example; in the 201 cords that allow this comparison, the median is 1.89.</figcaption>
+  <figcaption><b>Figure 26.</b> A real cord with value 1202 (MM018, cord 29), with the positions of its knots in centimeters. Between the thousand and the hundred there are 7 cm; between the hundred and the units, where the ten is missing, there are 14. The gap takes up a whole position. It is one example; in the 201 cords that allow this comparison, the median is 1.89.</figcaption>
 </figure>
 
 <section class="col">
@@ -848,6 +849,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 <li>The first tonnage figure, 1,390 tonnes, rested on a load of 23 kg for which we found no source; with documented units, the pre-Columbian carga reading points to about 470 tonnes (up to 950 tonnes as a colonial fanega upper bound).</li>
 <li>Finding 7 turned out to be already described by the Aschers in their Databook (1978); we now present it as a check of the method and not as a discovery. Four findings went down from strong indication to indication because they had no separate second analysis.</li>
 <li>After transcribing all 11 unintegrated photographic recording sheets from Huacones-Vilcahuasi (<code>JC024</code>–<code>JC034</code>, lower Cañete valley), our preregistered Prediction #13 (that Quipus 8 and 9 would mirror the flat 9-column profile of <code>UR278</code>) was refuted: <code>JC024</code> has 8 pendants with CV = 1.28 and <code>JC031</code> mixes blank cords with non-decimal additive knots.</li>
+<li>In December 2026 we lowered finding 13 from strong indication to indication, because it did not meet our own definition; recounted the top cords without duplicates; stopped counting as a confirmation a result that met its rule by 0.006 (finding 16); and withdrew the sentence naming Inkawasi and Puruchuco as the only archives with linked accounts.</li>
 </ul>
 
 <p>The full list is in the repository.</p>
@@ -868,7 +870,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
     <div class="controles" id="lector-tabs"></div>
     <div class="ficha" id="lector-ficha"></div>
   </div>
-  <figcaption><b>Figure 22.</b> Output of the khipu reader for four khipus that appear in this essay. “Data” is what the transcription says.</figcaption>
+  <figcaption><b>Figure 27.</b> Output of the khipu reader for four khipus that appear in this essay. “Data” is what the transcription says.</figcaption>
 </figure>
 
 <section class="col">
@@ -937,6 +939,7 @@ h3{font-size:clamp(25px,3.4vw,31px)}
 <li>Platt, T. (2002). “Without Deceit or Lies”: Variable Chinu Readings during a Sixteenth-Century Tribute-Restitution Trial. In J. Quilter and G. Urton (eds.), <i>Narrative Threads: Accounting and Recounting in Andean Khipu</i>, from p. 225. University of Texas Press.</li>
 <li>Shukla, Makwana and Gupta (2019). Determination of Some Engineering Properties of Groundnut Pod (Gg-20 Variety). <i>Int. J. Curr. Microbiol. Appl. Sci.</i> 8(2): 3025-3030. <a href="https://doi.org/10.20546/ijcmas.2019.802.354">DOI</a>.</li>
 <li>Sivan, J. (2026). Reading the Inca Spreadsheet: How Khipu Knots Encode a Syllabic Data Language. Preprint, ALBA Project, March 2026. <a href="https://doi.org/10.5281/zenodo.19184002">DOI</a>.</li>
+<li>Thompson, K. M. (2024). A Numerical Connection Between Two Khipus. <i>Ñawpa Pacha</i> 45(1): 83-104. <a href="https://doi.org/10.1080/00776297.2024.2411789">DOI</a>.</li>
 <li>Thompson, K. M. (2025). <i>Notes and Corrections to Aschers' Published Khipu Data</i>. University of Melbourne (figshare). <a href="https://doi.org/10.26188/30526775">DOI</a>.</li>
 <li>Urton, G. (2005). Khipu Archives: Duplicate Accounts and Identity Labels in the Inka Knotted String Records. <i>Latin American Antiquity</i> 16(2): 147-167. <a href="https://doi.org/10.2307/30042809">DOI</a>.</li>
 <li>Urton, G. (2017). <i>Inka History in Knots: Reading Khipus as Primary Sources</i>. University of Texas Press.</li>
