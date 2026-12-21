@@ -136,6 +136,6 @@ El mapa del ensayo usa los contornos de **Natural Earth** (1:50m, dominio públi
 
 ## Cómo citar
 
-> dariodemh (2026). *Quipus: análisis computacional del corpus digital (v2.1.0)* [repositorio de código y datos]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
+> dariodemh (2026). *Quipus: análisis computacional del corpus digital (v2.1.1)* [repositorio de código y datos]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
 
 Si usan los datos, citen también OKR y Medrano y Khosla (2024).

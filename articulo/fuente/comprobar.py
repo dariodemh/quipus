@@ -63,9 +63,11 @@ igual('fig 10, valor transcrito', sum(k[3] for k in D['p180']['k']), 238)
 dice('y suma 238')
 
 # figura 12: red de copias
-dice('dos pares más que los 25 del primer análisis')
-if len(D['copias']) <= 25:
-    fallos.append(f'fig 12: el pie dice que hay más de 25 pares y hay {len(D["copias"])}')
+dice('con 27 pares', 'with 27 pairs')
+igual('fig 12, pares', len(D['copias']), 27)
+dobles = {frozenset(p) for p in (('KH0033', 'UR044'), ('AS125', 'UR247'), ('UR1107', 'UR237'))}
+if any(frozenset((c['a'], c['b'])) in dobles for c in D['copias']):
+    fallos.append('fig 12: hay un registro doble entre las copias')
 entre = [c for c in D['copias'] if c['nivel'].startswith('bien apoyado') and c['ma'] != c['mb'] and 'desconocido' not in (c['ma'], c['mb'])]
 if entre:
     fallos.append(f'fig 12: pares entre museos marcados bien apoyados, pero el texto dice apoyado: {[(c["a"], c["b"]) for c in entre]}')

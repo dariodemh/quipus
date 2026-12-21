@@ -172,6 +172,6 @@ The essay's map uses country outlines from **Natural Earth** (1:50m, public doma
 
 ## How to cite
 
-> dariodemh (2026). *Khipus: a computational analysis of the digital corpus (v2.1.0)* [code and data repository]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
+> dariodemh (2026). *Khipus: a computational analysis of the digital corpus (v2.1.1)* [code and data repository]. Zenodo. https://doi.org/10.5281/zenodo.24579814 · https://github.com/dariodemh/quipus
 
 If you use the data, please also cite OKR and Medrano & Khosla (2024).
