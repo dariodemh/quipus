@@ -1,14 +1,14 @@
-# Paquete de Depósito Zenodo v2.1.1 y Propuesta de Artículo Científico
+# Paquete de Depósito Zenodo v2.1.2 y Propuesta de Artículo Científico
 
-**Proyecto:** *Lo que suman los quipus / What the Khipus Add Up To* (v2.1.1)  
+**Proyecto:** *Lo que suman los quipus / What the Khipus Add Up To* (v2.1.2)  
 **Repositorio fuente:** `github.com/dariodemh/quipus`  
 **Fecha de cierre de análisis:** 3 de diciembre de 2026 (P07–P11); revisión de textos, 21 de diciembre de 2026  
 
 ---
 
-## 1. Arquitectura para Depósito Zenodo v2.1.1 (con DOI citable)
+## 1. Arquitectura para Depósito Zenodo v2.1.2 (con DOI citable)
 
-Siguiendo un estándar de reproducibilidad transparente (protocolos locales sellados con SHA-256, registro completo de pruebas positivas y negativas, código determinista con semilla fija `20261127` y calibración empírica de FPR), el paquete Zenodo v2.1.1 congela cinco artefactos trazables:
+Siguiendo un estándar de reproducibilidad transparente (protocolos locales sellados con SHA-256, registro completo de pruebas positivas y negativas, código determinista con semilla fija `20261127` y calibración empírica de FPR), el paquete Zenodo v2.1.2 congela cinco artefactos trazables:
 
 | Componente | Ruta en el repositorio | Descripción y verificación |
 |---|---|---|
@@ -87,5 +87,5 @@ Las desviaciones de `P07`–`P11` están declaradas en el informe de cada carpet
 - [x] Atribución exacta a Ashok Khosla (editor KFG), Manuel Medrano (afiliado KFG / coautor 2024), Andrés Chirinos (2010, 2023, 2026), Marcia y Robert Ascher (1978) y Karen M. Thompson (2025).
 - [x] Todos los negativos, retiros y pruebas sin potencia publicados con idéntica visibilidad en `test_register.html`.
 - [x] Declaración transparente de autoría asistida por IA (Gemini, Claude Opus/Sonnet y DeepSeek Flash, auditoría adversarial independiente y responsabilidad humana sobre preguntas, diseño y decisiones editoriales).
-- [x] Release `v2.1.1`, que Zenodo archiva automáticamente. DOI de todas las versiones: `10.5281/zenodo.24579814` (https://doi.org/10.5281/zenodo.24579814).
+- [x] Release `v2.1.2`, que Zenodo archiva automáticamente. DOI de todas las versiones: `10.5281/zenodo.24579814` (https://doi.org/10.5281/zenodo.24579814).
 - [x] Release etiquetado `v2.0.2` archivado en Zenodo con DOI definitivo: `10.5281/zenodo.24600101` (https://doi.org/10.5281/zenodo.24600101).

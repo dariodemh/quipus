@@ -104,7 +104,7 @@ def build_slides(lang, ctx):
     slides = []
     # 1. Cover
     slides.append((True,
-        "Resumen visual · v2.1.1 · Diciembre de 2026" if es else "Visual Overview · v2.1.1 · December 2026",
+        "Resumen visual · v2.1.2 · Diciembre de 2026" if es else "Visual Overview · v2.1.2 · December 2026",
         "Lo que suman los quipus" if es else "What the Khipus Add Up To",
         f"""<p class="lead">{"Auditoría con modelos nulos, Corpus Maestro de 689 quipus, protocolos locales sellados con SHA-256 y evaluación unificada de la literatura computacional de 2025 y 2026." if es else "Null-model auditing, a unified 689-khipu Master Corpus, locally SHA-256 sealed protocols, and a unified evaluation of computational khipu studies from 2025 and 2026."}</p>
         <div class="grid4" style="margin-top:26px">
@@ -496,7 +496,7 @@ def build_slides(lang, ctx):
         "De ensayo abierto a estándar replicable de evaluación cuantitativa" if es else "From Open Essay to a Replicable Standard for Quantitative Khipu Auditing",
         f"""<div class="grid2">
           <div class="card">
-            <h3>{"1. Archivo en Zenodo: v2.1.1 (DOI 10.5281/zenodo.24579814)" if es else "1. Zenodo Archive: v2.1.1 (DOI 10.5281/zenodo.24579814)"}</h3>
+            <h3>{"1. Archivo en Zenodo: v2.1.2 (DOI 10.5281/zenodo.24579814)" if es else "1. Zenodo Archive: v2.1.2 (DOI 10.5281/zenodo.24579814)"}</h3>
             {f"Reúne el Corpus Maestro (689 quipus), los trece protocolos SHA-256 P01–P11, el registro de {reg['total_pruebas']} pruebas (HTML/JSON/CSV), el Lector v2 con FPR calibrada y el ensayo bilingüe corregido, bajo CC BY 4.0 / MIT. La v2.0.2 (DOI 10.5281/zenodo.24600101) solo tenía P01–P06 y 98 pruebas." if es else f"Holds the 689-khipu Master Corpus, the thirteen SHA-256 protocols P01–P11, the {reg['total_pruebas']}-test register (HTML/JSON/CSV), Reader v2 with calibrated FPR, and the corrected bilingual essay, under CC BY 4.0 / MIT. Version 2.0.2 (DOI 10.5281/zenodo.24600101) had only P01–P06 and 98 tests."}
           </div>
           <div class="card">
@@ -525,7 +525,7 @@ def render_deck(lang, ctx):
     {body}
   </div>
   <div class="foot">
-    <span>{"Lo que suman los quipus · v2.1.1" if es else "What the Khipus Add Up To · v2.1.1"}</span>
+    <span>{"Lo que suman los quipus · v2.1.2" if es else "What the Khipus Add Up To · v2.1.2"}</span>
     <span>{i} / {total}</span>
   </div>
 </section>""")
@@ -538,12 +538,12 @@ def render_deck(lang, ctx):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{f"Resumen Visual ({total} láminas): Lo que suman los quipus v2.1.1" if es else f"Visual Overview ({total} slides): What the Khipus Add Up To v2.1.1"}</title>
+<title>{f"Resumen Visual ({total} láminas): Lo que suman los quipus v2.1.2" if es else f"Visual Overview ({total} slides): What the Khipus Add Up To v2.1.2"}</title>
 <style>{CSS}</style>
 </head>
 <body>
 <div class="toolbar">
-  <div><b>{f"Resumen Visual ({total} láminas)" if es else f"Visual Overview ({total} slides)"}</b> · {"Lo que suman los quipus v2.1.1" if es else "What the Khipus Add Up To v2.1.1"}</div>
+  <div><b>{f"Resumen Visual ({total} láminas)" if es else f"Visual Overview ({total} slides)"}</b> · {"Lo que suman los quipus v2.1.2" if es else "What the Khipus Add Up To v2.1.2"}</div>
   <div>
     <a href="{art_href}">{"Ensayo completo" if es else "Full Essay"}</a>
     <a href="registro_pruebas.html">{f"Registro ({ctx['reg']['total_pruebas']} pruebas)" if es else f"Register ({ctx['reg']['total_pruebas']} tests)"}</a>
