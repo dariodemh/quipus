@@ -1,0 +1,14 @@
+Cuerdas 222 de HP055 sin pareja en UR1084:
+  p6    -> ninguna cuerda registrada
+  p19   -> ninguna cuerda registrada
+  p32   -> p31: «Missing» en la base
+  p45   -> p43: «Missing» en la base
+  p57   -> p56: «Missing» en la base
+  p94   -> p92: «Missing» en la base
+  p131  -> p127: «Missing» en la base
+  p143  -> p138: «Missing» en la base
+Con cuerda perdida en ese sitio: 6 de 8. Sin registro: 2 de 8.
+Cuerdas de HP055 sin pareja: 18; sin ninguna cuerda vacía enfrente: 4 (p6, p19, p39, p159).
+De esas, 222: 2 de 14; hipergeométrica p = 0.039 (sin corregir). Antes: 8 de 14, p = 1e-5.
+Largos, todas las alineadas: n = 142, rho = 0.31, diferencia absoluta mediana = 6.0 cm
+Largos, solo las discordantes: n = 21, rho = 0.28, diferencia absoluta mediana = 6.5 cm

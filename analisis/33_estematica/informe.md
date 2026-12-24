@@ -95,7 +95,7 @@ Orden de ejecución (≈ 25 min con 20 núcleos):
 - **Contaminación (propuesta).** MM016 contiene además 5 cuerdas idénticas a UR1131. Sería la única red del corpus.
 - **Dirección.** Ningún par llega a los 2 criterios exigidos. Con 1 criterio quedan:
   - **omisión de capa:** UR1175 ⇢ UR233/232;
-  - **omisión sistemática de las cuerdas «222»:** HP055 ⇢ UR1084;
+  - HP055 ⇢ UR1084 se retiró en diciembre de 2026: su único criterio era la omisión de las cuerdas «222», y seis de las ocho figuran como perdidas en UR1084 (14, `verificacion_222.py`). El par queda sin dirección;
   - **extracto de sección más el error conjuntivo de 30:** KH0049 ⇢ UR122, o fuente común;
   - **corrección aritmética:** UR256 tiene 153, que cierra [x, c, x − c], donde UR267B tiene 143. Con un solo criterio no orienta.
 - **Errores conjuntivos que sí estructuran el estema.**
@@ -176,7 +176,6 @@ Copia sembrada de L cuerdas en quipus reales, con 10 % de errores de ±1 nudo y 
   - UR108 extrae el campo 9 de UR231, lo que apoya la unión de los fragmentos VA16135a y b.
   - Contaminación en MM016 (UR212 + UR1131).
   - KH0049 ⇢ UR122.
-  - HP055 ⇢ UR1084.
   - UR1175 ⇢ β.
 - **Especulativo.**
   - Toda dirección de copia.

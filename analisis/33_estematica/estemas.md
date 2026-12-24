@@ -111,7 +111,7 @@ Nivel de cada arista entre corchetes. La salida automática completa (variantes,
 
 | familia | relación | nota estemática | nivel |
 |---|---|---|---|
-| HP055 (Lima) — UR1084 (París) | 121/142 exactas | UR1084 omite 8 de 14 cuerdas «222» (Holm 3e-4, 14). Salto +10 ×5. 7 diferencias son daño en HP055. Un criterio (omisión): `HP055 ⇢ UR1084 (1 criterio)` | bien apoyado; nuevo frente a la literatura (ya en 04/14) |
+| HP055 (Lima) — UR1084 (París) | 121/142 exactas | Salto +10 ×5. 7 diferencias son daño en HP055. Sin dirección: el criterio de omisión (8 de 14 cuerdas «222») se retiró en diciembre de 2026, porque seis de las ocho figuran como perdidas en UR1084 (14) | bien apoyado; nuevo frente a la literatura (ya en 04/14) |
 | KH0049 (Lima) — UR122 (Gotemburgo) | 68/90 | **Error conjuntivo 15652/15649 en las dos** (30_frontera). Hay fuente común con ese error, o una copia de la otra. UR122 conserva solo la sección de subtotales (extracto); KH0049 tiene 22 cuerdas más en el tramo. Propuesto: `KH0049 ⇢ UR122`, o `α → KH0049, UR122` | bien apoyado; nuevo frente a la literatura |
 | UR053B — UR053C | 35/48 | Hermanos del conjunto atado ATE 3517. Uniones R/V opuestas. Diferencias sin signo común (14) | bien apoyado; publicado (Urton 2017, cap. 8) |
 | UR1114 — UR1123 (AS114/AS123) | 10/10 | Tramo de 10 cuerdas | bien apoyado; publicado (Urton 2005) |

@@ -204,7 +204,7 @@ Priority, from highest to lowest: 1, 2, 3, 4, 5, 6, 7. The first four are the ch
 **25. Copies between museums that should be distinct objects.**
 
 - **The pairs:** HP055 (Lima, MNAAHP 29934) ≈ UR1084/AS084 (Paris); AS038/KH0049 (Lima, MNAAHP3550) ≈ UR122 (Göteborg, 1938.45.0228; see prediction 29); MM008/015/016 (Basel, IVc.366.03) ≈ sections of UR212 (Berlin); UR1175 ≈ UR233 + UR232 (which share inventory VA63038).
-- **Prediction:** they are physically distinct objects, with different lengths and twist directions. The differences listed in `14_copias/verificacion_*.csv` are knots added or missing on the object, not reading errors. Specifically, HP055 has 8 of the 14 cords of value 222 that are missing in UR1084.
+- **Prediction:** they are physically distinct objects, with different lengths and twist directions. The differences listed in `14_copias/verificacion_*.csv` are knots added or missing on the object, not reading errors. *(Corrected in December 2026: we withdraw the claim that UR1084 omits 8 of the 14 cords of value 222 in HP055. In six of those places the database records a missing cord in UR1084: p31, p43, p56, p92, p127 and p138. Only opposite p6 and p19 of HP055 is there no cord recorded.)*
 - **Refutes:** that they are the same object (a database duplicate), or that the differences disappear on re-reading.
 
 **26. Database errata.**

@@ -204,7 +204,7 @@ Prioridad, de mayor a menor: 1, 2, 3, 4, 5, 6, 7. Los cuatro primeros son los m�
 **25. Copias entre museos que deben ser objetos distintos.**
 
 - **Las parejas:** HP055 (Lima, MNAAHP 29934) ≈ UR1084/AS084 (París); AS038/KH0049 (Lima, MNAAHP3550) ≈ UR122 (Göteborg, 1938.45.0228; ver la predicción 29); MM008/015/016 (Basilea, IVc.366.03) ≈ tramos de UR212 (Berlín); UR1175 ≈ UR233 + UR232 (que comparten el inventario VA63038).
-- **Predicción:** son objetos físicamente distintos, con largos y torsiones diferentes. Las diferencias listadas en `14_copias/verificacion_*.csv` son nudos de más o de menos en el objeto, no errores de lectura. En concreto, HP055 tiene 8 de las 14 cuerdas de valor 222 que faltan en UR1084.
+- **Predicción:** son objetos físicamente distintos, con largos y torsiones diferentes. Las diferencias listadas en `14_copias/verificacion_*.csv` son nudos de más o de menos en el objeto, no errores de lectura. *(Corregido en diciembre de 2026: se retira que UR1084 omita 8 de las 14 cuerdas de valor 222 de HP055. En seis de esos sitios la base registra en UR1084 una cuerda perdida: p31, p43, p56, p92, p127 y p138. Solo frente a p6 y p19 de HP055 no hay cuerda registrada.)*
 - **Refuta:** que sean el mismo objeto (duplicado de base), o que las diferencias desaparezcan al releer.
 
 **26. Erratas de las bases.**

@@ -1834,7 +1834,7 @@
       "dominio": "Corpus general y métodos",
       "tipo": "Exploratoria / Verificada (v1)",
       "pregunta": "Copias entre museos (HP055≈UR1084/AS084; AS038/KH0049≈UR122; MM008/015/016≈tramos de UR212; UR1175≈UR233+UR232; UR1118≈UR218; QU002≈UR137)",
-      "estadistico": "25 pares FDR; HP055/UR1084 121/142 exactas; largos no correlacionados",
+      "estadistico": "25 pares FDR; HP055/UR1084 121/142 exactas; largos débilmente correlacionados (ρ = 0,31, 142 cuerdas)",
       "p_raw": "q=2,35e-86 (HP055/UR1084)",
       "p_corr": "q=2,35e-86 (HP055/UR1084)",
       "veredicto": "APOYADO",

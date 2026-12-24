@@ -10,7 +10,7 @@ Resultados: `filas_alineadas.csv` (cada cuerda de cada par, con su clase), `pare
 ## 0. Resumen
 
 1. **Los valores de los colgantes se conservan en las copias al nivel del ruido de lectura; lo que cambia de forma no aleatoria es la estructura y, parcialmente, el color.** En 13 familias de copias, el 86,6 % de los colgantes alineados tiene el mismo valor (395/456). En los tres duplicados de base de datos (el mismo objeto leído dos veces) es el 93,0 % (53/57); la diferencia no es significativa (Fisher p = 0,21). Las diferencias de valor entre copias son sobre todo de un nudo (54 %), sin dirección común, repartidas por posición decimal como las cifras no nulas (χ² p = 0,29) y, en parte, daño físico.
-2. **Cuatro ediciones sistemáticas en dos pares, el resto es ruido.** UR233 no copia la capa de subsidiarias de UR1175 (42 de 51 subsidiarias sin pareja, frente a 1 de 178 colgantes); HP055→UR1084 omite 8 de 14 cuerdas "222" (Holm p = 3e-4); UR1175→UR233 repite 100→110 cuatro veces (p = 0,0035; Holm entre pares 0,063); HP055/UR1084 tiene un salto +10 repetido 5 veces (p = 0,008).
+2. **Tres ediciones sistemáticas en dos pares, el resto es ruido.** UR233 no copia la capa de subsidiarias de UR1175 (42 de 51 subsidiarias sin pareja, frente a 1 de 178 colgantes); UR1175→UR233 repite 100→110 cuatro veces (p = 0,0035; Holm entre pares 0,063); HP055/UR1084 tiene un salto +10 repetido 5 veces (p = 0,008). *Corregido en diciembre de 2026:* se retira que UR1084 omita 8 de las 14 cuerdas "222" de HP055 (sección 2.4).
 3. **Color: se conserva por encima del azar pero solo en parte; dirección de nudo y R/V no se conservan más que por azar.** Mismo registrador (6 familias): color exacto 14–83 % frente a 16–35 % del nulo simple; con el nulo estratificado por valor, Fisher combinado p = 7e-5. Dirección: 8 de 11 familias coinciden (esperado 5,6; p = 0,13); R/V: 3 de 7 (esperado 3,5).
 4. **Formato "fila + cuerda-total suelta" en todo el corpus: 7 quipus con q<0,05 de 49 evaluables** (AS044, AS066, AS199, UR1096, UR118, UR119, UR166). AS066 y AS199 son nuevos; UR149 no se reproduce con la definición de grupos. No hay concentración significativa por procedencia, museo ni registrador tras BH.
 5. **UR118 y UR119 no se emparejan fila a fila**: son dos registros paralelos del mismo formato, no copias.
@@ -116,7 +116,7 @@ Frente a esto, las copias dan 13,4 % de colgantes discordantes (61/456) y el mis
 - Lectura: UR233 reproduce el nivel de colgantes de UR1175 con un cambio regular de +10 en las cuerdas "100", y deja fuera las subsidiarias. *Apoyado con datos*; que sea una "actualización" o una convención de cuenta es *especulativo*. Es la mayor desviación coherente del corpus de copias.
 
 **HP055 frente a UR1084 (Lima / París).**
-- Omisión por valor: 18 cuerdas de HP055 sin pareja en 160 del tramo; ocho son las cuerdas 222 (W:AB), de 14 en total (hipergeométrica p = 1e-5; Holm 3e-4). Las ocho omitidas son p6, p19, p32, p45, p57, p94, p131 y p143; las otras seis sí se copiaron (p69 como 220, rota). La secuencia se repite por bloques (1080, 12, 22, 100, 40, 222, 23, 33…) y el 222 es el elemento del bloque que UR1084 salta. *Apoyado con datos*.
+- Omisión por valor: **retirada en diciembre de 2026.** Decíamos que UR1084 omite ocho de las 14 cuerdas 222 de HP055 (p6, p19, p32, p45, p57, p94, p131 y p143; hipergeométrica p = 1e-5; Holm 3e-4). El alineamiento quita las cuerdas sin nudos, y por eso no vimos que en seis de esos ocho sitios la base registra en UR1084 una cuerda perdida («Missing»: p31, p43, p56, p92, p127 y p138). Solo frente a p6 y p19 no hay ninguna cuerda registrada. Si se cuentan solo las cuerdas de HP055 sin nada enfrente, quedan 4 de 18, y dos son 222 (p = 0,039 sin corregir): no basta para hablar de omisión (`verificacion_222.py`). `tests_sistematicos.csv` y las salidas de `copias.py` conservan el cálculo original.
 - Salto +10: 5 de 21 discordancias (nulo 2,45; p = 0,008; Holm sobre 6 pruebas 0,048): 55→65, 32→42 y tres veces 22→32.
 - Lectura de posición decimal: p114, 187 en HP frente a 1087 en UR1084, con el mismo nudo a 3,0 cm leído como centenas y como millares.
 - Dirección: los nudos largos son Z en HP055 y S en UR1084.
@@ -149,7 +149,7 @@ Para el mismo objeto la dirección coincide en las dos comparaciones evaluables 
 ### 2.6 Resumen: ¿ruido o edición?
 
 - **Ruido de copia/lectura:** la mayoría. Errores de un nudo sin dirección ni posición preferente, comparables a los del mismo objeto leído dos veces, más daño físico demostrable en HP055.
-- **Edición sistemática:** en UR1175→UR233 (capa de subsidiarias y +10 en las cuerdas "100") y en HP055→UR1084 (se omiten 8 de las 14 cuerdas 222, +10 repetido). La versión con subsidiarias es un "desglose": propuesto.
+- **Edición sistemática:** en UR1175→UR233 (capa de subsidiarias y +10 en las cuerdas "100") y en HP055→UR1084 (+10 repetido; la omisión de las cuerdas 222 se retiró en diciembre de 2026). La versión con subsidiarias es un "desglose": propuesto.
 - **No hay evidencia** de actualización de censos con cambios grandes coherentes en ninguna familia.
 
 ## 3. Tarea 2: formato "fila + cuerda-total suelta" en todo el corpus (`fila_total.py`)
@@ -226,7 +226,7 @@ Archivos: `verificacion_objetos.csv` (27 quipus: números de inventario de las d
 
 | par (museos) | evidencia 04/14 | cuerdas a mirar | verificar |
 |---|---|---|---|
-| **HP055 (Lima, MNAAHP 29934) ↔ UR1084=AS084 (Quai Branly, 71.1930.19.470)** | 142 alineadas, 121 exactas (q = 2e-86); ρ largos 0,31; ambos con cordón principal de 112 y 116 cm | las **cuerdas 222 de HP055** (p6, p19, p32, p45, p57, p94, p131, p143) sin pareja en UR1084; cuerdas cortas de color PG de HP055 (p36 = 30, p61 = 20, p73 = 10, p98 = 30, p125 = 30; 12–25 cm, rotas); p59, p145, p158 (HP lee 22, UR1084 lee 32); p78 (22 frente a 12); p114 (187 frente a 1087, nudo a 3 cm) | si las cuerdas 222 existen en UR1084 y fueron omitidas o están en otra parte del cordón principal; si los nudos de las PG rotas se han perdido; tensión/dirección S/Z de los largos (Z frente a S) |
+| **HP055 (Lima, MNAAHP 29934) ↔ UR1084=AS084 (Quai Branly, 71.1930.19.470)** | 142 alineadas, 121 exactas (q = 2e-86); ρ largos 0,31; ambos con cordón principal de 112 y 116 cm | las **cuerdas 222 de HP055** (p6, p19, p32, p45, p57, p94, p131, p143) sin pareja en UR1084, seis de ellas frente a una cuerda registrada como perdida; cuerdas cortas de color PG de HP055 (p36 = 30, p61 = 20, p73 = 10, p98 = 30, p125 = 30; 12–25 cm, rotas); p59, p145, p158 (HP lee 22, UR1084 lee 32); p78 (22 frente a 12); p114 (187 frente a 1087, nudo a 3 cm) | si en UR1084 quedan restos o huellas de las cuerdas perdidas p31, p43, p56, p92, p127 y p138, y si hay algo en el sitio de p6 y p19 de HP055; si los nudos de las PG rotas se han perdido; tensión/dirección S/Z de los largos (Z frente a S) |
 | **KH0049 (=AS038/HP036, Lima) ↔ UR122 (Göteborg, 1938.45.0228)** | 80 alineadas; 19 de 20 colgantes coinciden (12 valores largos idénticos) | las subsidiarias bajo p78–p99 de KH0049 y p42–p63 de UR122: 17 y 8 sin pareja; UR122 tiene el 57,8 % de cuerdas rotas | si las subsidiarias que faltan están rotas o perdidas en UR122, o si son distintas |
 | **Basilea MM008/MM015/MM016 (IVc.366.03) ↔ UR212 (Berlín, VA42513 o VA42508(A))** | tres tramos disjuntos de UR212 (p6–14, p140–153, p182–194; 8, 13 y 13 filas); MM016 además copia 5 cuerdas de UR1131 (VA42510) | MM016 p2/p4 (23, 21) frente a UR212 p152/p149 (22, 12); la cuerda extra 11 de UR212 p151 | si los fragmentos son parte física de un quipu con UR212 o una copia; orígenes en la colección Gaffron |
 | **QU002 (Dallas, B376/T41299.23) ↔ UR137 (Lowe, 57.172.002)** | 11 alineadas, q = 5e-4; ρ largos 0,75 | p11 (25 frente a 24) y la subsidiaria p11s2 | los largos se parecen más de lo esperado en una copia (ρ = 0,75): comprobar si son el mismo objeto (dos museos de EE. UU.) |
@@ -254,7 +254,7 @@ Archivos: `verificacion_objetos.csv` (27 quipus: números de inventario de las d
 | Los valores de los colgantes se conservan al nivel del ruido de lectura del mismo objeto (86,6 % frente a 93,0 %) | apoyado con datos (con sesgo de selección y potencia baja) |
 | Errores de valor: un nudo, sin dirección ni posición preferente; parte de ellos es daño (HP055) | apoyado con datos |
 | UR233 no copia la capa de subsidiarias de UR1175; UR233 añade +10 en las cuerdas "100" | apoyado con datos (un solo par) |
-| HP055→UR1084 omite 8 de las 14 cuerdas 222 | apoyado con datos (un solo par) |
+| HP055→UR1084 omite 8 de las 14 cuerdas 222 | retirado (diciembre de 2026): seis figuran como perdidas en UR1084 |
 | La capa de subsidiarias es "lo que se rehace" en una versión | propuesto (dependiente de UR1175~UR233; CMH sin él p = 0,076) |
 | El color se conserva como partición por encima del azar, no como etiqueta | apoyado con datos |
 | Valor = contenido, dirección/R/V = forma; el color está en medio | propuesto |
@@ -271,6 +271,6 @@ Archivos: `verificacion_objetos.csv` (27 quipus: números de inventario de las d
 1. **Verificación en museo** (sección 4), empezando por UR1107/UR237 y los números VA63038 y VA42513/VA42508(A).
 2. **Búsqueda de copias de forma:** alinear las secuencias de color (con nulo de bloques) dentro de cada registrador y ver si hay pares que copian el color y no los valores; es la contraparte sin sesgo de selección del resultado "valor = contenido".
 3. **Subsidiarias de UR1175:** probar si sus valores (LB) son sumas o desgloses de los colgantes de UR233/UR232, y si el +10 en las cuerdas "100" de UR233 corresponde a una subsidiaria de UR1175.
-4. **HP055/UR1084:** completar la lista de las cuerdas 222 omitidas y comprobar si las omisiones coinciden con el cambio de bloque de dirección de nudos de UR1084 señalado en 06 (5 Z y luego 88 S).
+4. **HP055/UR1084:** buscar en el objeto las seis cuerdas que la base da por perdidas y revisar el cambio de bloque de dirección de nudos de UR1084 señalado en 06 (5 Z y luego 88 S).
 5. **AS066 y AS199:** reanalizar como tablas con total suelto; su serie (Ascher) y la dirección de numeración. **UR149:** revisar con la definición de filas de 10.
 6. **Fila + total en más quipus:** relajar el mínimo de candidatos (≥2) usando una prueba conjunta por registrador.
